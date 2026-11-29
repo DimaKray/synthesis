@@ -1,0 +1,19 @@
+[Unit]
+Description=Capitalism Minecraft server (NeoForge 1.21.1)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=minecraft
+WorkingDirectory=/opt/minecraft/server
+ExecStart=/bin/bash /opt/minecraft/server/run.sh nogui
+ExecStop=/usr/bin/python3 /opt/minecraft/rcon.py stop
+TimeoutStopSec=120
+Restart=on-failure
+RestartSec=30
+StandardInput=null
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
