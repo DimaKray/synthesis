@@ -90,8 +90,25 @@ def main():
     p2 = os.path.join(OUT, 'Capitalism-CurseForge.zip')
     write_zip(p2, 'overrides/', cf_extra)
 
+    outs = [p1, p2]
+    # «Все в одному» для лаунчерів без NeoForge у списку (TLauncher тощо): розпакувати в .minecraft.
+    # NF_CLIENT — тека, куди офіційний інсталятор поставив клієнт (java -jar installer.jar --install-client <тека>).
+    nf = os.environ.get('NF_CLIENT')
+    if nf and os.path.isdir(os.path.join(nf, 'versions')):
+        p3 = os.path.join(OUT, 'Capitalism-AllInOne.zip')
+        write_zip(p3, '', dict(common))
+        with zipfile.ZipFile(p3, 'a', zipfile.ZIP_DEFLATED) as z:
+            for top in ('versions', 'libraries'):
+                for root, _, names in os.walk(os.path.join(nf, top)):
+                    for n in names:
+                        full = os.path.join(root, n)
+                        rel = os.path.relpath(full, nf).replace('\\', '/')
+                        ct = zipfile.ZIP_STORED if rel.endswith(('.jar', '.zip')) else zipfile.ZIP_DEFLATED
+                        z.write(full, rel, compress_type=ct)
+        outs.append(p3)
+
     n = len(files())
-    for p in (p1, p2):
+    for p in outs:
         print(f'{os.path.basename(p)}: {os.path.getsize(p) / 2**20:.0f} МБ, файлів {n + 2}')
 
 
