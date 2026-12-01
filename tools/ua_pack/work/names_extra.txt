@@ -2962,3 +2962,63 @@ Locometal Flywheel	Локометалевий маховик
 Locometal Rung Ladder	Локометалева драбина зі щаблями
 Locometal Trapdoor	Локометалевий люк
 Locometal Vent	Локометалева вентиляційна решітка
+Battery Shop	Магазин батарей
+Energy Capacity Upgrade (Diamond)	Покращення ємності енергії (алмазне)
+Energy Capacity Upgrade (Gold)	Покращення ємності енергії (золоте)
+Energy Capacity Upgrade (Iron)	Покращення ємності енергії (залізне)
+Energy Capacity Upgrade (Netherite)	Покращення ємності енергії (незеритове)
+Energy Network Trader	Мережевий торговець енергією
+Energy Trader Interface Terminal	Термінал інтерфейсу торговця енергією
+Fluid Capacity Upgrade (Diamond)	Покращення ємності рідини (алмазне)
+Fluid Capacity Upgrade (Gold)	Покращення ємності рідини (золоте)
+Fluid Capacity Upgrade (Iron)	Покращення ємності рідини (залізне)
+Fluid Capacity Upgrade (Netherite)	Покращення ємності рідини (незеритове)
+Fluid Network Trader T1	Мережевий торговець рідиною Т1
+Fluid Network Trader T2	Мережевий торговець рідиною Т2
+Fluid Network Trader T3	Мережевий торговець рідиною Т3
+Fluid Network Trader T4	Мережевий торговець рідиною Т4
+Fluid Shard	Рідинний уламок
+Fluid Tap	Рідинний кран
+Fluid Tap Bundle	Зв'язка рідинних кранів
+Fluid Trader Interface Terminal	Термінал інтерфейсу торговця рідиною
+Large Battery	Велика батарея
+Void Tank	Порожнечний бак
+Open Market Prices	Відкрити ринкові ціни
+Stock Prices	Біржові ціни
+16k ME Essentia Storage Cell	Комірка есенції ME 16k
+16k ME Essentia Storage Component	Компонент сховища есенції ME 16k
+1k ME Essentia Storage Cell	Комірка есенції ME 1k
+1k ME Essentia Storage Component	Компонент сховища есенції ME 1k
+4k ME Essentia Storage Cell	Комірка есенції ME 4k
+4k ME Essentia Storage Component	Компонент сховища есенції ME 4k
+64k ME Essentia Storage Cell	Комірка есенції ME 64k
+64k ME Essentia Storage Component	Компонент сховища есенції ME 64k
+Arcane Assembler	Магічний збирач
+Arcane Crafting Terminal	Магічний термінал створення
+Arcane Pattern	Магічний шаблон
+Coalescence Core	Ядро злиття
+Creative Essentia Storage Cell	Креативна комірка есенції
+Diffusion Core	Ядро розсіювання
+Distillation Pattern Encoder	Кодувальник шаблонів дистиляції
+Essentia Cell Workbench	Верстак комірок есенції
+Essentia Conversion Monitor	Монітор перетворення есенції
+Essentia Export Bus	Шина експорту есенції
+Essentia Import Bus	Шина імпорту есенції
+Essentia Level Emitter	Випромінювач рівня есенції
+Essentia Provider	Постачальник есенції
+Essentia Storage Bus	Шина сховища есенції
+Essentia Storage Monitor	Монітор сховища есенції
+Essentia Terminal	Термінал есенції
+Essentia Vibration Chamber	Вібраційна камера есенції
+Infusion Provider	Постачальник інфузії
+Iron Gear Box	Залізна шестеренчата коробка
+Knowledge Core	Ядро знань
+Knowledge Inscriber	Записувач знань
+ME Essentia Storage Housing	Корпус комірки есенції ME
+Thaumic Energistics	Thaumic Energistics
+Thaumium Gear Box	Таумієва шестеренчата коробка
+Vis Relay Interface	Інтерфейс Вис-реле
+Wand Focus: AE Wrench	Фокус жезла: ключ AE
+Wireless Arcane Crafting Terminal	Бездротовий магічний термінал створення
+Wireless Essentia Terminal	Бездротовий термінал есенції
+Wireless Golem Backpack	Бездротовий рюкзак голема
