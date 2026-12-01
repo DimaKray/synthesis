@@ -12,7 +12,16 @@ SERVER_IP = "87.76.218.216"
 MC, NEOFORGE = "1.21.1", "21.1.267"
 VERSION = "1.0"
 SKIP_MODS = ('directauth',)                      # лише для сервера
-SKIP_PARTS = ('kubejs/exported', '.bak', 'kubejs/server_scripts/capitalism_dump.js')
+SKIP_PARTS = ('kubejs/exported', '.bak', 'kubejs/server_scripts/capitalism_dump.js',
+              'config/inventoryprofilesnext/87.')   # особисті налаштування слотів Дмитра на сервері
+# Конфіги, які у друзів мають бути іншими, ніж у профілі Дмитра (кладуться замість файлу з профілю)
+CONFIG_OVERRIDES = {
+    # Inventory Profiles Next: без фіолетових стрілок автопоповнення над хотбаром
+    'config/inventoryprofilesnext/inventoryprofiles.json': json.dumps({
+        'ModSettings': {'first_run': False},
+        'AutoRefillSettings': {'auto_refill_enable_horbar_indicator_icons': False},
+    }, indent=4),
+}
 
 
 def nbt_string(s):
@@ -49,7 +58,7 @@ def files():
             for n in names:
                 full = os.path.join(root, n)
                 rel = os.path.relpath(full, SRC).replace('\\', '/')
-                if any(p in rel for p in SKIP_PARTS):
+                if any(p in rel for p in SKIP_PARTS) or rel in CONFIG_OVERRIDES:
                     continue
                 out.append((rel, full))
     return out
@@ -67,7 +76,7 @@ def write_zip(path, prefix, extra):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    common = {'servers.dat': servers_dat(), 'options.txt': OPTIONS}
+    common = {'servers.dat': servers_dat(), 'options.txt': OPTIONS, **CONFIG_OVERRIDES}
 
     # Prism Launcher: instance.cfg + mmc-pack.json + .minecraft/
     mmc = {'formatVersion': 1, 'components': [
