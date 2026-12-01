@@ -247,8 +247,13 @@ public class SoulStabilizerBlockEntity extends BlockEntity {
         }
         if (progress >= cycle) {
             progress = 0;
+            double soulChance = boss ? SynthesisConfig.SOUL_BOSS_DROP_CHANCE.get() : SynthesisConfig.SOUL_DROP_CHANCE.get();
             for (int i = 0; i < tier.mobsPerCycle; i++) {
                 pending.addAll(rollLoot(level, mob));
+                // Рідко — копія душі того ж моба (з тим самим soul_id)
+                if (soulChance > 0 && level.random.nextDouble() < soulChance) {
+                    pending.add(getSoul().copyWithCount(1));
+                }
             }
             flushPending(level);
             level.sendParticles(ParticleTypes.SCULK_SOUL, worldPosition.getX() + 0.5, worldPosition.getY() + 0.9,

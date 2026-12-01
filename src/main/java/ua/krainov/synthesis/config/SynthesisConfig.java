@@ -20,6 +20,8 @@ public final class SynthesisConfig {
     public static final ModConfigSpec.IntValue SOUL_BOSS_TIME_MULTIPLIER;
     public static final ModConfigSpec.IntValue SOUL_BOSS_ENERGY_MULTIPLIER;
     public static final ModConfigSpec.ConfigValue<List<? extends String>> SOUL_LOOT_OVERRIDES;
+    public static final ModConfigSpec.DoubleValue SOUL_DROP_CHANCE;
+    public static final ModConfigSpec.DoubleValue SOUL_BOSS_DROP_CHANCE;
 
     public static final ModConfigSpec.IntValue FORTUNE_TICKS;
     public static final ModConfigSpec.IntValue FORTUNE_ENERGY_BASE;
@@ -87,6 +89,14 @@ public final class SynthesisConfig {
                         "minecraft:wither=minecraft:nether_star*1",
                         "draconicevolution:draconic_guardian=draconicevolution:chaos_shard*1"
                 ), () -> "minecraft:example=minecraft:stone*1", o -> o instanceof String);
+        SOUL_DROP_CHANCE = b
+                .comment("Шанс (0..1), що з кожного симульованого моба випаде копія його душі.",
+                        "Chance (0..1) per simulated mob to also drop a copy of its soul.")
+                .defineInRange("soulDropChance", 0.02, 0.0, 1.0);
+        SOUL_BOSS_DROP_CHANCE = b
+                .comment("Те саме для босів (їхні душі дорогі в крафті, тому шанс менший).",
+                        "Same for bosses (their souls are expensive to craft, so lower).")
+                .defineInRange("bossSoulDropChance", 0.005, 0.0, 1.0);
         b.pop();
 
         b.comment("Перетворювач удачі / Fortune Converter").push("fortune_converter");
