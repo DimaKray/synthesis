@@ -179,3 +179,49 @@ for rel, data in uk_files.items():
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'wb').write(data)
 print('модів (просторів імен):', len(os.listdir(os.path.join(PACK, 'assets'))), '| ключів у ru_ru:', total)
+
+# ---- ремонт книжок: старий NBT-синтаксис 1.20 у предметах (naturesaura:aura_bottle{...}) ламає ВСЮ книгу ----
+# Patchouli 1.21 не читає ні «id{nbt}», ні «id[компоненти]» у полях item/icon → лишаємо голий id.
+# Беремо ru_ru-файли книжок із модів (або вже записані в пак) і кладемо виправлені в пак.
+STACK = re.compile(r'([a-z0-9_.-]+:[a-z0-9_/.-]+)(\{[^"]*?\}|\[[^"]*?\])(?=$|,|\s)')
+
+
+def fix_stacks(o):
+    n = 0
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if isinstance(v, str) and re.match(r'(item|icon|items?\d*)$', k) and STACK.search(v):
+                o[k] = STACK.sub(r'\1', v)
+                n += 1
+            else:
+                n += fix_stacks(v)
+    elif isinstance(o, list):
+        for v in o:
+            n += fix_stacks(v)
+    return n
+
+
+fixed = 0
+for jar in sorted(glob.glob(r"C:/Users/dimak/curseforge/minecraft/Instances/Capitalism/mods/*.jar")):
+    try:
+        z = zipfile.ZipFile(jar)
+    except Exception:
+        continue
+    for n in z.namelist():
+        m = PB.match(n)
+        if not m or m.group(3) not in ('ru_ru', 'uk_ua') or not n.endswith('.json'):
+            continue
+        out = os.path.join(PACK, n)
+        src = open(out, encoding='utf-8').read() if os.path.exists(out) else z.read(n).decode('utf-8-sig')
+        if '{' not in src.replace('{\n', '') and '[' not in src:
+            continue
+        try:
+            data = json.loads(src)
+        except Exception:
+            continue
+        if fix_stacks(data):
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            json.dump(data, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            fixed += 1
+            print('  книжка виправлена:', n)
+print('книжки: виправлено файлів зі старим синтаксисом предметів', fixed)
