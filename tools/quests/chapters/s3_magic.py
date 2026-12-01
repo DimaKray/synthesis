@@ -2,7 +2,7 @@ from qb import Q, Lane, Chapter
 
 CHAPTER = Chapter(
     'capitalism_s3_magic', 'Глибша магія',
-    'Вершини Таумкрафту, Ars Nouveau, Iron\'s Spells і доповнень Ботанії. Ключі: первісна перлина, данина Вайлденів, легендарне чорнило, оріхалк',
+    'Вершини Таумкрафту, Thaumic Energistics, Ars Nouveau, Iron\'s Spells і доповнень Ботанії. Ключі: первісна перлина, данина Вайлденів, легендарне чорнило, оріхалк',
     'tc4modern:primordial_pearl', tier=3, group='side', order=12, lanes=[
         Lane('Таумкрафт', [
             Q('tc_pedestal', 'tc4modern:wand_pedestal', 'П\'єдестал жезла', [
@@ -32,6 +32,52 @@ CHAPTER = Chapter(
             Q('tt_armor', 'ttinkerer:ichorcloth_chest', 'Іхорова броня', [
                 'Броня з іхорової тканини: найкращий захист Таумкрафту й особливі ефекти кожної частини.',
             ], deps=['tt_ichor'], reward='none'),
+        ]),
+        Lane('Thaumic Energistics', [
+            Q('te_cores', 'thaumicenergistics:diffusion_core', 'Цифрова есенція', [
+                'Thaumic Energistics з\'єднує Таумкрафт і AE2: есенція зберігається й передається мережею ME. '
+                'Дослідження — у вкладці &6«Energistics»&r Таумономікона.',
+                '&6Ядро розсіювання&r і &6ядро злиття&r — це ядра формування/анігіляції AE2, перероблені магією. З них роблять усі пристрої мода.',
+            ], deps=['tc_workbench', 'ae_processors'], items=['thaumicenergistics:diffusion_core', 'thaumicenergistics:coalescence_core']),
+            Q('te_component', 'thaumicenergistics:essentia_storage_component_1k', 'Компонент есенції', [
+                'Істинний кварц, насичений есенцією. Зберігає «цифрову есенцію». Далі — 4k, 16k і 64k.',
+            ], deps=['te_cores', 'ae_certus']),
+            Q('te_cell', 'thaumicenergistics:essentia_cell_1k', 'Комірка есенції', [
+                'Компонент + &6захищене скло&r + редстоун + тауміум. Вставляється в ME-привід, як звичайна комірка — і в мережі з\'являється есенція.',
+                'Верстак комірок есенції (компонент + верстак комірок AE2) дозволяє обмежити комірку певними аспектами.',
+            ], deps=['te_component', 'ae_drive', 'tc_thaumium']),
+            Q('te_terminal', 'thaumicenergistics:essentia_terminal', 'Термінал есенції', [
+                'Показує всю есенцію мережі. Клікни банкою чи фіалом по аспекту — наповнить, порожньою банкою — злиє в мережу.',
+                'Бездротова версія — термінал + бездротовий приймач + щільна енергокомірка.',
+            ], deps=['te_cell', 'ae_terminal']),
+            Q('te_io', 'thaumicenergistics:essentia_import_bus', 'Шини есенції', [
+                'Шина імпорту забирає есенцію з банок і труб у мережу, шина експорту — віддає назад. '
+                '&6Шина сховища&r робить зовнішні банки частиною мережі.',
+            ], deps=['te_cores', 'ae_controller']),
+            Q('te_provider', 'thaumicenergistics:essentia_provider', 'Постачальник есенції', [
+                'Алхімічні пристрої (тигель-автомат, туби) беруть з нього будь-яку есенцію прямо з мережі.',
+            ], deps=['te_io', 'ae_autocraft']),
+            Q('te_infusion', 'thaumicenergistics:infusion_provider', 'Постачальник інфузії', [
+                'Постав поруч з вівтарем інфузії — і він братиме есенцію з мережі, ніби з банок. Інфузія без стін банок навколо.',
+            ], deps=['te_provider', 'tc_charm']),
+            Q('te_act', 'thaumicenergistics:arcane_crafting_terminal', 'Магічний термінал створення', [
+                'Термінал крафту + таємний верстак. Аркані рецепти прямо з предметів мережі; жезл лежить у терміналі.',
+            ], deps=['te_terminal', 'tc_workbench']),
+            Q('te_vis', 'thaumicenergistics:vis_interface', 'Інтерфейс Вис-реле', [
+                'Постав на нього Вис-реле (основою до інтерфейсу) — і мережа отримає віс: заряджає жезл у магічному терміналі й живить магічний збирач.',
+            ], deps=['te_act']),
+            Q('te_assembler', 'thaumicenergistics:arcane_assembler', 'Магічний збирач', [
+                'Молекулярний збирач AE2, що вміє аркані рецепти. Віс бере від інтерфейсу Вис-реле — так аркана йде в автокрафт.',
+            ], deps=['te_vis', 'ae_autocraft']),
+            Q('te_knowledge', 'thaumicenergistics:knowledge_inscriber', 'Записувач знань', [
+                'Записує аркані рецепти в &6ядро знань&r — це «шаблон» для магічного збирача. Рецепт має бути вже досліджений.',
+            ], deps=['te_assembler'], items=['thaumicenergistics:knowledge_inscriber', 'thaumicenergistics:knowledge_core']),
+            Q('te_vibration', 'thaumicenergistics:essentia_vibration_chamber', 'Вібраційна камера есенції', [
+                'Живить мережу AE2 есенцією Ignis чи Potentia — у кілька разів вигідніше, ніж палити вугілля.',
+            ], deps=['te_cell'], reward='none'),
+            Q('te_wireless', 'thaumicenergistics:wireless_arcane_crafting_terminal', 'Бездротовий магічний термінал', [
+                'Магічний термінал створення, що працює в радіусі точки бездротового доступу. Прив\'яжи в точці доступу й заряди в заряднику.',
+            ], deps=['te_act'], reward='none'),
         ]),
         Lane('Ars Nouveau', [
             Q('ars_scribe', 'ars_nouveau:scribes_table', 'Стіл писаря', [
