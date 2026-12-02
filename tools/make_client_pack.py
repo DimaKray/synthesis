@@ -12,16 +12,9 @@ SERVER_IP = "87.76.218.216"
 MC, NEOFORGE = "1.21.1", "21.1.267"
 VERSION = "1.0"
 SKIP_MODS = ('directauth',)                      # лише для сервера
-SKIP_PARTS = ('kubejs/exported', '.bak', 'kubejs/server_scripts/capitalism_dump.js',
-              'config/inventoryprofilesnext/87.')   # особисті налаштування слотів Дмитра на сервері
-# Конфіги, які у друзів мають бути іншими, ніж у профілі Дмитра (кладуться замість файлу з профілю)
-CONFIG_OVERRIDES = {
-    # Inventory Profiles Next: без фіолетових стрілок автопоповнення над хотбаром
-    'config/inventoryprofilesnext/inventoryprofiles.json': json.dumps({
-        'ModSettings': {'first_run': False},
-        'AutoRefillSettings': {'auto_refill_enable_horbar_indicator_icons': False},
-    }, indent=4),
-}
+SKIP_PARTS = ('kubejs/exported', '.bak', 'kubejs/server_scripts/capitalism_dump.js')
+# Конфіги, які у друзів мають бути іншими, ніж у профілі Дмитра (шлях → вміст, кладуться замість файлу з профілю)
+CONFIG_OVERRIDES = {}
 
 
 def nbt_string(s):
