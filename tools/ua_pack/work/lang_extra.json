@@ -43,5 +43,9 @@
   "advancement.astralsorcery.lumen_prismatic.description": "Відкрийте призматичний люмен",
   "block.astralsorcery.structure_marker": "Маркер споруди",
   "perk.modifier_type.addition.astralsorcery.negative": " до"
+ },
+ "apotheosis": {
+  "button.apotheosis.activated": "Активно",
+  "button.apotheosis.show_detailed_info": "Детальніше"
  }
 }
