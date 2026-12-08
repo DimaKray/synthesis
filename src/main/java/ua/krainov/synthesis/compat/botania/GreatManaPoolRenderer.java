@@ -25,8 +25,8 @@ public class GreatManaPoolRenderer implements BlockEntityRenderer<GreatManaPoolB
         float fill = pool.getClientFill();
         if (fill <= 0) return;
         TextureAtlasSprite sprite = Minecraft.getInstance().getTextureAtlas(InventoryMenu.BLOCK_ATLAS).apply(MANA);
-        // Усередині басейну: від дна (2/16) до верху стінок (8/16)
-        float y = (2.0f + 5.8f * Math.min(1f, fill)) / 16f;
+        // Усередині басейну: від дна (2/16) до верху стінок (8/16); навіть трохи мани — тонкий шар над дном
+        float y = (2.3f + 5.5f * Math.min(1f, fill)) / 16f;
         float min = 2f / 16f, max = 14f / 16f;
         VertexConsumer vc = buffer.getBuffer(RenderType.translucent());
         Matrix4f m = poseStack.last().pose();

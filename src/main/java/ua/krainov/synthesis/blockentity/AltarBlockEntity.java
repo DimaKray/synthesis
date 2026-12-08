@@ -155,6 +155,15 @@ public abstract class AltarBlockEntity<R extends Recipe<FusionRecipeInput> & Alt
         return mana;
     }
 
+    public int getSource() {
+        return source;
+    }
+
+    /** Прогрес ритуалу у відсотках (0, якщо ритуал не йде). */
+    public int getProgressPercent() {
+        return crafting ? percent() : 0;
+    }
+
     public boolean isManaFull() {
         return mana >= MANA_CAPACITY;
     }

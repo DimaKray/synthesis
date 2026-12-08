@@ -151,5 +151,11 @@
   "message.synthesis.assembler.status.no_output": "Поруч немає інвентаря для результату",
   "message.synthesis.assembler.status.output_full": "Сусідній інвентар заповнений",
   "message.synthesis.stabilizer.status.weak_tier": "Замало сили для душі боса — потрібен Пробуджений або Хаотичний стабілізатор",
-  "message.synthesis.stabilizer.boss": "Душа боса: довший цикл і більше FE, повний лут"
+  "message.synthesis.stabilizer.boss": "Душа боса: довший цикл і більше FE, повний лут",
+  "jade.synthesis.mana": "Мана: %s / %s",
+  "jade.synthesis.source": "Джерело: %s / %s",
+  "jade.synthesis.fluid": "%s: %s / %s мВ",
+  "jade.synthesis.progress": "Ритуал: %s%%",
+  "config.jade.plugin_synthesis.altar": "Запаси вівтаря",
+  "config.jade.plugin_synthesis.great_mana_pool": "Мана Великого басейну"
 }

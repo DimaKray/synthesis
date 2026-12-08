@@ -151,5 +151,11 @@
   "message.synthesis.assembler.status.no_output": "No inventory next to it for the result",
   "message.synthesis.assembler.status.output_full": "Neighbouring inventory is full",
   "message.synthesis.stabilizer.status.weak_tier": "Not enough power for a boss soul — needs an Awakened or Chaotic Soul Stabilizer",
-  "message.synthesis.stabilizer.boss": "Boss soul: longer cycle and more FE, full loot"
+  "message.synthesis.stabilizer.boss": "Boss soul: longer cycle and more FE, full loot",
+  "jade.synthesis.mana": "Mana: %s / %s",
+  "jade.synthesis.source": "Source: %s / %s",
+  "jade.synthesis.fluid": "%s: %s / %s mB",
+  "jade.synthesis.progress": "Ritual: %s%%",
+  "config.jade.plugin_synthesis.altar": "Altar resources",
+  "config.jade.plugin_synthesis.great_mana_pool": "Great Mana Pool mana"
 }

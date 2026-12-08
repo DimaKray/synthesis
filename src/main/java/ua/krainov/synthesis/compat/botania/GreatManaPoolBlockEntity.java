@@ -40,11 +40,12 @@ public class GreatManaPoolBlockEntity extends BlockEntity implements ManaPool, S
     }
 
     public static void serverTick(Level level, BlockPos pos, BlockState state, GreatManaPoolBlockEntity pool) {
-        // Раз на пів секунди повідомляємо клієнтів, якщо рівень мани змінився хоча б на 1%
+        // Раз на пів секунди повідомляємо клієнтів, якщо рівень мани змінився хоча б на 0.1%
+        // (будь-яка мана > 0 — щонайменше 1, щоб навіть трохи мани було видно)
         if (level.getGameTime() % 10 == 0) {
-            int percent = (int) (100L * pool.mana / Math.max(1, pool.capacity));
-            if (percent != pool.lastSyncedPercent) {
-                pool.lastSyncedPercent = percent;
+            int permille = pool.mana <= 0 ? 0 : (int) Math.max(1, 1000L * pool.mana / Math.max(1, pool.capacity));
+            if (permille != pool.lastSyncedPercent) {
+                pool.lastSyncedPercent = permille;
                 level.sendBlockUpdated(pos, state, state, Block.UPDATE_CLIENTS);
             }
         }
