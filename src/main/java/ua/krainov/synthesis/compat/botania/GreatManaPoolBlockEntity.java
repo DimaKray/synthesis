@@ -13,14 +13,21 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
-import velrondevs.botania.api.mana.ManaReceiver;
+import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.ItemStack;
+import velrondevs.botania.api.mana.ManaPool;
+import velrondevs.botania.api.mana.spark.ManaSpark;
+import velrondevs.botania.api.mana.spark.SparkAttachable;
 import ua.krainov.synthesis.config.SynthesisConfig;
+
+import java.util.Optional;
 
 /**
  * Великий басейн мани: величезний запас (100 млн / 500 млн / 2 млрд). Приймає постріли розповсюджувачів,
  * сам роздає ману сусіднім приймачам (розповсюджувачам, вівтарям, басейнам Ботанії). Редстоун — лише зберігати.
+ * Для Ботанії це справжній басейн (ManaPool): його бачать розподілювач мани та іскри, а зверху можна поставити іскру.
  */
-public class GreatManaPoolBlockEntity extends BlockEntity implements ManaReceiver, ManaSpace {
+public class GreatManaPoolBlockEntity extends BlockEntity implements ManaPool, SparkAttachable, ManaSpace {
     private final int capacity;
     private int mana;
     /** Заповненість, яку бачить клієнт (0..1) — для малювання рівня мани. */
@@ -42,8 +49,9 @@ public class GreatManaPoolBlockEntity extends BlockEntity implements ManaReceive
             }
         }
         if (pool.mana <= 0 || level.hasNeighborSignal(pos)) return;
+        // Між великими басейнами не ганяємо; розподілювачу Ботанії теж не віддаємо — він повернув би частину назад
         int sent = ManaTransfer.pushToNeighbours(level, pos, pool.mana, SynthesisConfig.MANA_TRANSFER_RATE.get(),
-                r -> r instanceof GreatManaPoolBlockEntity); // між великими басейнами не ганяємо
+                r -> r instanceof GreatManaPoolBlockEntity || ManaTransfer.isSplitter(r));
         if (sent > 0) {
             pool.mana -= sent;
             pool.setChanged();
@@ -118,6 +126,49 @@ public class GreatManaPoolBlockEntity extends BlockEntity implements ManaReceive
     @Override
     public int manaSpace() {
         return capacity - mana;
+    }
+
+    // --- ManaPool ---
+
+    @Override
+    public boolean isOutputtingPower() {
+        return false;
+    }
+
+    @Override
+    public int getMaxMana() {
+        return capacity;
+    }
+
+    @Override
+    public Optional<DyeColor> getColor() {
+        return Optional.empty();
+    }
+
+    @Override
+    public void setColor(Optional<DyeColor> color) {
+    }
+
+    // --- іскра Ботанії ---
+
+    @Override
+    public boolean canAttachSpark(ItemStack stack) {
+        return true;
+    }
+
+    @Override
+    public int getAvailableSpaceForMana() {
+        return Math.max(0, capacity - mana);
+    }
+
+    @Override
+    public ManaSpark getAttachedSpark() {
+        return BotaniaCompat.sparkAbove(level, worldPosition);
+    }
+
+    @Override
+    public boolean areIncomingTranfersDone() {
+        return false; // як у басейну Ботанії: басейн приймає, скільки дадуть
     }
 
     // --- збереження ---

@@ -437,6 +437,10 @@ public abstract class AltarBlockEntity<R extends Recipe<FusionRecipeInput> & Alt
     // --- тік ---
 
     public static void serverTick(Level level, BlockPos pos, BlockState state, AltarBlockEntity<?> altar) {
+        // Іскра Ботанії на вівтарі тягне ману з іскор на басейнах (як Пластина Терри)
+        if (ModCompat.BOTANIA && !altar.isManaFull()) {
+            ua.krainov.synthesis.compat.botania.BotaniaCompat.pullFromSparks(altar);
+        }
         if (altar.crafting && level instanceof ServerLevel serverLevel) {
             altar.tickRitual(serverLevel);
         }

@@ -20,6 +20,11 @@ public final class ManaTransfer {
         return 1000;
     }
 
+    /** Розподілювач мани Ботанії (ManaSplitterBlockEntity; класу немає в стабах — звіряємо за назвою). */
+    public static boolean isSplitter(ManaReceiver receiver) {
+        return receiver.getClass().getSimpleName().equals("ManaSplitterBlockEntity");
+    }
+
     @Nullable
     public static ManaReceiver find(Level level, BlockPos pos, @Nullable Direction side) {
         return level.getCapability(BotaniaCapabilities.MANA_RECEIVER, pos, side);

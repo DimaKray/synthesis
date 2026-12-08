@@ -98,6 +98,7 @@ public final class BotaniaMachines {
 
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
         event.registerBlockEntity(BotaniaCapabilities.MANA_RECEIVER, GREAT_POOL_BE.get(), (be, side) -> be);
+        event.registerBlockEntity(BotaniaCapabilities.SPARK_ATTACHABLE, GREAT_POOL_BE.get(), (be, side) -> be);
         event.registerBlockEntity(BotaniaCapabilities.MANA_RECEIVER, DRACONIC_SPREADER_BE.get(), (be, side) -> be);
         event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, GREENHOUSE_BE.get(), (be, side) -> be.getAutomation());
     }
