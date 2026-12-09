@@ -26,6 +26,7 @@ import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -51,6 +52,7 @@ import ua.krainov.synthesis.block.SoulStabilizerBlock;
 import ua.krainov.synthesis.block.StabilizerTier;
 import ua.krainov.synthesis.config.SynthesisConfig;
 import ua.krainov.synthesis.core.SoulRules;
+import ua.krainov.synthesis.mixin.LivingEntityInvoker;
 import ua.krainov.synthesis.registry.ModBlockEntities;
 
 import java.util.ArrayList;
@@ -341,8 +343,30 @@ public class SoulStabilizerBlockEntity extends BlockEntity {
                 .withLuck(player.getLuck())
                 .create(LootContextParamSets.ENTITY);
         List<ItemStack> drops = new ArrayList<>(table.getRandomItems(params));
+        drops.addAll(rollCodedLoot(level, mob, source));
         player.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
         return drops;
+    }
+
+    /**
+     * Лут, який моб кидає прямо в коді (dropCustomDeathLoot), а не з таблиці луту — так роблять
+     * культисти Таумкрафту та інші моди. Предмети перехоплюємо через captureDrops, у світ вони не падають.
+     */
+    private static List<ItemStack> rollCodedLoot(ServerLevel level, LivingEntity mob, DamageSource source) {
+        List<ItemStack> result = new ArrayList<>();
+        List<ItemEntity> captured = new ArrayList<>();
+        mob.captureDrops(captured);
+        try {
+            ((LivingEntityInvoker) mob).synthesis$dropCustomDeathLoot(level, source, true);
+        } catch (Throwable t) {
+            // Чужий код може не чекати моба поза світом — тоді просто без цього луту
+        } finally {
+            mob.captureDrops(null);
+        }
+        for (ItemEntity item : captured) {
+            if (!item.getItem().isEmpty()) result.add(item.getItem().copy());
+        }
+        return result;
     }
 
     private boolean hasOutput(ServerLevel level) {
