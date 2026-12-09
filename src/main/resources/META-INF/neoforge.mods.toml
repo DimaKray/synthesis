@@ -11,6 +11,9 @@ description = '''
 Машини й вівтарі, що об'єднують моди збірки Capitalism: мана Ботанії, джерело Ars Nouveau, енергія FE та обертання Create в одній системі.
 '''
 
+[[mixins]]
+config = "synthesis.mixins.json"
+
 [[dependencies.synthesis]]
 modId = "neoforge"
 type = "required"

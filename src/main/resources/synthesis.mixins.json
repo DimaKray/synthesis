@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "ua.krainov.synthesis.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TEUpgradeSlotMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
