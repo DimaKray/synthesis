@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "tc4modern:elemental_axe",
+    "tc4modern:elemental_sword",
+    "tc4modern:thaumium_axe",
+    "tc4modern:thaumium_sword",
+    "tc4modern:void_axe",
+    "tc4modern:void_sword",
+    "ttinkerer:blood_sword",
+    "ttinkerer:ichor_axe",
+    "ttinkerer:ichor_axe_gem",
+    "ttinkerer:ichor_sword",
+    "ttinkerer:ichor_sword_gem"
+  ]
+}

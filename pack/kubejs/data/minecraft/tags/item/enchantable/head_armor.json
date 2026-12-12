@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "tc4modern:cultist_leader_helmet",
+    "tc4modern:cultist_plate_helmet",
+    "tc4modern:cultist_robe_helmet",
+    "tc4modern:fortress_helmet",
+    "tc4modern:goggles",
+    "tc4modern:thaumium_helmet",
+    "tc4modern:void_helmet",
+    "tc4modern:void_robe_helm",
+    "ttinkerer:ichorcloth_helm",
+    "ttinkerer:ichorcloth_helm_gem",
+    "ttinkerer:revealing_helm"
+  ]
+}

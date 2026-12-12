@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "tc4modern:boots_traveller",
+    "tc4modern:cultist_boots",
+    "tc4modern:robe_boots",
+    "tc4modern:thaumium_boots",
+    "tc4modern:void_boots",
+    "ttinkerer:ichorcloth_boots",
+    "ttinkerer:ichorcloth_boots_gem"
+  ]
+}

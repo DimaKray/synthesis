@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tc4modern:cultist_leader_chestplate",
+    "tc4modern:cultist_plate_chestplate",
+    "tc4modern:cultist_robe_chestplate",
+    "tc4modern:fortress_chestplate",
+    "tc4modern:robe_chest",
+    "tc4modern:thaumium_chestplate",
+    "tc4modern:void_chestplate",
+    "tc4modern:void_robe_chest",
+    "ttinkerer:ichorcloth_chest",
+    "ttinkerer:ichorcloth_chest_gem"
+  ]
+}

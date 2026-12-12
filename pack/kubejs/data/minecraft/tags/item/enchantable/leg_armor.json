@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tc4modern:cultist_leader_leggings",
+    "tc4modern:cultist_plate_leggings",
+    "tc4modern:cultist_robe_leggings",
+    "tc4modern:fortress_leggings",
+    "tc4modern:robe_legs",
+    "tc4modern:thaumium_leggings",
+    "tc4modern:void_leggings",
+    "tc4modern:void_robe_legs",
+    "ttinkerer:ichorcloth_legs",
+    "ttinkerer:ichorcloth_legs_gem"
+  ]
+}
