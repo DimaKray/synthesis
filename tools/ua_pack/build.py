@@ -123,6 +123,24 @@ lang_extra = {}
 le = os.path.join(WORK, 'lang_extra.json')
 if os.path.exists(le):
     lang_extra = json.load(open(le, encoding='utf-8'))
+# Виправлення багів (робить fix_lang.py): плейсхолдери, назви англійською, латиниця в кириличних словах
+lf = os.path.join(WORK, 'lang_fixes.json')
+if os.path.exists(lf):
+    for ns, d in json.load(open(lf, encoding='utf-8')).items():
+        lang_extra.setdefault(ns, {}).update(d)
+LAT2CYR = str.maketrans('aceopxyACEHKMOPTXB', 'асеорхуАСЕНКМОРТХВ')
+
+
+def dehomo(s):
+    # латинська «c», «M» тощо всередині кириличного слова → кирилиця (не чіпаємо §коди, %s, $(...))
+    def fix(m):
+        w = m.group(0)
+        if not re.search('[А-Яа-яЁёІіЇїЄєҐґ]', w) or re.search('[A-Za-z]{2}', w):
+            return w
+        if re.search('[^aceopxyACEHKMOPTXBА-Яа-яЁёІіЇїЄєҐґ]', w):
+            return w
+        return w.translate(LAT2CYR)
+    return re.sub(r'(?<!§)(?<![%\w$])[A-Za-zА-Яа-яЁёІіЇїЄєҐґ]+', fix, s)
 
 total = 0
 for ns in sorted(set(keys) | set(existing) | set(book_lang) | set(uk_fill) | set(lang_extra)):
@@ -132,6 +150,7 @@ for ns in sorted(set(keys) | set(existing) | set(book_lang) | set(uk_fill) | set
     ru = dict(uk_fill.get(ns, {}))
     ru.update(existing.get(ns, {}))
     ru.update(new)
+    ru = {k: dehomo(v) for k, v in ru.items()}
     if not ru:
         continue
     d = os.path.join(PACK, 'assets', ns, 'lang')
