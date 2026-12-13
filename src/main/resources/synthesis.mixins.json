@@ -6,7 +6,9 @@
   "mixins": [
     "TEUpgradeSlotMixin",
     "LivingEntityInvoker",
-    "ZombieConversionMixin"
+    "ZombieConversionMixin",
+    "IC2ElectricArmorMixin",
+    "IC2QuantumArmorMixin"
   ],
   "injectors": {
     "defaultRequire": 0

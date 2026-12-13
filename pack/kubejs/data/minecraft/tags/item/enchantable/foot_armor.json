@@ -7,6 +7,10 @@
     "tc4modern:thaumium_boots",
     "tc4modern:void_boots",
     "ttinkerer:ichorcloth_boots",
-    "ttinkerer:ichorcloth_boots_gem"
+    "ttinkerer:ichorcloth_boots_gem",
+    "ic2:quantum_boots",
+    "ic2:nano_boots",
+    "ic2r_addons:advanced_nano_boots",
+    "ic2r_addons:advanced_quantum_boots"
   ]
 }
