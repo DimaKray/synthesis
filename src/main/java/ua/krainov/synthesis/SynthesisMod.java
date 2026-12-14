@@ -47,9 +47,25 @@ public class SynthesisMod {
             ua.krainov.synthesis.compat.botania.BotaniaMachines.register(modBus);
         }
         modBus.addListener(SynthesisMod::registerCapabilities);
+        modBus.addListener(SynthesisMod::stackablePotionsAndSoups);
         container.registerConfig(ModConfig.Type.COMMON, SynthesisConfig.COMMON_SPEC, "synthesis-common.toml");
         container.registerConfig(ModConfig.Type.SERVER, SynthesisConfig.SERVER_SPEC, "synthesis-server.toml");
         LOGGER.info("Capitalism: Синтез завантажується");
+    }
+
+    /**
+     * Зілля й супи складаються до 16 (прохання гравців). Ванілла сама правильно віддає пляшку/миску
+     * при вживанні зі стаку (PotionItem, Player.eat → usingConvertsTo), тож міняємо лише розмір стаку.
+     * Компонент за замовчуванням не синхронізується — мод має бути і на сервері, і в клієнті.
+     */
+    private static void stackablePotionsAndSoups(net.neoforged.neoforge.event.ModifyDefaultComponentsEvent event) {
+        for (net.minecraft.world.item.Item item : new net.minecraft.world.item.Item[]{
+                net.minecraft.world.item.Items.POTION, net.minecraft.world.item.Items.SPLASH_POTION,
+                net.minecraft.world.item.Items.LINGERING_POTION, net.minecraft.world.item.Items.MUSHROOM_STEW,
+                net.minecraft.world.item.Items.RABBIT_STEW, net.minecraft.world.item.Items.BEETROOT_SOUP,
+                net.minecraft.world.item.Items.SUSPICIOUS_STEW}) {
+            event.modify(item, b -> b.set(net.minecraft.core.component.DataComponents.MAX_STACK_SIZE, 16));
+        }
     }
 
     /** Відкриваємо інвентарі п'єдестала й вівтаря для хоперів, труб і жолобів Create. */
