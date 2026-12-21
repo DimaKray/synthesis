@@ -1,0 +1,468 @@
+38	Bricks
+35	Small Tiles
+34	Tiles
+34	Ornate
+33	Panel
+33	Pillar
+32	Dent
+32	Small Bricks
+31	Circular
+31	Prism
+31	Layers
+30	Encased Bricks
+30	Arrayed Bricks
+30	Big Tile
+30	Trodden Bricks
+30	Jellybean
+30	Small Disordered Tiles
+30	Twisted
+30	Slanted
+30	Cracked
+30	Mosaic
+30	Wide Bricks
+30	French 2
+30	French 1
+30	Braid
+30	Disordered Tiles
+30	Road
+30	Weathered Bricks
+28	Cracked Bricks
+28	Celtic
+28	Zag
+28	Cuts
+15	Egregious
+15	Caution
+15	Shipping Crate
+15	Machine
+15	Scaffold
+15	Raw
+15	Thermal
+15	Bolted
+9	Plate
+6	Brick
+5	Smooth
+5	Cobble
+5	Large Bricks
+3	Embossed
+3	Bevel
+3	Simple
+3	Medium Tiles
+3	Black Space
+3	Purple Space
+3	Gold-Encrusted
+3	Marker
+3	Chiseled
+3	Platform
+3	Zelda
+2	Brick Wear
+2	Gold Decor 3
+2	Glowing Vent
+2	Ornate Tiles
+2	Face 14
+2	Plain-Capped Plain Pillar
+2	Bismuth
+2	Skull Landscape
+2	Vent
+2	Mosaic Stand
+2	Damaged Bricks
+2	Block
+2	Greek-Capped Greek Pillar
+2	Small
+2	Gold Decor 4
+2	Pattern 2
+2	Decor Block
+2	Platform Tiles
+2	Camo
+2	Face 12
+2	Creeper Stand
+2	White Caution
+2	Plain-Capped Greek Pillar
+2	Thick Grid
+2	Waves
+2	Skulls
+2	Small Ingot
+2	Hieroglyphs 3
+2	Pillar Decorated
+2	Hieroglyphs 6
+2	Shiny Panel
+2	Rusty Scaffold
+2	Glyphs
+2	Brick Faded
+2	Face 9
+2	Riveted Plates
+2	Scribed Pillar
+2	Bricks Wear
+2	Striped
+2	Greek-Capped Plain Pillar
+2	Fan (Fast)
+2	Hieroglyphs 4
+2	Face 8
+2	Tile
+2	Face 5
+2	Light Small Tiles
+2	Construction
+2	Large Pillar
+2	Face 11
+2	Eye
+2	Face 1
+2	Bricks Chaotic
+2	Secluded Camo
+2	Skull 1
+2	Coin (Heads)
+2	Indent
+2	Horizontal
+2	Rough
+2	Decor
+2	Masonry
+2	Eye of Horus
+2	Face 7
+2	Coin (Tails)
+2	Face 15
+2	Bird
+2	Landscape 1
+2	Face 4
+2	Halo
+2	Cracked Plate
+2	Stand
+2	Pattern 1
+2	Thin Grid
+2	Metallic
+2	Large Ingot
+2	Plates
+2	Dark Crate
+2	Hieroglyphs 5
+2	Face 13
+2	Light Crate
+2	Face 6
+2	Rune
+2	Gold Decor 2
+2	Small Tile
+2	Fancy Tiles
+2	Blocks
+2	Face 3
+2	Light Medium Tiles
+2	Vents
+2	Ornamental Pillar
+2	Face 2
+2	Face 10
+2	Chunks
+2	Face 16
+2	Hieroglyphs 2
+2	Gold Decor 1
+2	Man with Staff
+2	Hieroglyphs 1
+2	Column
+1	Yellow Line
+1	Blue
+1	Pink Studded
+1	Wood-Framed
+1	Dark Panel
+1	Cubit 7
+1	Grimstone
+1	Direction Left
+1	Wall Panel
+1	Ensouled Tallow
+1	Biohazard
+1	Gear
+1	Arranged Blood Rune
+1	Wireframe
+1	Metal Column
+1	Small Meat Bricks
+1	Rusty Plate
+1	Black Diagonal
+1	Pink Tile
+1	Holystone
+1	Cell
+1	Shiny
+1	Fan (Off)
+1	Small Nether Brick made of Meat
+1	Megacell Battery
+1	Cubit 2
+1	Thick Cage
+1	Cubit 9
+1	Cubit 15
+1	Stars
+1	Pink Rocky
+1	Oldetimey Server
+1	Frameless
+1	Blood Rune Tiles
+1	Red Diagonal
+1	Ornate Steel
+1	Bevel Skeleton
+1	Orange Caution
+1	Rust
+1	Reinforced Dirt
+1	Asymmetrical Leaded Glass
+1	Six-Pack
+1	Direction Right
+1	Under Construction
+1	Bloody Rock
+1	Gray-Bordered
+1	Ornate 2
+1	Engineer's Pipes
+1	Decor-Capped Greek Pillar
+1	Caution-Framed Plates
+1	Rough Plate
+1	Cubit 6
+1	Infernally Arcane
+1	Extremely Corroded Panels
+1	Radial Carved Blood Rune
+1	Sloppy Plating
+1	French
+1	Yellow Bricks
+1	ME Controller
+1	Bubble
+1	Thaumium
+1	Dark Meat Bricks
+1	Stone Lava Brick
+1	Purple Wireframe
+1	Routes
+1	Spikes
+1	Nether Bricks
+1	Cubit 11
+1	Dotted Rusty Plate
+1	chisels all variants in the carving group
+1	Convexed Pillar
+1	Fine Thaumaturge's Emblem
+1	Metal Plates
+1	Large Steel
+1	Cyan Screen
+1	Christmas Lights
+1	Box
+1	Cubit 14
+1	Small Red Nether Brick made of Meat
+1	Weathered
+1	Fan (Still)
+1	Blocks Rough
+1	Cracked Rock leaking Eldritch Glow
+1	Small-Concaved Pillar
+1	Horizontally Striked
+1	Vertical Bricks
+1	Mortarless Bricks
+1	Straight
+1	White Rose
+1	Segmented Rusty Plates
+1	chisels exact block matches only
+1	Streaks
+1	Tiles Large Bismuth
+1	Frameless Topper
+1	Disordered Bricks
+1	Blood-Splatted Rocky
+1	Mysterious Cube
+1	Cloud
+1	Single Rune
+1	Ice Ice Ice
+1	Double Yellow Line
+1	Modern Fence
+1	Fence
+1	Red Large Bricks
+1	Cubit 1
+1	Cubit 3
+1	Raw Meat
+1	Organic Chunks
+1	Carved Blood Rune
+1	Pink Petals
+1	Lattice
+1	Glowing Moon
+1	Yellow-Black Caution Stripes
+1	Red Nether Brick made of Meat
+1	Beveled Tile
+1	Vertical
+1	Plate Rough
+1	Simple Pillar
+1	Metal Box
+1	Meat Bricks
+1	Cells
+1	Rainbowliciously Wavy
+1	Voltage
+1	Gears & Flywheels
+1	Explosion
+1	Convexed-Capped Plain Pillar
+1	Dungeon
+1	Crossed
+1	Cubit 13
+1	Exhaust Plating
+1	Blue Shale
+1	Info Console
+1	Half-Weathered
+1	Small Steel
+1	Flaky
+1	Half-Weathered Big Tile
+1	Small Brick
+1	Gray Screen
+1	Red Small Bricks
+1	Fuzz Screen
+1	Rusty Bolted Plates
+1	Bloody Blue
+1	Smooth Tallow
+1	Braaainz
+1	Fall
+1	Ornate Pattern
+1	Steel-Framed
+1	Barbed Wire
+1	Small Red Nether Brick
+1	Totem Faces
+1	Meat
+1	Purple ME Controller
+1	Light
+1	Old Vents
+1	Cryogenic
+1	Grinder
+1	Four Tile
+1	Radiation
+1	Crushed
+1	Reinforced Cobble
+1	Black Strips
+1	Dark Red
+1	Japanese 2
+1	Sturdy
+1	Pipes
+1	Fire
+1	Greek-Capped Wide Pillar
+1	Disordered Metal Bits
+1	Disordered Nether Bricks
+1	Wall Vents
+1	Fancy Leaves
+1	Blue Streaked
+1	Brown Lava Brick
+1	Sound
+1	Insulation
+1	Classic Panel Blood Rune
+1	Christmas Balls
+1	Rocky
+1	Big Tiled
+1	Falling
+1	Purple Plates
+1	Classic Thin
+1	French Creeper
+1	Map (Eastern)
+1	Gold-Plated Circuit
+1	Rough Blocks
+1	Tallow
+1	Cubit 5
+1	Light Panel
+1	Classic
+1	Cubit 4
+1	Slightly Rusty Plate
+1	Decor-Capped Wide Pillar
+1	Temporal Conduit
+1	Bevel Creeper
+1	Blue Lava Brick
+1	Weathered Tiles
+1	Red Nether Brick
+1	Cart
+1	Death
+1	Large Ornate
+1	Fan (Malfunctioning)
+1	Cubit 10
+1	Massive Hexagonal Plating
+1	Door
+1	Ornate 1
+1	Brick-Topped Dirt
+1	Smooth Creeper
+1	Red Rose
+1	Japanese
+1	Hate
+1	Emboss
+1	Pink Heart
+1	Rusty Grate
+1	Industrial Relic
+1	Iron Fence
+1	Grate
+1	Plain-Capped Wide Pillar
+1	Floral
+1	Blood Rune Bricks
+1	Small Broken
+1	Diagonal Plates
+1	Horizontal Streaks
+1	Gold-Framed Purple Plates
+1	Vertical Streaks
+1	Moon
+1	Varied Bricks
+1	Neon Panel
+1	Shiny Plates
+1	Weathered Big Tile
+1	Tiles Medium Bismuth
+1	Aged Bricks
+1	Fabulously Wavy
+1	Massive Fan
+1	Small Pipes
+1	Poison
+1	Chinese
+1	Tape Drive
+1	Cubit 12
+1	Black Scaled Plates
+1	Gray Rocky
+1	Blue-Framed Circuit
+1	Gray Rock
+1	Neon
+1	Plain
+1	Cell Bismuth
+1	Nether Brick made of Meat
+1	Amber
+1	Blank Rune
+1	Happy Souls
+1	Map (Western)
+1	Crate
+1	Glowing Symbols
+1	Bisected
+1	Companion Cube
+1	Vertical Layers
+1	Disordered Purple Bits
+1	Floor Tile
+1	French Alt
+1	Screen
+1	Orange-White Caution Stripes
+1	AE2 Controller
+1	Acid
+1	Opening
+1	Guts
+1	Dead Leaves
+1	Pink Marker
+1	Oxygen
+1	Red Rock
+1	Decor-Capped Plain Pillar
+1	Blue Plates
+1	Chunky
+1	Dotted Panel
+1	Red Caution
+1	Double White Line
+1	Circuit
+1	Weathered Bisected
+1	Tiled
+1	Raw Guts
+1	Pink Steel
+1	Shale
+1	Checker Tile
+1	Cubit 8
+1	Hex
+1	Large Pipes
+1	Cables
+1	Black Large Bricks
+1	Roundel
+1	Shiny Plate
+1	Pink Cracks
+1	Blood-Spattered
+1	Sunken
+1	Large Rusty Scaffold
+1	Extremely Rusted Panels
+1	Streaked
+1	Flame
+1	Nasty Nazca Lines
+1	White Line
+1	Gem
+1	Engraved Moon
+1	Generic
+1	Greek
+1	Dark Lava Brick
+1	Engraved Symbols
+1	Stone-Framed
+1	No Entry
+1	Large Tile
+1	Goldeye
+1	Small Uneven Tiles
+1	Blue Circuits
+1	Love
+1	Bounded Planks
+1	Blue Wireframe
+1	Black Small Bricks

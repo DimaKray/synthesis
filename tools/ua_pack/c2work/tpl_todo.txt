@@ -1,0 +1,551 @@
+Agon {X}	color
+Antiblock Block - {X}	color
+Arched {X} Stained Glass Pane Pillar	color
+Arched {X} Stained Glass Pillar	color
+Barky {X} Carpet	color
+Barky {X} Wool	color
+Blocky {X} Carpet	color
+Blocky {X} Wool	color
+Bolted {X} Concrete	color
+Bundled {X} Carpet	color
+Bundled {X} Wool	color
+Chiseled {X} Terracotta	color
+Circular {X} Stained Glass	color
+Circular {X} Stained Glass Pane	color
+Circular {X} Terracotta	color
+Colored Bricks ({X})	color
+Colored Coal Block ({X})	color
+Colored Cobblestone ({X})	color
+Colored Glowstone ({X})	color
+Colored Lapis Block ({X})	color
+Colored Obsidian ({X})	color
+Colored Planks ({X})	color
+Colored Quartz Block ({X})	color
+Colored Redstone Block ({X})	color
+Colored Redstone Lamp ({X})	color
+Colored Sand - {X}	color
+Colored Soul Sand ({X})	color
+Colored Stone ({X})	color
+Colored Stone Bricks ({X})	color
+Cornered {X} Carpet	color
+Cornered {X} Wool	color
+Crafted {X} Carpet	color
+Crafted {X} Wool	color
+Creeper {X} Concrete	color
+Cross Haired {X} Carpet	color
+Cross Haired {X} Wool	color
+Crossed {X} Terracotta	color
+Cubed {X} Carpet	color
+Cubed {X} Wool	color
+Curled {X} Terracotta	color
+Cut {X} Terracotta	color
+Cyber Light Bar (Vertical) {X}	color
+Cyber Light Bar {X}	color
+Cyber Light Flat {X}	color
+Cyber Light Panel {X}	color
+Cyber Light {X}	color
+Cyber Light ◇ {X}	color
+Decorated {X} Glazed Terracotta	color
+Decorated {X} Terracotta	color
+Deepslate {X} Xychorium Ore	color
+Dynamic {X} Edge Light (bottom)	color
+Dynamic {X} Edge Light (top)	color
+Fancy {X} Stained Glass	color
+Fancy {X} Stained Glass Pane	color
+Futura Circuit - {X}	color
+Grid {X} Concrete	color
+Grill {X} Concrete	color
+Harsh Quilted {X} Carpet	color
+Harsh Quilted {X} Wool	color
+Hazard {X} Concrete	color
+Hexagonical {X} Glazed Terracotta	color
+Hexagonical {X} Terracotta	color
+Illuminant {X} Block	color
+Illuminant {X} Block (Inverted)	color
+Illuminant {X} Column	color
+Illuminant {X} Fixture	color
+Illuminant {X} Panel	color
+Illuminant {X} Rod	color
+Illuminant {X} Slab	color
+Inscribed {X} Terracotta	color
+Kivi {X} Xychorium Ore	color
+Knitted {X} Carpet	color
+Knitted {X} Wool	color
+Lab Link 19 {X}	color
+Lapis Caelestis ({X})	color
+Large Diamond {X} Stained Glass	color
+Large Diamond {X} Stained Glass Pane	color
+Layered {X} Terracotta	color
+Matte {X} Bricks	color
+Matte {X} Shiny Bricks	color
+Matte {X} Shiny Layers	color
+Minimized {X} Glazed Terracotta	color
+Mosaic {X} Concrete	color
+Myst {X}	color
+Number Decal {X}	color
+Ornate {X} Stained Glass	color
+Ornate {X} Stained Glass Pane	color
+Patched {X} Carpet	color
+Patched {X} Wool	color
+Paved {X} Glazed Terracotta	color
+Pegged {X} Concrete	color
+Railed {X} Concrete	color
+Raster {X} Stained Glass	color
+Raster {X} Stained Glass Pane	color
+Reactor 1 {X}	color
+Reactor 7 {X}	color
+Rectangle {X} Carpet	color
+Rectangle {X} Wool	color
+Reinforced {X} Concrete	color
+Ribbled {X} Carpet	color
+Ribbled {X} Wool	color
+Runic Voidstone - {X}	color
+Rusted {X} Concrete	color
+Scaled {X} Carpet	color
+Scaled {X} Wool	color
+Shrunken {X} Glazed Terracotta	color
+Simple {X} Light Bulb	color
+Small {X} Stained Glass	color
+Small {X} Stained Glass Pane	color
+Small {X} Terracotta Tiles	color
+Smooth {X} Concrete	color
+Smooth {X} Plastic Construction Brick™	color
+Soft {X} Carpet	color
+Soft {X} Wool	color
+Square {X} Stained Glass	color
+Square {X} Stained Glass Pane	color
+Stacked {X} Concrete	color
+Starry {X} Glazed Terracotta	color
+Starry {X} Terracotta	color
+Stop {X} Concrete	color
+Stringed {X} Carpet	color
+Stringed {X} Wool	color
+Striped {X} Concrete	color
+Tiled {X} Carpet	color
+Tiled {X} Stained Glass	color
+Tiled {X} Stained Glass Pane	color
+Tiled {X} Wool	color
+Tinted Glass {X}	color
+Triangular {X} Terracotta	color
+Tripped {X} Carpet	color
+Tripped {X} Wool	color
+Vertical Stiped {X} Stained Glass	color
+Vertical Stiped {X} Stained Glass Pane	color
+Warning {X} Concrete	color
+Waved {X} Glazed Terracotta	color
+Wickered {X} Carpet	color
+Wickered {X} Wool	color
+Windmill {X} Carpet	color
+Windmill {X} Wool	color
+Wired {X} Concrete	color
+Woolen Clay - {X}	color
+Woved {X} Carpet	color
+Woved {X} Wool	color
+Woven {X} Stained Glass	color
+Woven {X} Stained Glass Pane	color
+XyCraft {X}	color
+Zeno Hex {X}	color
+Zeno {X} 1	color
+Zeno {X} 10 [Pillar]	color
+Zeno {X} 11	color
+Zeno {X} 12	color
+Zeno {X} 13 [Pillar]	color
+Zeno {X} 14 [Pillar]	color
+Zeno {X} 15 [Pillar]	color
+Zeno {X} 16	color
+Zeno {X} 17 (CTM)	color
+Zeno {X} 18 (CTM)	color
+Zeno {X} 19 (CTM)	color
+Zeno {X} 2 [Pillar]	color
+Zeno {X} 20 [Pillar]	color
+Zeno {X} 3 [Pillar]	color
+Zeno {X} 4 [Pillar]	color
+Zeno {X} 5 [Pillar]	color
+Zeno {X} 6 (CTM)	color
+Zeno {X} 7 [Pillar]	color
+Zeno {X} 8 [Pillar]	color
+Zeno {X} 9	color
+Zeno {X} Base	color
+Zeon {X} 1	color
+Zeon {X} 10 (CTM)	color
+Zeon {X} 2 [Pillar]	color
+Zeon {X} 3 [Pillar]	color
+Zeon {X} 4	color
+Zeon {X} 5	color
+Zeon {X} 6 [Pillar]	color
+Zeon {X} 7	color
+Zeon {X} 8 (CTM)	color
+Zeon {X} 9 (CTM)	color
+Zeon {X} Base (CTM)	color
+Zoea 1 {X}	color
+Zoea 2 {X}	color
+Zoea 3 {X}	color
+Zoea Base {X}	color
+Zome {X} 1 (CTM)	color
+Zome {X} 2 (CTM)	color
+Zome {X} 3	color
+Zome {X} 4 (CTM)	color
+Zome {X} 5 (CTM)	color
+Zome {X} 6	color
+Zome {X} Base (CTM)	color
+{X} Actually Additions Manual Pattern	color
+{X} Aluminum Bricks	color
+{X} Aluminum Pillar	color
+{X} Aluminum Tiles	color
+{X} Aluminum Trim	color
+{X} Bevels	color
+{X} Bundle	color
+{X} Carpet - Legacy	color
+{X} Carpet - Llama	color
+{X} Carpets	color
+{X} Caution Block	color
+{X} Clover	color
+{X} Cobblestone	color
+{X} Concrete	color
+{X} Concrete - Arrayed Bricks	color
+{X} Concrete - Big Tile	color
+{X} Concrete - Braid	color
+{X} Concrete - Bricks	color
+{X} Concrete - Celtic	color
+{X} Concrete - Circular	color
+{X} Concrete - Cracked	color
+{X} Concrete - Cracked Bricks	color
+{X} Concrete - Cuts	color
+{X} Concrete - Dent	color
+{X} Concrete - Disordered Tiles	color
+{X} Concrete - Encased Bricks	color
+{X} Concrete - French 1	color
+{X} Concrete - French 2	color
+{X} Concrete - Jellybean	color
+{X} Concrete - Layers	color
+{X} Concrete - Mosaic	color
+{X} Concrete - Ornate	color
+{X} Concrete - Panel	color
+{X} Concrete - Pillar	color
+{X} Concrete - Prism	color
+{X} Concrete - Road	color
+{X} Concrete - Slanted	color
+{X} Concrete - Small Bricks	color
+{X} Concrete - Small Disordered Tiles	color
+{X} Concrete - Small Tiles	color
+{X} Concrete - Tiles	color
+{X} Concrete - Trodden Bricks	color
+{X} Concrete - Twisted	color
+{X} Concrete - Weathered Bricks	color
+{X} Concrete - Wide Bricks	color
+{X} Concrete - Zag	color
+{X} Concrete Bricks	color
+{X} Concrete Panel	color
+{X} Concrete Pillar	color
+{X} Concrete Slab	color
+{X} Concrete Stairs	color
+{X} Concrete Tiles	color
+{X} Concrete Wall	color
+{X} Cooking Table	color
+{X} Crystal Cluster	color
+{X} Crystal Shard	color
+{X} Cultivator	color
+{X} Cushion	color
+{X} Cut Plating	color
+{X} Cut Plating Slab	color
+{X} Cut Plating Stairs	color
+{X} Drill	color
+{X} Drill Pattern	color
+{X} Dye Input	color
+{X} Dyed Glass - Bubble	color
+{X} Dyed Glass - Fancy Panel	color
+{X} Dyed Glass - Forestry	color
+{X} Dyed Glass - Panel	color
+{X} Dyed Glass - Transparent	color
+{X} Dyed Glass Pane - Bubble	color
+{X} Dyed Glass Pane - Fancy Panel	color
+{X} Dyed Glass Pane - Fancy Quad	color
+{X} Dyed Glass Pane - Panel	color
+{X} Dyed Glass Pane - Quad	color
+{X} Dyed Glass Pane - Transparent	color
+{X} Dyes	color
+{X} Freesia	color
+{X} Fridge	color
+{X} Gelatin	color
+{X} Glass Door	color
+{X} Glass Trapdoor	color
+{X} Glazed Terracotta	color
+{X} Glazed Terracotta Pillar Sides	color
+{X} Glazed Terracotta Pillar Top	color
+{X} Glazed Terracotta Shards	color
+{X} Glazed Terracotta Smooth Tiles	color
+{X} Glazed Terracotta Tiles	color
+{X} Grass	color
+{X} Grass Seeds	color
+{X} Gummy Ring	color
+{X} Hammer	color
+{X} Hammer (Grip)	color
+{X} Hammer (Head)	color
+{X} Harness	color
+{X} Heartpulse Belt	color
+{X} Hex Plating - Hex Base	color
+{X} Hex Plating - Hex New	color
+{X} Immortal Aluminum	color
+{X} Immortal Stone	color
+{X} Industrial Blinking LED	color
+{X} Industrial LED	color
+{X} Inverted Bricks	color
+{X} Inverted Tiles	color
+{X} Kitchen Cabinet	color
+{X} Kitchen Connector	color
+{X} Kitchen Counter	color
+{X} Kitchen Floor	color
+{X} Kivi Bricks	color
+{X} Kivi Pillar	color
+{X} Kivi Tiles	color
+{X} Kivi Trim	color
+{X} Lamp	color
+{X} Larkspur	color
+{X} Leaf Blower Pattern	color
+{X} Luminous Block	color
+{X} Luminous Stained Bricks	color
+{X} Lupin	color
+{X} ME Dense Visual Cable	color
+{X} ME Visual Cable	color
+{X} Mortar	color
+{X} Moss Block	color
+{X} Multimeter	color
+{X} Network Cable	color
+{X} Ornate	color
+{X} Oven	color
+{X} Paper Lantern	color
+{X} Paper Soul Lantern	color
+{X} Patch Cooldown	color
+{X} Patch Heal Amount	color
+{X} Phantom Connector Pattern	color
+{X} Pigment	color
+{X} Planter	color
+{X} Plastic Construction Brick™	color
+{X} Plating Block	color
+{X} Plating Grate	color
+{X} Poplar Leaves	color
+{X} Rebar Concrete	color
+{X} Rebar Concrete Slab	color
+{X} Rebar Concrete Stairs	color
+{X} Rebar Concrete Wall	color
+{X} Redstone Torch	color
+{X} Rock Candy	color
+{X} Screwdriver	color
+{X} Screwdriver (Grip)	color
+{X} Screwdriver (Head)	color
+{X} Shard Bag	color
+{X} Shield Template	color
+{X} Sink	color
+{X} Stained Bricks	color
+{X} Stained Glass	color
+{X} Stained Glass - Brick	color
+{X} Stained Glass - Framed	color
+{X} Stained Glass - Panel	color
+{X} Stained Glass - Rough	color
+{X} Stained Glass - Streaks	color
+{X} Stained Glass Hanging Sign	color
+{X} Stained Glass Panes	color
+{X} Stained Glass Shards	color
+{X} Stained Glass Sign	color
+{X} Stained Glass Wall Hanging Sign	color
+{X} Stained Glass Wall Sign	color
+{X} Sweetish Fish	color
+{X} Terracotta	color
+{X} Terracotta Bricks	color
+{X} Terracotta Column	color
+{X} Terracotta Pillar	color
+{X} Terracotta Shards	color
+{X} Terracotta Tile	color
+{X} Terracotta Tiles	color
+{X} Trader Carpet	color
+{X} Translucent Luminous Block	color
+{X} Trapped Trader Carpet	color
+{X} Treated (Wood)	color
+{X} Vase	color
+{X} Wall Lamp	color
+{X} Wall Lamp (inverted)	color
+{X} Warning	color
+{X} Warning (Cat)	color
+{X} Warning (Cold)	color
+{X} Warning (Ear)	color
+{X} Warning (Electric)	color
+{X} Warning (Falling)	color
+{X} Warning (Fire)	color
+{X} Warning (Hot)	color
+{X} Warning (Magnet)	color
+{X} Warning (Sound)	color
+{X} Warning (Turret)	color
+{X} Warning (Warden)	color
+{X} Wildflowers	color
+{X} Windmill	color
+{X} Wirecutter	color
+{X} Wirecutter (Grip)	color
+{X} Wirecutter (Head)	color
+{X} Wolf	color
+{X} Wolf (L)	color
+{X} Wolf (R)	color
+{X} Wool	color
+{X} Wool - Legacy	color
+{X} Wool - Llama	color
+{X} Wool Slab	color
+{X} Wool Stairs	color
+{X} Xychorium Gem	color
+{X} Xychorium Gem Storage	color
+{X} Xychorium Ore	color
+Airy {X} Trapdoor	wood
+Apple {X} Leaves	wood
+Barred {X} Door	wood
+Barred {X} Trapdoor	wood
+Basket Woven {X} Planks	wood
+Beach {X} Door	wood
+Boarded {X} Door	wood
+Boxed {X} Planks	wood
+Brick Bond {X} Planks	wood
+Bricky {X} Planks	wood
+Bundled {X} Log	wood
+Carved Stripped {X} Log	wood
+Center Cut {X} Log	wood
+Checkered {X} Trapdoor	wood
+Cherry {X} Leaves	wood
+Chipped Stripped {X} Log	wood
+Classic Windowed {X} Trapdoor	wood
+Classic {X} Trapdoor	wood
+Cobweb {X} Trapdoor	wood
+Cornered {X} Planks	wood
+Crated {X} Planks	wood
+Cross Laced {X} Planks	wood
+Crossed {X} Planks	wood
+D Sign Stripped {X} Log	wood
+Damaged {X} Log	wood
+Dead {X} Leaves	wood
+Detailed {X} Planks	wood
+Diagonal {X} Planks	wood
+Diamond {X} Planks	wood
+Distorted {X} Trapdoor	wood
+Double Herringbone {X} Planks	wood
+Dual Paneled {X} Door	wood
+Edge Cut {X} Log	wood
+Edged Stripped {X} Log	wood
+Enclosed {X} Planks	wood
+F Sign Stripped {X} Log	wood
+Fancy {X} Trapdoor	wood
+Fine Vertical {X} Planks	wood
+Fine {X} Planks	wood
+Firewood {X} Log	wood
+Flowering {X} Log	wood
+Fortified {X} Door	wood
+Framed {X} Planks	wood
+Frosted {X} Leaves	wood
+Gated {X} Door	wood
+Glass {X} Door	wood
+Golden Apple {X} Leaves	wood
+Golden Barred {X} Trapdoor	wood
+Golden Cherry {X} Leaves	wood
+Golden {X} Leaves	wood
+Heavy {X} Door	wood
+Heavy {X} Trapdoor	wood
+Herringbone {X} Planks	wood
+Hewn {X} Planks	wood
+I Sign Stripped {X} Log	wood
+Iron Barred {X} Trapdoor	wood
+K Sign Stripped {X} Log	wood
+Knotted Stripped {X} Log	wood
+L Sign Stripped {X} Log	wood
+Laced {X} Planks	wood
+Layered Stripped {X} Log	wood
+Leafy {X} Trapdoor	wood
+Lumpy Stripped {X} Log	wood
+M Sign Stripped {X} Log	wood
+Magenta Flower {X} Leaves	wood
+Meshed {X} Trapdoor	wood
+Mixed {X} Log	wood
+Nailed {X} Log	wood
+Nailed {X} Planks	wood
+Natural {X} Planks	wood
+Orange {X} Leaves	wood
+Overgrown {X} Door	wood
+Overgrown {X} Log	wood
+Overgrown {X} Trapdoor	wood
+Paneled {X} Door	wood
+Paper {X} Door	wood
+Patient Stripped {X} Log	wood
+Pegged {X} Planks	wood
+Planked {X} Log	wood
+Pointless {X} Trapdoor	wood
+Polished {X} Planks	wood
+Pressed {X} Door	wood
+Railed {X} Planks	wood
+Red {X} Leaves	wood
+Reinforced Stripped {X} Log	wood
+Reinforced {X} Crate	wood
+Reinforced {X} Log	wood
+Screen {X} Door	wood
+Secret {X} Door	wood
+Shack {X} Door	wood
+Shifted {X} Planks	wood
+Sign Stripped {X} Log	wood
+Slanted {X} Planks	wood
+Sliding {X} Door	wood
+Slotted {X} Trapdoor	wood
+Smooth {X} Planks	wood
+Solid {X} Trapdoor	wood
+Stacked {X} Planks	wood
+Stern Stripped {X} Log	wood
+Stripped {X} Logs	wood
+Supported {X} Door	wood
+Suspicious {X} Trapdoor	wood
+Thin {X} Planks	wood
+Tile Windowed {X} Door	wood
+Tiled {X} Door	wood
+Tiled {X} Planks	wood
+Twisted {X} Trapdoor	wood
+Versailles {X} Planks	wood
+Vertically Railed {X} Planks	wood
+Vined {X} Trapdoor	wood
+Warted {X} Trapdoor	wood
+Whirlwind {X} Planks	wood
+White Flower {X} Leaves	wood
+Wickered {X} Planks	wood
+Windowed {X} Door	wood
+Windowed {X} Trapdoor	wood
+Wise Stripped {X} Log	wood
+Woven {X} Trapdoor	wood
+{X} Barrel	wood
+{X} Bookshelf - Abandoned	wood
+{X} Bookshelf - Brim	wood
+{X} Bookshelf - Cans	wood
+{X} Bookshelf - Historian	wood
+{X} Bookshelf - Hoarder	wood
+{X} Bookshelf - Necromancer	wood
+{X} Bookshelf - Novice Necromancer	wood
+{X} Bookshelf - Rainbow	wood
+{X} Bookshelf - Red Tomes	wood
+{X} Bookshelf - Stacks Of Papers	wood
+{X} Crate	wood
+{X} Doors	wood
+{X} Hollow Log	wood
+{X} Leaves	wood
+{X} Logs	wood
+{X} Planks	wood
+{X} Planks - Braced Planks	wood
+{X} Planks - Braid	wood
+{X} Planks - Crude Horizontal Planks	wood
+{X} Planks - Crude Paneling	wood
+{X} Planks - Crude Vertical Planks	wood
+{X} Planks - Encased Large Planks	wood
+{X} Planks - Encased Planks	wood
+{X} Planks - Encased Smooth	wood
+{X} Planks - Large Planks	wood
+{X} Planks - Log Cabin	wood
+{X} Planks - Paneling	wood
+{X} Planks - Shipping Crate	wood
+{X} Planks - Smooth	wood
+{X} Planks - Stacked	wood
+{X} Planks - Vertical Planks	wood
+{X} Planks Mosaic	wood
+{X} Planks Panel	wood
+{X} Planks Shavings	wood
+{X} Platform	wood
+{X} Torch	wood
+{X} Trapdoors	wood
+{X} Wood	wood

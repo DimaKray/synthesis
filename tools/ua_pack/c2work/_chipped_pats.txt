@@ -1,0 +1,207 @@
+Amethyst
+Amethyst Block
+Ancient
+Ancient Debris
+Ancient Waxed
+Andesite
+Angry
+Basalt
+Blackstone
+Blank
+Blue
+Blue Ice
+Bordered
+Borderless
+Borderless Bricks
+Brick
+Brick Bordered
+Bricks
+Broken
+Brown
+Brown Mushroom
+Bulbed
+Button
+Calcite
+Carved
+Checkered
+Chipped
+Chipped Waxed
+Chisel
+Chisel a
+Chiseled
+Clay
+Coal
+Coal Block
+Cobbled
+Cobblestone
+Cracked
+Cracked Disordered
+Cracked Flat
+Creeper
+Crimson
+Crimson Fungus
+Crimson Roots
+Crunched
+Crying
+Crying Obsidian
+Cubed
+Cubed Oak
+Curly
+Cut
+Cut Blank
+Dark
+Dark Prismarine
+Deepslate
+Diamond
+Diorite
+Dirt
+Dirty
+Double
+Dripstone
+Dripstone Block
+Duh
+Edged
+Embossed
+Embossed Waxed
+End
+Engraved
+Engraved Waxed
+Eroded
+Etched
+Fancy
+Fine
+Flat
+Franken
+Gilded
+Gilded Blackstone
+Glad
+Glass
+Granite
+Hived
+Hooded
+Ice
+Inlayed
+Inscribed
+Iron
+Lapis
+Lapis Block
+Large
+Layed
+Layered
+Layered Waxed
+Light
+Loded
+Lodestone
+Lush
+Magma
+Magma Block
+Massive
+Micro
+Mini
+Mixed
+Mossy
+Mossy Cobblestone
+Mossy Stone
+Mossy Stone Bricks
+Mud
+Mud Bricks
+Nether
+Nether Bricks
+Netherrack
+Oak
+Offset
+Ornate
+Overgrown
+Overlapping
+Packed
+Packed Ice
+Packed Mud
+Pillar
+Plated
+Plated Waxed
+Polished
+Pressed
+Pressed Waxed
+Prismal
+Prismarine
+Purpur
+Purpur Block
+Quartz
+Quartz Block
+Raw
+Raw Copper
+Raw Copper Block
+Raw Gold
+Raw Gold Block
+Raw Iron
+Raw Iron Block
+Red
+Red Mushroom
+Red Nether
+Red Nether Bricks
+Red Sandstone
+Redstone
+Redstone Block
+Reinforced
+Reinforced Waxed
+Rough
+Rounded
+Runic
+Runic Carved
+Sad
+Sanded
+Sandstone
+Sheet
+Sheet Waxed
+Shuttered
+Shuttered Waxed
+Simple
+Small
+Smooth
+Smooth Inlayed
+Smooth Ringed
+Smooth Stone
+Smoothed
+Smoothed Double
+Smoothed Double Inlayed
+Snow
+Snow Block
+Special
+Spider
+Spiral
+Spiraled
+Square
+Stacked
+Stacked Waxed
+Stone
+Terracotta
+Thick
+Thick Inlayed
+Tiled
+Tiled Bordered
+Tiled Mossy
+Tiled Mud
+Tiled Packed
+Tiled Raw
+Tiled Red
+Tiny
+Tiny Brick
+Tiny Brick Bordered
+Tiny Layered
+Tiny Layered Mossy
+Tiny Layered Raw
+Tiny Layered Red
+Trodden
+Tuff
+Umbrella
+Unamused
+Vertical
+Vertical Cut
+Vertical Disordered
+Warped
+Warped Fungus
+Waxed
+Weathered
+White
+Wicked
+Wide

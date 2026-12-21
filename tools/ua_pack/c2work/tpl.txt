@@ -1,0 +1,551 @@
+Agon {X}	Agon ({m})
+Antiblock Block - {X}	Антиблок — {m}
+Arched {X} Stained Glass Pane Pillar	{f} вітражна панель-колона з аркою
+Arched {X} Stained Glass Pillar	{f} вітражна колона з аркою
+Barky {X} Carpet	{m} килим «кора»
+Barky {X} Wool	{f} вовна «кора»
+Blocky {X} Carpet	{m} килим «блоки»
+Blocky {X} Wool	{f} вовна «блоки»
+Bolted {X} Concrete	{m} бетон із болтами
+Bundled {X} Carpet	{m} килим «в'язки»
+Bundled {X} Wool	{f} вовна «в'язки»
+Chiseled {X} Terracotta	{f} різьблена теракота
+Circular {X} Stained Glass	{n} вітражне скло «кола»
+Circular {X} Stained Glass Pane	{f} вітражна панель «кола»
+Circular {X} Terracotta	{f} теракота «кола»
+Colored Bricks ({X})	Кольорова цегла ({f})
+Colored Coal Block ({X})	Кольоровий вугільний блок ({m})
+Colored Cobblestone ({X})	Кольорова бруківка ({f})
+Colored Glowstone ({X})	Кольоровий світлокамінь ({m})
+Colored Lapis Block ({X})	Кольоровий лазуритовий блок ({m})
+Colored Obsidian ({X})	Кольоровий обсидіан ({m})
+Colored Planks ({X})	Кольорові дошки ({p})
+Colored Quartz Block ({X})	Кольоровий кварцовий блок ({m})
+Colored Redstone Block ({X})	Кольоровий редстоуновий блок ({m})
+Colored Redstone Lamp ({X})	Кольорова редстоунова лампа ({f})
+Colored Sand - {X}	Кольоровий пісок — {m}
+Colored Soul Sand ({X})	Кольоровий пісок душ ({m})
+Colored Stone ({X})	Кольоровий камінь ({m})
+Colored Stone Bricks ({X})	Кольорова кам'яна цегла ({f})
+Cornered {X} Carpet	{m} килим «кути»
+Cornered {X} Wool	{f} вовна «кути»
+Crafted {X} Carpet	{m} килим «ручна робота»
+Crafted {X} Wool	{f} вовна «ручна робота»
+Creeper {X} Concrete	{m} бетон «кріпер»
+Cross Haired {X} Carpet	{m} килим «перехрестя»
+Cross Haired {X} Wool	{f} вовна «перехрестя»
+Crossed {X} Terracotta	{f} теракота «хрести»
+Cubed {X} Carpet	{m} килим «куби»
+Cubed {X} Wool	{f} вовна «куби»
+Curled {X} Terracotta	{f} теракота «завитки»
+Cut {X} Terracotta	{f} різана теракота
+Cyber Light Bar (Vertical) {X}	Кібер-світлова смуга (вертикальна), {f}
+Cyber Light Bar {X}	Кібер-світлова смуга, {f}
+Cyber Light Flat {X}	Плаский кібер-світильник, {m}
+Cyber Light Panel {X}	Кібер-світлова панель, {f}
+Cyber Light {X}	Кібер-світильник, {m}
+Cyber Light ◇ {X}	Кібер-світильник ◇, {m}
+Decorated {X} Glazed Terracotta	{f} декорована глазурована теракота
+Decorated {X} Terracotta	{f} декорована теракота
+Deepslate {X} Xychorium Ore	{f} глибинносланцева ксихорієва руда
+Dynamic {X} Edge Light (bottom)	{m} динамічний крайовий світильник (низ)
+Dynamic {X} Edge Light (top)	{m} динамічний крайовий світильник (верх)
+Fancy {X} Stained Glass	{n} вишукане вітражне скло
+Fancy {X} Stained Glass Pane	{f} вишукана вітражна панель
+Futura Circuit - {X}	Футура-схема — {f}
+Grid {X} Concrete	{m} бетон «сітка»
+Grill {X} Concrete	{m} бетон «ґратка»
+Harsh Quilted {X} Carpet	{m} килим «грубе стьобання»
+Harsh Quilted {X} Wool	{f} вовна «грубе стьобання»
+Hazard {X} Concrete	{m} бетон «небезпека»
+Hexagonical {X} Glazed Terracotta	{f} глазурована теракота «шестикутники»
+Hexagonical {X} Terracotta	{f} теракота «шестикутники»
+Illuminant {X} Block	{m} світний блок
+Illuminant {X} Block (Inverted)	{m} світний блок (інвертований)
+Illuminant {X} Column	{f} світна колона
+Illuminant {X} Fixture	{m} світний світильник
+Illuminant {X} Panel	{f} світна панель
+Illuminant {X} Rod	{m} світний стрижень
+Illuminant {X} Slab	{f} світна плита
+Inscribed {X} Terracotta	{f} теракота з написами
+Kivi {X} Xychorium Ore	{f} ківі-ксихорієва руда
+Knitted {X} Carpet	{m} в'язаний килим
+Knitted {X} Wool	{f} в'язана вовна
+Lab Link 19 {X}	Лабораторна ланка 19, {f}
+Lapis Caelestis ({X})	Lapis Caelestis ({m})
+Large Diamond {X} Stained Glass	{n} вітражне скло «великі ромби»
+Large Diamond {X} Stained Glass Pane	{f} вітражна панель «великі ромби»
+Layered {X} Terracotta	{f} шарувата теракота
+Matte {X} Bricks	{f} матова цегла
+Matte {X} Shiny Bricks	{f} матово-блискуча цегла
+Matte {X} Shiny Layers	{p} матово-блискучі шари
+Minimized {X} Glazed Terracotta	{f} зменшена глазурована теракота
+Mosaic {X} Concrete	{m} мозаїчний бетон
+Myst {X}	Myst ({m})
+Number Decal {X}	Наліпка з числом, {f}
+Ornate {X} Stained Glass	{n} оздоблене вітражне скло
+Ornate {X} Stained Glass Pane	{f} оздоблена вітражна панель
+Patched {X} Carpet	{m} латаний килим
+Patched {X} Wool	{f} латана вовна
+Paved {X} Glazed Terracotta	{f} глазурована теракота «бруківка»
+Pegged {X} Concrete	{m} бетон на кілках
+Railed {X} Concrete	{m} бетон «рейки»
+Raster {X} Stained Glass	{n} растрове вітражне скло
+Raster {X} Stained Glass Pane	{f} растрова вітражна панель
+Reactor 1 {X}	Реактор 1, {m}
+Reactor 7 {X}	Реактор 7, {m}
+Rectangle {X} Carpet	{m} килим «прямокутники»
+Rectangle {X} Wool	{f} вовна «прямокутники»
+Reinforced {X} Concrete	{m} армований бетон
+Ribbled {X} Carpet	{m} ребристий килим
+Ribbled {X} Wool	{f} ребриста вовна
+Runic Voidstone - {X}	Рунічний камінь порожнечі — {m}
+Rusted {X} Concrete	{m} іржавий бетон
+Scaled {X} Carpet	{m} килим «луска»
+Scaled {X} Wool	{f} вовна «луска»
+Shrunken {X} Glazed Terracotta	{f} стиснута глазурована теракота
+Simple {X} Light Bulb	{f} проста лампочка
+Small {X} Stained Glass	{n} дрібне вітражне скло
+Small {X} Stained Glass Pane	{f} дрібна вітражна панель
+Small {X} Terracotta Tiles	{f} дрібна теракотова плитка
+Smooth {X} Concrete	{m} гладкий бетон
+Smooth {X} Plastic Construction Brick™	{f} гладка пластикова будівельна цеглинка™
+Soft {X} Carpet	{m} м'який килим
+Soft {X} Wool	{f} м'яка вовна
+Square {X} Stained Glass	{n} вітражне скло «квадрати»
+Square {X} Stained Glass Pane	{f} вітражна панель «квадрати»
+Stacked {X} Concrete	{m} складений бетон
+Starry {X} Glazed Terracotta	{f} зоряна глазурована теракота
+Starry {X} Terracotta	{f} зоряна теракота
+Stop {X} Concrete	{m} бетон «стоп»
+Stringed {X} Carpet	{m} килим «струни»
+Stringed {X} Wool	{f} вовна «струни»
+Striped {X} Concrete	{m} смугастий бетон
+Tiled {X} Carpet	{m} килим «плитка»
+Tiled {X} Stained Glass	{n} вітражне скло «плитка»
+Tiled {X} Stained Glass Pane	{f} вітражна панель «плитка»
+Tiled {X} Wool	{f} вовна «плитка»
+Tinted Glass {X}	Тоноване скло, {n}
+Triangular {X} Terracotta	{f} теракота «трикутники»
+Tripped {X} Carpet	{m} килим «зиґзаґ»
+Tripped {X} Wool	{f} вовна «зиґзаґ»
+Vertical Stiped {X} Stained Glass	{n} вітражне скло у вертикальну смужку
+Vertical Stiped {X} Stained Glass Pane	{f} вітражна панель у вертикальну смужку
+Warning {X} Concrete	{m} бетон «попередження»
+Waved {X} Glazed Terracotta	{f} хвиляста глазурована теракота
+Wickered {X} Carpet	{m} плетений килим
+Wickered {X} Wool	{f} плетена вовна
+Windmill {X} Carpet	{m} килим «вітряк»
+Windmill {X} Wool	{f} вовна «вітряк»
+Wired {X} Concrete	{m} бетон із дротом
+Woolen Clay - {X}	Вовняна глина — {f}
+Woved {X} Carpet	{m} тканий килим
+Woved {X} Wool	{f} ткана вовна
+Woven {X} Stained Glass	{n} плетене вітражне скло
+Woven {X} Stained Glass Pane	{f} плетена вітражна панель
+XyCraft {X}	XyCraft ({m})
+Zeno Hex {X}	Zeno Hex ({m})
+Zeno {X} 1	Zeno ({m}) 1
+Zeno {X} 10 [Pillar]	Zeno ({m}) 10 [колона]
+Zeno {X} 11	Zeno ({m}) 11
+Zeno {X} 12	Zeno ({m}) 12
+Zeno {X} 13 [Pillar]	Zeno ({m}) 13 [колона]
+Zeno {X} 14 [Pillar]	Zeno ({m}) 14 [колона]
+Zeno {X} 15 [Pillar]	Zeno ({m}) 15 [колона]
+Zeno {X} 16	Zeno ({m}) 16
+Zeno {X} 17 (CTM)	Zeno ({m}) 17 (CTM)
+Zeno {X} 18 (CTM)	Zeno ({m}) 18 (CTM)
+Zeno {X} 19 (CTM)	Zeno ({m}) 19 (CTM)
+Zeno {X} 2 [Pillar]	Zeno ({m}) 2 [колона]
+Zeno {X} 20 [Pillar]	Zeno ({m}) 20 [колона]
+Zeno {X} 3 [Pillar]	Zeno ({m}) 3 [колона]
+Zeno {X} 4 [Pillar]	Zeno ({m}) 4 [колона]
+Zeno {X} 5 [Pillar]	Zeno ({m}) 5 [колона]
+Zeno {X} 6 (CTM)	Zeno ({m}) 6 (CTM)
+Zeno {X} 7 [Pillar]	Zeno ({m}) 7 [колона]
+Zeno {X} 8 [Pillar]	Zeno ({m}) 8 [колона]
+Zeno {X} 9	Zeno ({m}) 9
+Zeno {X} Base	Zeno ({m}), основа
+Zeon {X} 1	Zeon ({m}) 1
+Zeon {X} 10 (CTM)	Zeon ({m}) 10 (CTM)
+Zeon {X} 2 [Pillar]	Zeon ({m}) 2 [колона]
+Zeon {X} 3 [Pillar]	Zeon ({m}) 3 [колона]
+Zeon {X} 4	Zeon ({m}) 4
+Zeon {X} 5	Zeon ({m}) 5
+Zeon {X} 6 [Pillar]	Zeon ({m}) 6 [колона]
+Zeon {X} 7	Zeon ({m}) 7
+Zeon {X} 8 (CTM)	Zeon ({m}) 8 (CTM)
+Zeon {X} 9 (CTM)	Zeon ({m}) 9 (CTM)
+Zeon {X} Base (CTM)	Zeon ({m}), основа (CTM)
+Zoea 1 {X}	Zoea 1 ({m})
+Zoea 2 {X}	Zoea 2 ({m})
+Zoea 3 {X}	Zoea 3 ({m})
+Zoea Base {X}	Zoea, основа ({m})
+Zome {X} 1 (CTM)	Zome ({m}) 1 (CTM)
+Zome {X} 2 (CTM)	Zome ({m}) 2 (CTM)
+Zome {X} 3	Zome ({m}) 3
+Zome {X} 4 (CTM)	Zome ({m}) 4 (CTM)
+Zome {X} 5 (CTM)	Zome ({m}) 5 (CTM)
+Zome {X} 6	Zome ({m}) 6
+Zome {X} Base (CTM)	Zome ({m}), основа (CTM)
+{X} Actually Additions Manual Pattern	{m} візерунок посібника Actually Additions
+{X} Aluminum Bricks	{f} алюмінієва цегла
+{X} Aluminum Pillar	{f} алюмінієва колона
+{X} Aluminum Tiles	{f} алюмінієва плитка
+{X} Aluminum Trim	{n} алюмінієве оздоблення
+{X} Bevels	{p} скоси
+{X} Bundle	{m} мішечок
+{X} Carpet - Legacy	{m} килим — класичний
+{X} Carpet - Llama	{m} килим — лами
+{X} Carpets	{p} килими
+{X} Caution Block	{m} блок «обережно»
+{X} Clover	{f} конюшина
+{X} Cobblestone	{f} бруківка
+{X} Concrete	{m} бетон
+{X} Concrete - Arrayed Bricks	{m} бетон — цегла рядами
+{X} Concrete - Big Tile	{m} бетон — велика плитка
+{X} Concrete - Braid	{m} бетон — коса
+{X} Concrete - Bricks	{m} бетон — цегла
+{X} Concrete - Celtic	{m} бетон — кельтський
+{X} Concrete - Circular	{m} бетон — кола
+{X} Concrete - Cracked	{m} бетон — тріснутий
+{X} Concrete - Cracked Bricks	{m} бетон — тріснута цегла
+{X} Concrete - Cuts	{m} бетон — надрізи
+{X} Concrete - Dent	{m} бетон — вм'ятина
+{X} Concrete - Disordered Tiles	{m} бетон — безладна плитка
+{X} Concrete - Encased Bricks	{m} бетон — цегла в рамці
+{X} Concrete - French 1	{m} бетон — французький 1
+{X} Concrete - French 2	{m} бетон — французький 2
+{X} Concrete - Jellybean	{m} бетон — драже
+{X} Concrete - Layers	{m} бетон — шари
+{X} Concrete - Mosaic	{m} бетон — мозаїка
+{X} Concrete - Ornate	{m} бетон — оздоблений
+{X} Concrete - Panel	{m} бетон — панель
+{X} Concrete - Pillar	{m} бетон — колона
+{X} Concrete - Prism	{m} бетон — призма
+{X} Concrete - Road	{m} бетон — дорога
+{X} Concrete - Slanted	{m} бетон — скісний
+{X} Concrete - Small Bricks	{m} бетон — дрібна цегла
+{X} Concrete - Small Disordered Tiles	{m} бетон — дрібна безладна плитка
+{X} Concrete - Small Tiles	{m} бетон — дрібна плитка
+{X} Concrete - Tiles	{m} бетон — плитка
+{X} Concrete - Trodden Bricks	{m} бетон — витоптана цегла
+{X} Concrete - Twisted	{m} бетон — кручений
+{X} Concrete - Weathered Bricks	{m} бетон — вивітрена цегла
+{X} Concrete - Wide Bricks	{m} бетон — широка цегла
+{X} Concrete - Zag	{m} бетон — зиґзаґ
+{X} Concrete Bricks	{f} бетонна цегла
+{X} Concrete Panel	{f} бетонна панель
+{X} Concrete Pillar	{f} бетонна колона
+{X} Concrete Slab	Плита з {gm} бетону
+{X} Concrete Stairs	Сходи з {gm} бетону
+{X} Concrete Tiles	{f} бетонна плитка
+{X} Concrete Wall	Стіна з {gm} бетону
+{X} Cooking Table	{m} кухонний стіл
+{X} Crystal Cluster	{m} кристалічний кластер
+{X} Crystal Shard	{m} уламок кристала
+{X} Cultivator	{m} культиватор
+{X} Cushion	{f} подушка
+{X} Cut Plating	{n} різане покриття
+{X} Cut Plating Slab	Плита {gm} різаного покриття
+{X} Cut Plating Stairs	Сходи з {gm} різаного покриття
+{X} Drill	{m} бур
+{X} Drill Pattern	Візерунок «{m} бур»
+{X} Dye Input	Вхід {gm} барвника
+{X} Dyed Glass - Bubble	{n} фарбоване скло — бульбашки
+{X} Dyed Glass - Fancy Panel	{n} фарбоване скло — вишукана панель
+{X} Dyed Glass - Forestry	{n} фарбоване скло — лісове
+{X} Dyed Glass - Panel	{n} фарбоване скло — панель
+{X} Dyed Glass - Transparent	{n} фарбоване скло — прозоре
+{X} Dyed Glass Pane - Bubble	{f} фарбована скляна панель — бульбашки
+{X} Dyed Glass Pane - Fancy Panel	{f} фарбована скляна панель — вишукана
+{X} Dyed Glass Pane - Fancy Quad	{f} фарбована скляна панель — вишукані квадрати
+{X} Dyed Glass Pane - Panel	{f} фарбована скляна панель — панель
+{X} Dyed Glass Pane - Quad	{f} фарбована скляна панель — квадрати
+{X} Dyed Glass Pane - Transparent	{f} фарбована скляна панель — прозора
+{X} Dyes	{p} барвники
+{X} Freesia	{f} фрезія
+{X} Fridge	{m} холодильник
+{X} Gelatin	{m} желатин
+{X} Glass Door	{p} скляні двері
+{X} Glass Trapdoor	{m} скляний люк
+{X} Glazed Terracotta	{f} глазурована теракота
+{X} Glazed Terracotta Pillar Sides	{f} глазурована теракотова колона (боки)
+{X} Glazed Terracotta Pillar Top	{f} глазурована теракотова колона (верх)
+{X} Glazed Terracotta Shards	Уламки {gf} глазурованої теракоти
+{X} Glazed Terracotta Smooth Tiles	{f} гладка плитка з глазурованої теракоти
+{X} Glazed Terracotta Tiles	{f} плитка з глазурованої теракоти
+{X} Grass	{f} трава
+{X} Grass Seeds	Насіння: {f} трава
+{X} Gummy Ring	{n} жувальне кільце
+{X} Hammer	{m} молоток
+{X} Hammer (Grip)	{m} молоток (руків'я)
+{X} Hammer (Head)	{m} молоток (бойок)
+{X} Harness	{f} збруя
+{X} Heartpulse Belt	{m} пояс серцебиття
+{X} Hex Plating - Hex Base	{n} шестигранне покриття — основа
+{X} Hex Plating - Hex New	{n} шестигранне покриття — нове
+{X} Immortal Aluminum	{m} безсмертний алюміній
+{X} Immortal Stone	{m} безсмертний камінь
+{X} Industrial Blinking LED	{m} промисловий мигаючий світлодіод
+{X} Industrial LED	{m} промисловий світлодіод
+{X} Inverted Bricks	{f} інвертована цегла
+{X} Inverted Tiles	{f} інвертована плитка
+{X} Kitchen Cabinet	{f} кухонна шафа
+{X} Kitchen Connector	{m} кухонний з'єднувач
+{X} Kitchen Counter	{f} кухонна стільниця
+{X} Kitchen Floor	{f} кухонна підлога
+{X} Kivi Bricks	{f} ківі-цегла
+{X} Kivi Pillar	{f} ківі-колона
+{X} Kivi Tiles	{f} ківі-плитка
+{X} Kivi Trim	{n} ківі-оздоблення
+{X} Lamp	{f} лампа
+{X} Larkspur	{m} живокіст
+{X} Leaf Blower Pattern	Візерунок «{f} листодувка»
+{X} Luminous Block	{m} світний блок
+{X} Luminous Stained Bricks	{f} світна фарбована цегла
+{X} Lupin	{m} люпин
+{X} ME Dense Visual Cable	{m} щільний візуальний МЕ-кабель
+{X} ME Visual Cable	{m} візуальний МЕ-кабель
+{X} Mortar	{m} будівельний розчин
+{X} Moss Block	{m} блок моху
+{X} Multimeter	{m} мультиметр
+{X} Network Cable	{m} мережевий кабель
+{X} Ornate	{m} орнамент
+{X} Oven	{f} духовка
+{X} Paper Lantern	{m} паперовий ліхтар
+{X} Paper Soul Lantern	{m} паперовий ліхтар душ
+{X} Patch Cooldown	{m} пластир: перезарядка
+{X} Patch Heal Amount	{m} пластир: лікування
+{X} Phantom Connector Pattern	Візерунок «{m} фантомний з'єднувач»
+{X} Pigment	{m} пігмент
+{X} Planter	{m} вазон
+{X} Plastic Construction Brick™	{f} пластикова будівельна цеглинка™
+{X} Plating Block	Блок {gm} покриття
+{X} Plating Grate	Решітка {gm} покриття
+{X} Poplar Leaves	{n} тополине листя
+{X} Rebar Concrete	{m} армобетон
+{X} Rebar Concrete Slab	Плита з {gm} армобетону
+{X} Rebar Concrete Stairs	Сходи з {gm} армобетону
+{X} Rebar Concrete Wall	Стіна з {gm} армобетону
+{X} Redstone Torch	{m} редстоуновий факел
+{X} Rock Candy	{m} льодяник
+{X} Screwdriver	{f} викрутка
+{X} Screwdriver (Grip)	{f} викрутка (руків'я)
+{X} Screwdriver (Head)	{f} викрутка (жало)
+{X} Shard Bag	{m} мішок уламків
+{X} Shield Template	{m} шаблон щита
+{X} Sink	{f} мийка
+{X} Stained Bricks	{f} фарбована цегла
+{X} Stained Glass	{n} вітражне скло
+{X} Stained Glass - Brick	{n} вітражне скло — цегла
+{X} Stained Glass - Framed	{n} вітражне скло — в рамці
+{X} Stained Glass - Panel	{n} вітражне скло — панель
+{X} Stained Glass - Rough	{n} вітражне скло — шорстке
+{X} Stained Glass - Streaks	{n} вітражне скло — патьоки
+{X} Stained Glass Hanging Sign	{f} вітражна підвісна табличка
+{X} Stained Glass Panes	{p} вітражні панелі
+{X} Stained Glass Shards	Уламки {gm} вітражного скла
+{X} Stained Glass Sign	{f} вітражна табличка
+{X} Stained Glass Wall Hanging Sign	{f} вітражна настінна підвісна табличка
+{X} Stained Glass Wall Sign	{f} вітражна настінна табличка
+{X} Sweetish Fish	{f} солодка рибка
+{X} Terracotta	{f} теракота
+{X} Terracotta Bricks	{f} теракотова цегла
+{X} Terracotta Column	{f} теракотова колона
+{X} Terracotta Pillar	{f} теракотова колона
+{X} Terracotta Shards	Уламки {gf} теракоти
+{X} Terracotta Tile	{f} теракотова плитка
+{X} Terracotta Tiles	{f} теракотова плитка
+{X} Trader Carpet	{m} килим торговця
+{X} Translucent Luminous Block	{m} напівпрозорий світний блок
+{X} Trapped Trader Carpet	{m} килим торговця з пасткою
+{X} Treated (Wood)	{n} оброблене дерево
+{X} Vase	{f} ваза
+{X} Wall Lamp	{m} настінний світильник
+{X} Wall Lamp (inverted)	{m} настінний світильник (інвертований)
+{X} Warning	{n} попередження
+{X} Warning (Cat)	{n} попередження (кіт)
+{X} Warning (Cold)	{n} попередження (холод)
+{X} Warning (Ear)	{n} попередження (шум)
+{X} Warning (Electric)	{n} попередження (струм)
+{X} Warning (Falling)	{n} попередження (падіння)
+{X} Warning (Fire)	{n} попередження (вогонь)
+{X} Warning (Hot)	{n} попередження (гаряче)
+{X} Warning (Magnet)	{n} попередження (магніт)
+{X} Warning (Sound)	{n} попередження (звук)
+{X} Warning (Turret)	{n} попередження (турель)
+{X} Warning (Warden)	{n} попередження (Варден)
+{X} Wildflowers	{p} польові квіти
+{X} Windmill	{m} вітряк
+{X} Wirecutter	{p} кусачки
+{X} Wirecutter (Grip)	{p} кусачки (руків'я)
+{X} Wirecutter (Head)	{p} кусачки (лезо)
+{X} Wolf	{m} вовк
+{X} Wolf (L)	{m} вовк (Л)
+{X} Wolf (R)	{m} вовк (П)
+{X} Wool	{f} вовна
+{X} Wool - Legacy	{f} вовна — класична
+{X} Wool - Llama	{f} вовна — лами
+{X} Wool Slab	Плита з {gf} вовни
+{X} Wool Stairs	Сходи з {gf} вовни
+{X} Xychorium Gem	{m} ксихорієвий самоцвіт
+{X} Xychorium Gem Storage	Сховище {gm} ксихорієвого самоцвіту
+{X} Xychorium Ore	{f} ксихорієва руда
+Airy {X} Trapdoor	{m} ажурний люк
+Apple {X} Leaves	{n} листя з яблуками
+Barred {X} Door	{p} ґратчасті двері
+Barred {X} Trapdoor	{m} ґратчастий люк
+Basket Woven {X} Planks	{p} дошки «кошикове плетіння»
+Beach {X} Door	{p} пляжні двері
+Boarded {X} Door	{p} забиті двері
+Boxed {X} Planks	{p} дошки «ящик»
+Brick Bond {X} Planks	{p} дошки «цегляна кладка»
+Bricky {X} Planks	{p} дошки «цегла»
+Bundled {X} Log	{f} колода «в'язка»
+Carved Stripped {X} Log	{f} різьблена обтесана колода
+Center Cut {X} Log	{f} колода, розпиляна по центру
+Checkered {X} Trapdoor	{m} картатий люк
+Cherry {X} Leaves	{n} листя з вишнями
+Chipped Stripped {X} Log	{f} щербата обтесана колода
+Classic Windowed {X} Trapdoor	{m} класичний люк з віконцем
+Classic {X} Trapdoor	{m} класичний люк
+Cobweb {X} Trapdoor	{m} люк «павутина»
+Cornered {X} Planks	{p} дошки «кути»
+Crated {X} Planks	{p} дошки «ящики»
+Cross Laced {X} Planks	{p} дошки «хрест-навхрест»
+Crossed {X} Planks	{p} дошки «хрести»
+D Sign Stripped {X} Log	{f} обтесана колода з літерою D
+Damaged {X} Log	{f} пошкоджена колода
+Dead {X} Leaves	{n} мертве листя
+Detailed {X} Planks	{p} деталізовані дошки
+Diagonal {X} Planks	{p} діагональні дошки
+Diamond {X} Planks	{p} дошки «ромби»
+Distorted {X} Trapdoor	{m} викривлений люк
+Double Herringbone {X} Planks	{p} дошки «подвійна ялинка»
+Dual Paneled {X} Door	{p} двопанельні двері
+Edge Cut {X} Log	{f} колода з обрізаними краями
+Edged Stripped {X} Log	{f} обтесана колода з краями
+Enclosed {X} Planks	{p} дошки в рамці
+F Sign Stripped {X} Log	{f} обтесана колода з літерою F
+Fancy {X} Trapdoor	{m} вишуканий люк
+Fine Vertical {X} Planks	{p} тонкі вертикальні дошки
+Fine {X} Planks	{p} тонкі дошки
+Firewood {X} Log	{f} колода «дрова»
+Flowering {X} Log	{f} квітуча колода
+Fortified {X} Door	{p} укріплені двері
+Framed {X} Planks	{p} дошки в рамі
+Frosted {X} Leaves	{n} заморожене листя
+Gated {X} Door	{p} двері-хвіртка
+Glass {X} Door	{p} скляні двері
+Golden Apple {X} Leaves	{n} листя з золотими яблуками
+Golden Barred {X} Trapdoor	{m} люк із золотими ґратами
+Golden Cherry {X} Leaves	{n} листя з золотими вишнями
+Golden {X} Leaves	{n} золоте листя
+Heavy {X} Door	{p} важкі двері
+Heavy {X} Trapdoor	{m} важкий люк
+Herringbone {X} Planks	{p} дошки «ялинка»
+Hewn {X} Planks	{p} тесані дошки
+I Sign Stripped {X} Log	{f} обтесана колода з літерою I
+Iron Barred {X} Trapdoor	{m} люк із залізними ґратами
+K Sign Stripped {X} Log	{f} обтесана колода з літерою K
+Knotted Stripped {X} Log	{f} сучкувата обтесана колода
+L Sign Stripped {X} Log	{f} обтесана колода з літерою L
+Laced {X} Planks	{p} плетені дошки
+Layered Stripped {X} Log	{f} шарувата обтесана колода
+Leafy {X} Trapdoor	{m} люк з листям
+Lumpy Stripped {X} Log	{f} горбкувата обтесана колода
+M Sign Stripped {X} Log	{f} обтесана колода з літерою M
+Magenta Flower {X} Leaves	{n} листя з пурпуровими квітами
+Meshed {X} Trapdoor	{m} сітчастий люк
+Mixed {X} Log	{f} змішана колода
+Nailed {X} Log	{f} колода з цвяхами
+Nailed {X} Planks	{p} дошки з цвяхами
+Natural {X} Planks	{p} природні дошки
+Orange {X} Leaves	{n} помаранчеве листя
+Overgrown {X} Door	{p} зарослі двері
+Overgrown {X} Log	{f} заросла колода
+Overgrown {X} Trapdoor	{m} зарослий люк
+Paneled {X} Door	{p} філенчасті двері
+Paper {X} Door	{p} паперові двері
+Patient Stripped {X} Log	{f} терпляча обтесана колода
+Pegged {X} Planks	{p} дошки на кілочках
+Planked {X} Log	{f} колода з дошками
+Pointless {X} Trapdoor	{m} безглуздий люк
+Polished {X} Planks	{p} поліровані дошки
+Pressed {X} Door	{p} пресовані двері
+Railed {X} Planks	{p} дошки «рейки»
+Red {X} Leaves	{n} червоне листя
+Reinforced Stripped {X} Log	{f} укріплена обтесана колода
+Reinforced {X} Crate	{m} укріплений ящик
+Reinforced {X} Log	{f} укріплена колода
+Screen {X} Door	{p} сітчасті двері
+Secret {X} Door	{p} таємні двері
+Shack {X} Door	{p} двері халупи
+Shifted {X} Planks	{p} зсунуті дошки
+Sign Stripped {X} Log	{f} обтесана колода зі знаком
+Slanted {X} Planks	{p} скісні дошки
+Sliding {X} Door	{p} розсувні двері
+Slotted {X} Trapdoor	{m} щілинний люк
+Smooth {X} Planks	{p} гладкі дошки
+Solid {X} Trapdoor	{m} суцільний люк
+Stacked {X} Planks	{p} складені дошки
+Stern Stripped {X} Log	{f} сувора обтесана колода
+Stripped {X} Logs	{p} обтесані колоди
+Supported {X} Door	{p} двері з підпорами
+Suspicious {X} Trapdoor	{m} підозрілий люк
+Thin {X} Planks	{p} вузькі дошки
+Tile Windowed {X} Door	{p} двері з плитковими віконцями
+Tiled {X} Door	{p} двері «плитка»
+Tiled {X} Planks	{p} дошки «плитка»
+Twisted {X} Trapdoor	{m} кручений люк
+Versailles {X} Planks	{p} версальські дошки
+Vertically Railed {X} Planks	{p} дошки з вертикальними рейками
+Vined {X} Trapdoor	{m} люк з лозою
+Warted {X} Trapdoor	{m} люк з наростами
+Whirlwind {X} Planks	{p} дошки «вихор»
+White Flower {X} Leaves	{n} листя з білими квітами
+Wickered {X} Planks	{p} плетені дошки
+Windowed {X} Door	{p} двері з віконцем
+Windowed {X} Trapdoor	{m} люк з віконцем
+Wise Stripped {X} Log	{f} мудра обтесана колода
+Woven {X} Trapdoor	{m} плетений люк
+{X} Barrel	{f} бочка
+{X} Bookshelf - Abandoned	{f} книжкова полиця — покинута
+{X} Bookshelf - Brim	{f} книжкова полиця — повна
+{X} Bookshelf - Cans	{f} книжкова полиця — банки
+{X} Bookshelf - Historian	{f} книжкова полиця — історика
+{X} Bookshelf - Hoarder	{f} книжкова полиця — збирача
+{X} Bookshelf - Necromancer	{f} книжкова полиця — некроманта
+{X} Bookshelf - Novice Necromancer	{f} книжкова полиця — учня некроманта
+{X} Bookshelf - Rainbow	{f} книжкова полиця — веселкова
+{X} Bookshelf - Red Tomes	{f} книжкова полиця — червоні томи
+{X} Bookshelf - Stacks Of Papers	{f} книжкова полиця — стоси паперів
+{X} Crate	{m} ящик
+{X} Doors	{p} двері
+{X} Hollow Log	{f} порожниста колода
+{X} Leaves	{n} листя
+{X} Logs	{p} колоди
+{X} Planks	{p} дошки
+{X} Planks - Braced Planks	{p} дошки — зі скобами
+{X} Planks - Braid	{p} дошки — коса
+{X} Planks - Crude Horizontal Planks	{p} дошки — грубі горизонтальні
+{X} Planks - Crude Paneling	{p} дошки — груба обшивка
+{X} Planks - Crude Vertical Planks	{p} дошки — грубі вертикальні
+{X} Planks - Encased Large Planks	{p} дошки — великі в рамці
+{X} Planks - Encased Planks	{p} дошки — в рамці
+{X} Planks - Encased Smooth	{p} дошки — гладкі в рамці
+{X} Planks - Large Planks	{p} дошки — великі
+{X} Planks - Log Cabin	{p} дошки — зруб
+{X} Planks - Paneling	{p} дошки — обшивка
+{X} Planks - Shipping Crate	{p} дошки — транспортний ящик
+{X} Planks - Smooth	{p} дошки — гладкі
+{X} Planks - Stacked	{p} дошки — складені
+{X} Planks - Vertical Planks	{p} дошки — вертикальні
+{X} Planks Mosaic	Мозаїка з {gp} дощок
+{X} Planks Panel	Панель з {gp} дощок
+{X} Planks Shavings	Стружка з {gp} дощок
+{X} Platform	{f} платформа
+{X} Torch	{m} факел
+{X} Trapdoors	{p} люки
+{X} Wood	{f} деревина

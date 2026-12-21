@@ -1,0 +1,602 @@
+67	Bricks
+46	Scales
+45	Pillar Top
+42	Mini Tiles
+38	Pillar
+37	Mud Bricks
+34	Ice
+33	Prismarine
+33	Gilded Blackstone
+32	Nether Bricks
+32	Cobblestone
+31	Blue Ice
+31	Netherrack
+31	Sandstone
+31	Redstone Block
+31	Borderless Bricks
+31	Diorite
+31	Dark Prismarine
+31	Coal Block
+31	Andesite
+31	Magma Block
+31	Amethyst Block
+31	Lapis Block
+31	Dripstone Block
+31	Crying Obsidian
+31	Dirt
+31	Granite
+31	Smooth Stone
+31	Snow Block
+31	Purpur Block
+31	Ancient Debris
+30	Deepslate
+30	Mossy Stone Bricks
+30	Clay
+30	Packed Ice
+30	Red Sandstone
+30	Raw Iron Block
+30	Tuff
+30	Raw Copper Block
+30	Stone
+30	Blackstone
+30	Lodestone
+30	End Stone
+30	Red Nether Bricks
+30	Calcite
+30	Mossy Cobblestone
+30	Raw Gold Block
+29	Basalt
+29	Obsidian
+29	Quartz Block
+25	Mud
+24	Packed Mud
+15	Blocks
+15	Nether Bricks Bricks
+15	Sandstone Bricks
+15	Cobblestone Bricks
+14	Clay Bricks
+14	Snow Block Bricks
+14	Stone Bricks
+14	Dark Prismarine Bricks
+14	Amethyst Block Bricks
+14	Lodestone Bricks
+14	Ancient Debris Bricks
+14	Dirt Bricks
+14	Gilded Blackstone Bricks
+14	Basalt Bricks
+14	Bricks Bricks
+14	Magma Block Bricks
+14	Smooth Stone Bricks
+14	Lapis Block Bricks
+14	Blackstone Bricks
+14	Netherrack Bricks
+14	Packed Ice Bricks
+14	Blue Ice Bricks
+14	Redstone Block Bricks
+14	Dripstone Block Bricks
+14	Prismarine Bricks
+14	Coal Block Bricks
+14	Purpur Block Bricks
+14	Obsidian Bricks
+14	End Stone Bricks
+14	Ice Bricks
+14	Crying Obsidian Bricks
+13	Quartz Block Bricks
+13	Red Sandstone Bricks
+13	Mud Bricks Bricks
+13	Raw Gold Block Bricks
+13	Diorite Bricks
+13	Mossy Cobblestone Bricks
+13	Packed Mud Bricks
+13	Calcite Bricks
+13	Raw Iron Block Bricks
+13	Granite Bricks
+13	Raw Copper Block Bricks
+13	Andesite Bricks
+13	Tuff Bricks
+13	Mossy Stone Bricks Bricks
+13	Red Nether Bricks Bricks
+13	Borderless Bricks Bricks
+13	Copper Block
+12	Oxidized Copper
+12	Weathered Copper
+12	Iron Block
+12	Gold Block
+12	Sea Lantern
+11	Emerald Block
+11	Pointed Dripstone
+11	Exposed Copper
+11	Diamond Block
+11	Netherite Block
+10	Deepslate Bricks
+9	Warped Fungus
+9	Crimson Fungus
+9	Brown Mushroom
+9	Red Mushroom
+8	Glowstone
+8	Shroomlight
+8	Redstone Lamp
+7	White Redstone Lamp
+6	Mud Bricks Pillar
+6	Bone Block
+6	Mud Pillar
+6	Packed Mud Pillar
+5	Stripped Warped Stem
+5	Bulb
+5	Stripped Crimson Stem
+4	Sandstone Pillar
+4	Stone Tiles
+4	Diorite Tiles
+4	Granite Tiles
+4	Snow Block Tiles
+4	Redstone Block Tiles
+4	Lodestone Tiles
+4	Raw Copper Block Tiles
+4	Basalt Pillar
+4	Dripstone Block Tiles
+4	Netherrack Tiles
+4	Lily Pad
+4	Red Sandstone Tiles
+4	Smooth Stone Tiles
+4	Borderless Bricks Pillar
+4	Tuff Tiles
+4	Lodestone Pillar
+4	Diorite Pillar
+4	Stone Pillar
+4	Amethyst Block Pillar
+4	Mossy Cobblestone Pillar
+4	Cluster
+4	Dirt Tiles
+4	Gilded Blackstone Pillar
+4	Clay Tiles
+4	Lapis Block Pillar
+4	Bushel
+4	Red Nether Bricks Tiles
+4	Packed Ice Tiles
+4	Gilded Blackstone Tiles
+4	Blue Ice Tiles
+4	Crying Obsidian Tiles
+4	Tuff Pillar
+4	Raw Gold Block Tiles
+4	Nether Bricks Column
+4	Cobblestone Tiles
+4	Dark Prismarine Tiles
+4	Prismarine Pillar
+4	Ancient Debris Tiles
+4	End Stone Pillar
+4	Terracotta
+4	Snow Block Pillar
+4	Quartz Block Pillar
+4	Deepslate Pillar
+4	Prismarine Tiles
+4	End Stone Tiles
+4	Bricks Pillar
+4	Leaded Glass Pane
+4	Packed Ice Pillar
+4	Blue Ice Pillar
+4	Andesite Pillar
+4	Purpur Block Pillar
+4	Granite Pillar
+4	Smooth Stone Pillar
+4	Red Sandstone Pillar
+4	Calcite Pillar
+4	Cobblestone Column
+4	Coal Block Tiles
+4	Clay Pillar
+4	Sandstone Tiles
+4	Ancient Debris Pillar
+4	Bricks Tiles
+4	Mossy Stone Bricks Pillar
+4	Obsidian Pillar
+4	Blackstone Pillar
+4	Red Nether Bricks Pillar
+4	Raw Gold Block Pillar
+4	Mossy Stone Bricks Tiles
+4	Raw Iron Block Pillar
+4	Raw Iron Block Tiles
+4	Lapis Block Tiles
+4	Raw Copper Block Pillar
+4	Nether Bricks Pillar
+4	Mossy Cobblestone Tiles
+4	Obsidian Tiles
+4	Ice Tiles
+4	Coal Block Pillar
+4	Dirt Pillar
+4	Basalt Tiles
+4	Dried Kelp Block
+4	Magma Block Pillar
+4	Cobblestone Pillar
+4	Magma Block Tiles
+4	Quartz Block Tiles
+4	Ice Pillar
+4	Andesite Tiles
+4	Amethyst Block Tiles
+4	Dark Prismarine Pillar
+4	Ice Column
+4	Calcite Tiles
+4	Crying Obsidian Pillar
+4	Sandstone Column
+4	Leaded Glass
+4	Netherrack Pillar
+4	Redstone Block Pillar
+4	Nether Bricks Tiles
+4	Blackstone Tiles
+4	Borderless Bricks Tiles
+4	Bricks Column
+4	Trio
+4	Dripstone Block Pillar
+3	End Stone Carving
+3	Dusted Brown Mushroom Block
+3	Snow Block Column
+3	Lodestone Column
+3	Amethyst Block Carving
+3	Obsidian Column
+3	Ice Carving
+3	Coal Block Carving
+3	Lapis Block Carving
+3	Blue Ice Carving
+3	Redstone Block Column
+3	Purpur Block Column
+3	Sprinkled Brown Mushroom Block
+3	Deepslate Carving
+3	Granite Carving
+3	Lodestone Carving
+3	Dirt Carving
+3	Redstone Block Carving
+3	Clay Carving
+3	Raw Copper Block Carving
+3	Netherrack Carving
+3	Lapis Block Column
+3	Coal Block Column
+3	Deepslate Column
+3	Nether Bricks Carving
+3	Obsidian Carving
+3	Purpur Block Tiles
+3	Netherrack Column
+3	Smooth Stone Carving
+3	Blackstone Carving
+3	Mangrove Roots
+3	Prismarine Column
+3	Verdant Froglight
+3	Borderless Bricks Carving
+3	Diorite Column
+3	Mossy Stone Bricks Carving
+3	Column
+3	Andesite Column
+3	Tuff Carving
+3	Pumpkin
+3	Ochre Froglight
+3	End Stone Column
+3	Glowstone Lantern
+3	Purpur Block Carving
+3	Dark Prismarine Carving
+3	Tuff Column
+3	Stone Carving
+3	Oak Bookshelf
+3	Crimson Stem
+3	Red Sandstone Carving
+3	Gilded Blackstone Carving
+3	Basalt Carving
+3	Basalt Column
+3	Packed Ice Carving
+3	Quartz Block Carving
+3	Magma Block Carving
+3	Blue Ice Column
+3	Sponge
+3	Raw Iron Block Carving
+3	Shroomlight Lantern
+3	Andesite Carving
+3	Ancient Debris Carving
+3	Calcite Carving
+3	Raw Gold Block Carving
+3	Diorite Carving
+3	Blackstone Column
+3	Bricks Carving
+3	Smooth Stone Column
+3	Amethyst Block Column
+3	Clay Column
+3	Dripstone Block Column
+3	Dripstone Block Carving
+3	Gilded Blackstone Column
+3	Spotted Brown Mushroom Block
+3	Red Nether Bricks Carving
+3	Vine
+3	Magma Block Column
+3	Dirt Column
+3	Cobblestone Carving
+3	Snow Block Carving
+3	Granite Column
+3	Mossy Cobblestone Carving
+3	Calcite Column
+3	Dark Prismarine Column
+3	Freckled Brown Mushroom Block
+3	Crying Obsidian Column
+3	Sandstone Carving
+3	Pearlescent Froglight
+3	Prismarine Carving
+3	Ancient Debris Column
+3	Borderless Bricks Column
+3	Mangrove Planks
+3	Quartz Block Column
+3	Crying Obsidian Carving
+2	Smooth Brown Mushroom Block
+2	Smooth Red Mushroom Block
+2	Tiled Packed Mud
+2	Roots
+2	Carved Pumpkin
+2	Cubed Oak Bookshelf
+2	Barrel
+2	Soul Sand
+2	Cobblestone Slabs
+2	Packed Mud Carving
+2	Diamond Leaded Glass Pane
+2	Rough Lily Pad
+2	Mossy Stone Bricks Column
+2	Mushroom Stem
+2	Tiled Mud
+2	Webbed Bookshelf
+2	Gravel
+2	Oak Large Bookshelf
+2	Scaled Brown Mushroom Block
+2	Jack O Lantern
+2	Diamond Leaded Glass
+2	Red Sandstone Column
+2	Raw Iron Block Column
+2	Freckled Red Mushroom Block
+2	Dotted Red Mushroom Block
+2	Sand
+2	Leaf Lily Pad
+2	Mossy Cobblestone Column
+2	Stems
+2	Red Nether Bricks Column
+2	Wart Blocks
+2	Mushrooms
+2	Dusted Red Mushroom Block
+2	Spotted Red Mushroom Block
+2	Nether Bricks Slabs
+2	Deepslate Tiles
+2	Tiled Mud Bricks
+2	Block Panels
+2	Spaced Bookshelf
+2	Raw Copper Block Column
+2	Packed Ice Column
+2	Mud Bricks Carving
+2	Empty Bookshelf
+2	Stone Column
+2	Mud Carving
+2	Sandstone Slabs
+2	Fungus
+2	Nether Sprouts
+2	Raw Gold Block Column
+1	Stone Mini Tiles
+1	Deepslate Remnants
+1	Chiseled Packed Mud
+1	Diorite Remnants
+1	Micro Lily Pads
+1	Packed Ice Remnants
+1	Spaced Large Bookshelf
+1	Tiles
+1	Magma Block Remnants
+1	Redstone Torch
+1	Bamboo Planks
+1	Layered Stripped Mangrove Log
+1	Horizontal Lined Glass Pane
+1	Granite Slabs
+1	End Stone Remnants
+1	Cobweb Floor
+1	Oak Glass
+1	Calcite Remnants
+1	Prismarine Slabs
+1	Mud Bricks Tiles
+1	Cobblestone Remnants
+1	Stone Slabs
+1	Goldkin
+1	Dirt Slabs
+1	Mossy Cobblestone Remnants
+1	Diamond Bordered Glass
+1	Blue Paper Lantern
+1	Tuff Slabs
+1	Woven Glass
+1	Pumpkins
+1	Lodestone Remnants
+1	All
+1	Lantern
+1	Moss Block
+1	Eyed Jack O Lantern
+1	Nether Wart Block
+1	Purpur Block Remnants
+1	Mixed Oak Bookshelf
+1	Stone Bricks Slabs
+1	Stone Bricks Bricks
+1	Andesite Remnants
+1	Bricks Slabs
+1	Floret
+1	Woven Glass Pane
+1	Flowering Lily Pad
+1	Snowflake Glass Pane
+1	Large Bookshelf
+1	Pumpkin Purple
+1	Iron Block Column
+1	Blue Ice Remnants
+1	Dripstone Block Remnants
+1	Smol Lily Pad
+1	Ornate Bared Glass
+1	Smooth Lily Pad
+1	Snow Block Slabs
+1	Gilded Blackstone Slabs
+1	Ladder
+1	Block
+1	Inlayed Shroomlight
+1	Packed Ice Slabs
+1	Bordered Glass Pane
+1	Bars
+1	Granite Remnants
+1	Mud Column
+1	Red Mushroom Block
+1	Andesite Slabs
+1	Netherrack Remnants
+1	Melon
+1	Warped Roots
+1	Crimson Dried Kelp Block
+1	Bared Glass
+1	Ice Slabs
+1	Warped Stem
+1	Magma Block Slabs
+1	Rosekin
+1	Smooth Stone Remnants
+1	Horizontal Lined Glass
+1	Iron Lantern
+1	Mud Tiles
+1	Ancient Debris Remnants
+1	Smug Carved Pumpkin
+1	Mud Bricks Remnants
+1	Chiseled Mud Bricks
+1	Lapis Block Remnants
+1	Snowflake Glass
+1	Mossy Stone Bricks Remnants
+1	Blackstone Slabs
+1	Red Nether Bricks Remnants
+1	Crying Obsidian Slabs
+1	Basalt Remnants
+1	Coal Block Remnants
+1	Packed Mud Tiles
+1	Stone Scales
+1	Tile
+1	Lily Pads
+1	Purpur Block Slabs
+1	Roped Bone Block
+1	Bars Top
+1	Tuff Remnants
+1	Packed Mud Sigil
+1	Soul Lantern
+1	Sprouts Weeds
+1	Oak Glass Pane
+1	Clay Remnants
+1	Exposed Copper Block
+1	Bramble
+1	Bud
+1	Basalt Bone Block
+1	Debris
+1	Glowstone Pillar
+1	Engraved Glowstone
+1	Autumnkin
+1	Bowl Soul Lantern
+1	Borderless Bricks Slabs
+1	Gilded Blackstone Remnants
+1	Diorite Slabs
+1	Lodestone Slabs
+1	Torches
+1	Purple Carved Pumpkin
+1	Blue Ice Slabs
+1	Cobweb
+1	Eyed Carved Pumpkin
+1	Dewkin
+1	an area of alike blocks, extending 10 blocks in any direction.
+1	3x1 column of blocks.
+1	Iron Block Bricks
+1	Panes
+1	Clay Slabs
+1	Green Lantern
+1	Deepslate Slabs
+1	Red Sand
+1	Bloom
+1	Packed Mud Remnants
+1	Lapis Block Slabs
+1	Terracotta Tiles
+1	Dirt Remnants
+1	Chisel
+1	Webbed Large Bookshelf
+1	Gold Block Slabs
+1	Lodestone Side
+1	Botanical Oak Bookshelf
+1	Calcite Slabs
+1	Lanterns
+1	Bared Glass Pane
+1	White Inlayed Redstone Lamp
+1	Basalt Slabs
+1	1x3 row of blocks.
+1	Pimpkin
+1	Sea Lantern Pillar
+1	Purple Jack O Lantern
+1	Panelled Mud
+1	Snow Block Remnants
+1	Quartz Block Slabs
+1	Sandstone Remnants
+1	Crying Obsidian Remnants
+1	Bookshelf
+1	Mud Sigil
+1	Large Lily Pad
+1	Large Diamond Glass Pane
+1	Stripped Mangrove Log
+1	Line Bared Glass Pane
+1	Dark Prismarine Remnants
+1	Stone Pillar Top
+1	Ice Remnants
+1	Borderless Bricks Remnants
+1	Lighted Bookshelf
+1	Shroomlight Pillar
+1	Obsidian Slabs
+1	Mud Remnants
+1	Gold Block Bricks
+1	Panelled Mud Bricks
+1	Large Diamond Glass
+1	Redstone Block Slabs
+1	Obsidian Remnants
+1	Ornate Bared Glass Pane
+1	Nether Bricks Remnants
+1	Iron Block Slabs
+1	Bowl Lantern
+1	Oak Lighted Bookshelf
+1	Inlayed Sea Lantern
+1	Stone Bricks Column
+1	Amethyst Block Remnants
+1	Brown Mushroom Block
+1	Broken Lily Pad
+1	Red Soul Lantern
+1	Panelled Packed Mud
+1	Raw Copper Block Remnants
+1	Diamond Bordered Glass Pane
+1	End Stone Slabs
+1	Soul Lanterns
+1	Paddle Lily Pad
+1	Copper Block Slabs
+1	Coal Block Slabs
+1	Oak Webbed Bookshelf
+1	Copper Block Bricks
+1	Basalt Pointed Dripstone
+1	Copper Block Column
+1	Line Bared Glass
+1	Mud Bricks Sigil
+1	Lamps
+1	Amethyst Block Slabs
+1	Lighted Large Bookshelf
+1	Smooth Stone Slabs
+1	Vertical Oak Bookshelf
+1	single block.
+1	Warped Wart Block
+1	Bordered Glass
+1	Raw Gold Block Remnants
+1	Blackstone Remnants
+1	Netherrack Slabs
+1	Raw Iron Block Remnants
+1	Stone Remnants
+1	Dripstone Block Slabs
+1	Redstone Block Remnants
+1	Lumpkin
+1	on cooldown: %ss
+1	Smug Jack O Lantern
+1	Red Sandstone Remnants
+1	Sprouts
+1	Gold Block Column
+1	Dark Prismarine Slabs
+1	Bricks Remnants
+1	Chiseled Mud
+1	Quartz Block Remnants
+1	Iron Soul Lantern
+1	Crimson Roots Bud
+1	an area of alike blocks, extending 10 blocks along the plane of the current side.
+1	Ancient Debris Slabs
+1	3x3 square of blocks.
+1	Torch
+1	Tube Soul Lantern
+1	Inlayed Glowstone

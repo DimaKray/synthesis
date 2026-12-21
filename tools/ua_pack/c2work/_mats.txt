@@ -1,0 +1,1602 @@
+20	Zinc
+19	Nickel
+19	Silver
+17	Platinum
+15	Quartz
+15	Thorium
+13	Tin
+13	Uranium
+12	Osmium
+11	Plutonium
+10	Silicon
+10	Sulfur
+10	Redstone
+8	Netherite
+8	Titanium
+8	Titanium Aluminide
+8	Titanium Iridium
+8	Tungsten
+7	Obsidian
+7	Prismarine
+7	Refined Glowstone
+7	Steel
+7	Zirconium
+5	Palladium
+5	Purpur
+5	Replica
+5	Sapphire
+5	Sic Sic Cmc
+5	Thermoconducting
+5	Tough Alloy
+5	Sodium
+4	Aluminum
+4	Niobium
+4	Polonium
+4	Ruby
+4	Shibuichi
+4	Silicon Carbide
+4	Slime
+4	Tin Silver
+4	Zircaloy
+4	Zirconium Molybdenum
+4	Villiaumite
+3	Boron
+3	Brass
+3	Chromium
+3	Cobalt
+3	Iron
+3	Lithium
+3	Magnesium
+3	Molybdenum
+3	Nichrome
+3	Niobium Tin
+3	Niobium Titanium
+3	Osmiridium
+3	Potassium Hydroxide
+3	Potassium Iodide
+3	Promethium 147
+3	Ruthenium 106
+3	Signalum
+3	Sodium Hydroxide
+3	Stainless Steel
+3	Strontium 90
+3	Niter
+3	Resonating Ore
+3	Spectre
+3	Stone
+3	Water
+2	Adamantite
+2	Advanced Alloy
+2	Aeternium
+2	Allthemodium
+2	Americium 241
+2	Americium 241 Ni
+2	Americium 241 Ox
+2	Americium 241 Za
+2	Americium 242
+2	Americium 242 Ni
+2	Americium 242 Ox
+2	Americium 242 Za
+2	Americium 243
+2	Americium 243 Ni
+2	Americium 243 Ox
+2	Americium 243 Za
+2	Amethyst
+2	Ancient Debris
+2	Aquarine Steel
+2	Arsenic
+2	Atlantic Gold
+2	Aurichalcum
+2	Baratol
+2	Barium Nitrate
+2	Berkelium 247
+2	Berkelium 247 Ni
+2	Berkelium 247 Ox
+2	Berkelium 247 Za
+2	Berkelium 248
+2	Berkelium 248 Ni
+2	Berkelium 248 Ox
+2	Berkelium 248 Za
+2	Beryllium
+2	Beryllium 7
+2	Blaze
+2	Blazegold
+2	Boron 10
+2	Boron 10 Ni
+2	Boron 10 Ox
+2	Boron 10 Za
+2	Boron 11
+2	Boron 11 Ni
+2	Boron 11 Ox
+2	Boron 11 Za
+2	Boron Arsenide
+2	Bronze
+2	Caesium 137
+2	Calcium 48
+2	Californium 249
+2	Californium 249 Ni
+2	Californium 249 Ox
+2	Californium 249 Za
+2	Californium 250
+2	Californium 250 Ni
+2	Californium 250 Ox
+2	Californium 250 Za
+2	Californium 251
+2	Californium 251 Ni
+2	Californium 251 Ox
+2	Californium 251 Za
+2	Californium 252
+2	Californium 252 Ni
+2	Californium 252 Ox
+2	Californium 252 Za
+2	Carbon
+2	Carbon Manganese
+2	Celestine
+2	Certus Quartz
+2	Coal
+2	Cobalt 60
+2	Conductive Alloy
+2	Copernicium 291
+2	Copernicium 291 Ni
+2	Copernicium 291 Ox
+2	Copernicium 291 Za
+2	Copper
+2	Corium
+2	Crystallized Alloy
+2	Curium 243
+2	Curium 243 Ni
+2	Curium 243 Ox
+2	Curium 243 Za
+2	Curium 245
+2	Curium 245 Ni
+2	Curium 245 Ox
+2	Curium 245 Za
+2	Curium 246
+2	Curium 246 Ni
+2	Curium 246 Ox
+2	Curium 246 Za
+2	Curium 247
+2	Curium 247 Ni
+2	Curium 247 Ox
+2	Curium 247 Za
+2	Dark Gem
+2	Dark Steel
+2	Depleted Fuel Americium Hea 242
+2	Depleted Fuel Americium Hea 242 Ni
+2	Depleted Fuel Americium Hea 242 Ox
+2	Depleted Fuel Americium Hea 242 Za
+2	Depleted Fuel Americium Lea 242
+2	Depleted Fuel Americium Lea 242 Ni
+2	Depleted Fuel Americium Lea 242 Ox
+2	Depleted Fuel Americium Lea 242 Za
+2	Depleted Fuel Berkelium Heb 248
+2	Depleted Fuel Berkelium Heb 248 Ni
+2	Depleted Fuel Berkelium Heb 248 Ox
+2	Depleted Fuel Berkelium Heb 248 Za
+2	Depleted Fuel Berkelium Leb 248
+2	Depleted Fuel Berkelium Leb 248 Ni
+2	Depleted Fuel Berkelium Leb 248 Ox
+2	Depleted Fuel Berkelium Leb 248 Za
+2	Depleted Fuel Californium Hecf 249
+2	Depleted Fuel Californium Hecf 249 Ni
+2	Depleted Fuel Californium Hecf 249 Ox
+2	Depleted Fuel Californium Hecf 249 Za
+2	Depleted Fuel Californium Hecf 251
+2	Depleted Fuel Californium Hecf 251 Ni
+2	Depleted Fuel Californium Hecf 251 Ox
+2	Depleted Fuel Californium Hecf 251 Za
+2	Depleted Fuel Californium Lecf 249
+2	Depleted Fuel Californium Lecf 249 Ni
+2	Depleted Fuel Californium Lecf 249 Ox
+2	Depleted Fuel Californium Lecf 249 Za
+2	Depleted Fuel Californium Lecf 251
+2	Depleted Fuel Californium Lecf 251 Ni
+2	Depleted Fuel Californium Lecf 251 Ox
+2	Depleted Fuel Californium Lecf 251 Za
+2	Depleted Fuel Curium Hecm 243
+2	Depleted Fuel Curium Hecm 243 Ni
+2	Depleted Fuel Curium Hecm 243 Ox
+2	Depleted Fuel Curium Hecm 243 Za
+2	Depleted Fuel Curium Hecm 245
+2	Depleted Fuel Curium Hecm 245 Ni
+2	Depleted Fuel Curium Hecm 245 Ox
+2	Depleted Fuel Curium Hecm 245 Za
+2	Depleted Fuel Curium Hecm 247
+2	Depleted Fuel Curium Hecm 247 Ni
+2	Depleted Fuel Curium Hecm 247 Ox
+2	Depleted Fuel Curium Hecm 247 Za
+2	Depleted Fuel Curium Lecm 243
+2	Depleted Fuel Curium Lecm 243 Ni
+2	Depleted Fuel Curium Lecm 243 Ox
+2	Depleted Fuel Curium Lecm 243 Za
+2	Depleted Fuel Curium Lecm 245
+2	Depleted Fuel Curium Lecm 245 Ni
+2	Depleted Fuel Curium Lecm 245 Ox
+2	Depleted Fuel Curium Lecm 245 Za
+2	Depleted Fuel Curium Lecm 247
+2	Depleted Fuel Curium Lecm 247 Ni
+2	Depleted Fuel Curium Lecm 247 Ox
+2	Depleted Fuel Curium Lecm 247 Za
+2	Depleted Fuel Mixed Mix 239
+2	Depleted Fuel Mixed Mix 239 Ni
+2	Depleted Fuel Mixed Mix 239 Ox
+2	Depleted Fuel Mixed Mix 239 Za
+2	Depleted Fuel Mixed Mix 241
+2	Depleted Fuel Mixed Mix 241 Ni
+2	Depleted Fuel Mixed Mix 241 Ox
+2	Depleted Fuel Mixed Mix 241 Za
+2	Depleted Fuel Neptunium Hen 236
+2	Depleted Fuel Neptunium Hen 236 Ni
+2	Depleted Fuel Neptunium Hen 236 Ox
+2	Depleted Fuel Neptunium Hen 236 Za
+2	Depleted Fuel Neptunium Len 236
+2	Depleted Fuel Neptunium Len 236 Ni
+2	Depleted Fuel Neptunium Len 236 Ox
+2	Depleted Fuel Neptunium Len 236 Za
+2	Depleted Fuel Plutonium Hep 239
+2	Depleted Fuel Plutonium Hep 239 Ni
+2	Depleted Fuel Plutonium Hep 239 Ox
+2	Depleted Fuel Plutonium Hep 239 Za
+2	Depleted Fuel Plutonium Hep 241
+2	Depleted Fuel Plutonium Hep 241 Ni
+2	Depleted Fuel Plutonium Hep 241 Ox
+2	Depleted Fuel Plutonium Hep 241 Za
+2	Depleted Fuel Plutonium Lep 239
+2	Depleted Fuel Plutonium Lep 239 Ni
+2	Depleted Fuel Plutonium Lep 239 Ox
+2	Depleted Fuel Plutonium Lep 239 Za
+2	Depleted Fuel Plutonium Lep 241
+2	Depleted Fuel Plutonium Lep 241 Ni
+2	Depleted Fuel Plutonium Lep 241 Ox
+2	Depleted Fuel Plutonium Lep 241 Za
+2	Depleted Fuel Thorium TBU
+2	Depleted Fuel Thorium TBU Ni
+2	Depleted Fuel Thorium TBU Ox
+2	Depleted Fuel Thorium TBU Za
+2	Depleted Fuel Uranium Heu 233
+2	Depleted Fuel Uranium Heu 233 Ni
+2	Depleted Fuel Uranium Heu 233 Ox
+2	Depleted Fuel Uranium Heu 233 Za
+2	Depleted Fuel Uranium Heu 235
+2	Depleted Fuel Uranium Heu 235 Ni
+2	Depleted Fuel Uranium Heu 235 Ox
+2	Depleted Fuel Uranium Heu 235 Za
+2	Depleted Fuel Uranium Leu 233
+2	Depleted Fuel Uranium Leu 233 Ni
+2	Depleted Fuel Uranium Leu 233 Ox
+2	Depleted Fuel Uranium Leu 233 Za
+2	Depleted Fuel Uranium Leu 235
+2	Depleted Fuel Uranium Leu 235 Ni
+2	Depleted Fuel Uranium Leu 235 Ox
+2	Depleted Fuel Uranium Leu 235 Za
+2	Depleted Fuel Xenorium Xen 298
+2	Desh
+2	Diamond
+2	Dimensional Shard
+2	Eclipse Alloy
+2	Electrum
+2	Emerald
+2	End Steel
+2	Ender
+2	Enderium
+2	Energetic Alloy
+2	Energetic Silver
+2	Energized Alloy
+2	Energized Copper
+2	Energized Gold
+2	Entro
+2	Europium 155
+2	Extreme
+2	Ferricore
+2	Ferroboron
+2	Fire Dragonsteel
+2	Fluix
+2	Fuel Americium Hea 242
+2	Fuel Americium Hea 242 Ni
+2	Fuel Americium Hea 242 Ox
+2	Fuel Americium Hea 242 Za
+2	Fuel Americium Lea 242
+2	Fuel Americium Lea 242 Ni
+2	Fuel Americium Lea 242 Ox
+2	Fuel Americium Lea 242 Za
+2	Fuel Berkelium Heb 248
+2	Fuel Berkelium Heb 248 Ni
+2	Fuel Berkelium Heb 248 Ox
+2	Fuel Berkelium Heb 248 Za
+2	Fuel Berkelium Leb 248
+2	Fuel Berkelium Leb 248 Ni
+2	Fuel Berkelium Leb 248 Ox
+2	Fuel Berkelium Leb 248 Za
+2	Fuel Californium Hecf 249
+2	Fuel Californium Hecf 249 Ni
+2	Fuel Californium Hecf 249 Ox
+2	Fuel Californium Hecf 249 Za
+2	Fuel Californium Hecf 251
+2	Fuel Californium Hecf 251 Ni
+2	Fuel Californium Hecf 251 Ox
+2	Fuel Californium Hecf 251 Za
+2	Fuel Californium Lecf 249
+2	Fuel Californium Lecf 249 Ni
+2	Fuel Californium Lecf 249 Ox
+2	Fuel Californium Lecf 249 Za
+2	Fuel Californium Lecf 251
+2	Fuel Californium Lecf 251 Ni
+2	Fuel Californium Lecf 251 Ox
+2	Fuel Californium Lecf 251 Za
+2	Fuel Curium Hecm 243
+2	Fuel Curium Hecm 243 Ni
+2	Fuel Curium Hecm 243 Ox
+2	Fuel Curium Hecm 243 Za
+2	Fuel Curium Hecm 245
+2	Fuel Curium Hecm 245 Ni
+2	Fuel Curium Hecm 245 Ox
+2	Fuel Curium Hecm 245 Za
+2	Fuel Curium Hecm 247
+2	Fuel Curium Hecm 247 Ni
+2	Fuel Curium Hecm 247 Ox
+2	Fuel Curium Hecm 247 Za
+2	Fuel Curium Lecm 243
+2	Fuel Curium Lecm 243 Ni
+2	Fuel Curium Lecm 243 Ox
+2	Fuel Curium Lecm 243 Za
+2	Fuel Curium Lecm 245
+2	Fuel Curium Lecm 245 Ni
+2	Fuel Curium Lecm 245 Ox
+2	Fuel Curium Lecm 245 Za
+2	Fuel Curium Lecm 247
+2	Fuel Curium Lecm 247 Ni
+2	Fuel Curium Lecm 247 Ox
+2	Fuel Curium Lecm 247 Za
+2	Fuel Mixed Mix 239
+2	Fuel Mixed Mix 239 Ni
+2	Fuel Mixed Mix 239 Ox
+2	Fuel Mixed Mix 239 Za
+2	Fuel Mixed Mix 241
+2	Fuel Mixed Mix 241 Ni
+2	Fuel Mixed Mix 241 Ox
+2	Fuel Mixed Mix 241 Za
+2	Fuel Neptunium Hen 236
+2	Fuel Neptunium Hen 236 Ni
+2	Fuel Neptunium Hen 236 Ox
+2	Fuel Neptunium Hen 236 Za
+2	Fuel Neptunium Len 236
+2	Fuel Neptunium Len 236 Ni
+2	Fuel Neptunium Len 236 Ox
+2	Fuel Neptunium Len 236 Za
+2	Fuel Plutonium Hep 239
+2	Fuel Plutonium Hep 239 Ni
+2	Fuel Plutonium Hep 239 Ox
+2	Fuel Plutonium Hep 239 Za
+2	Fuel Plutonium Hep 241
+2	Fuel Plutonium Hep 241 Ni
+2	Fuel Plutonium Hep 241 Ox
+2	Fuel Plutonium Hep 241 Za
+2	Fuel Plutonium Lep 239
+2	Fuel Plutonium Lep 239 Ni
+2	Fuel Plutonium Lep 239 Ox
+2	Fuel Plutonium Lep 239 Za
+2	Fuel Plutonium Lep 241
+2	Fuel Plutonium Lep 241 Ni
+2	Fuel Plutonium Lep 241 Ox
+2	Fuel Plutonium Lep 241 Za
+2	Fuel Thorium TBU
+2	Fuel Thorium TBU Ni
+2	Fuel Thorium TBU Ox
+2	Fuel Thorium TBU Za
+2	Fuel Uranium Heu 233
+2	Fuel Uranium Heu 233 Ni
+2	Fuel Uranium Heu 233 Ox
+2	Fuel Uranium Heu 233 Za
+2	Fuel Uranium Heu 235
+2	Fuel Uranium Heu 235 Ni
+2	Fuel Uranium Heu 235 Ox
+2	Fuel Uranium Heu 235 Za
+2	Fuel Uranium Leu 233
+2	Fuel Uranium Leu 233 Ni
+2	Fuel Uranium Leu 233 Ox
+2	Fuel Uranium Leu 233 Za
+2	Fuel Uranium Leu 235
+2	Fuel Uranium Leu 235 Ni
+2	Fuel Uranium Leu 235 Ox
+2	Fuel Uranium Leu 235 Za
+2	Fuel Xenorium Xen 298
+2	Garnet
+2	Glass
+2	Glowstone
+2	Gold
+2	Graphite
+2	Hard Carbon
+2	Heavy Core
+2	Hellforged
+2	HSLA Steel
+2	Ice Dragonsteel
+2	Iesnium
+2	Invar
+2	Iridium
+2	Iridium 192
+2	Lapis
+2	Lead
+2	Lead Platinum
+2	Lightning Dragonsteel
+2	Lithium 6
+2	Lithium 6 Ni
+2	Lithium 6 Ox
+2	Lithium 6 Za
+2	Lithium 7
+2	Lithium 7 Ni
+2	Lithium 7 Ox
+2	Lithium 7 Za
+2	Lithium Manganese Dioxide
+2	Lithium Manganese Oxide
+2	Lumium
+2	Magma Cream
+2	Magnesium 24
+2	Magnesium 26
+2	Magnesium Diboride
+2	Manganese
+2	Manganese Dioxide
+2	Manganese Oxide
+2	Moonstone
+2	Neptunium 236
+2	Neptunium 236 Ni
+2	Neptunium 236 Ox
+2	Neptunium 236 Za
+2	Neptunium 237
+2	Neptunium 237 Ni
+2	Neptunium 237 Ox
+2	Neptunium 237 Za
+2	Olivine
+2	Onyx
+2	Peridot
+2	Plastic
+2	Plutonium 238
+2	Plutonium 238 Ni
+2	Plutonium 238 Ox
+2	Plutonium 238 Za
+2	Plutonium 239
+2	Plutonium 239 Ni
+2	Plutonium 239 Ox
+2	Plutonium 239 Za
+2	Plutonium 241
+2	Plutonium 241 Ni
+2	Plutonium 241 Ox
+2	Plutonium 241 Za
+2	Plutonium 242
+2	Plutonium 242 Ni
+2	Plutonium 242 Ox
+2	Plutonium 242 Za
+2	Prometheum
+2	Pulsating Alloy
+2	Quantite
+2	Redstone Alloy
+2	Refined Obsidian
+2	Scorched Stone
+2	Seared Stone
+2	Shulker Shell
+2	Slag
+2	Slatesteel
+2	Sodium 22
+2	Soularium
+2	Spirit Attuned
+2	Thaumium
+2	Thorium 230
+2	Thorium 230 Ni
+2	Thorium 230 Ox
+2	Thorium 230 Za
+2	Thorium 232
+2	Thorium 232 Ni
+2	Thorium 232 Ox
+2	Thorium 232 Za
+2	Tnt
+2	Topaz
+2	Tungsten Slatesteel
+2	Unobtainium
+2	Uranium 233
+2	Uranium 233 Ni
+2	Uranium 233 Ox
+2	Uranium 233 Za
+2	Uranium 234
+2	Uranium 234 Ni
+2	Uranium 234 Ox
+2	Uranium 234 Za
+2	Uranium 235
+2	Uranium 235 Ni
+2	Uranium 235 Ox
+2	Uranium 235 Za
+2	Uranium 238
+2	Uranium 238 Ni
+2	Uranium 238 Ox
+2	Uranium 238 Za
+2	Vibranium
+2	Vibrant Alloy
+2	Vivid Alloy
+2	Void Metal
+2	Wax
+2	Wrought Iron
+2	Xenorium 298
+2	Xychorium
+2	Nether Brick
+2	Potassium
+2	Pyrolitic Carbon
+2	Radium
+2	Red Alloy
+2	Resonite
+2	Rhodochrosite
+2	Sky Replica
+2	Strontium
+2	Wooden
+2	Condition:
+2	Has
+2	Ore
+2	Pick Up
+2	Fantasy Block -
+2	Fantasy Block 2 -
+2	Waxed Copper
+2	Waxed Exposed Copper
+1	Constantan
+1	Monazite
+1	Moon Stone
+1	Navy Plating
+1	Neptunium
+1	Nether Aluminum
+1	Nether Antimony
+1	Nether Apatite
+1	Nether Bauxite
+1	Nether Boron
+1	Nether Cinnabar
+1	Nether Coal
+1	Nether Copper
+1	Nether Diamond
+1	Nether Dimensional Shard
+1	Nether Emerald
+1	Nether Fluorite
+1	Nether Gold
+1	Nether Iridium
+1	Nether Iron
+1	Nether Lapis Lazuli
+1	Nether Lead
+1	Nether Monazite
+1	Nether Nickel
+1	Nether Niter
+1	Nether Osmium
+1	Nether Platinum
+1	Nether Redstone
+1	Nether Resonating Ore
+1	Nether Ruby
+1	Nether Salt
+1	Nether Sapphire
+1	Nether Silver
+1	Nether Sulfur
+1	Nether Tin
+1	Nether Titanium
+1	Nether Tungsten
+1	Nether Uranium
+1	Nether Zinc
+1	Neutronium
+1	Olive Plating
+1	Palis
+1	Palis Crystal
+1	Particle Chamber
+1	Platform
+1	Platform Caution
+1	Plutonium238
+1	Portal
+1	Potassium Fluoride
+1	Pressure
+1	Prismarine Crystal
+1	Prismatic Fishing
+1	Processing
+1	Protactinium 231
+1	Protactinium 233
+1	Protactinium
+1	Radiation Hazard Stripe
+1	Raider Outpost Claim
+1	Ankylosaurus
+1	Berry Medley Cauldron
+1	Brachiosaurus
+1	Carnotaurus
+1	Chicken Soup Cauldron
+1	Compsognathus
+1	Copper Shards
+1	Cryolophosaurus
+1	Dilophosaurus
+1	Dimetrodon
+1	Dodo
+1	Futabasaurus
+1	Gallimimus
+1	Gold Shards
+1	Iron Shards
+1	Logic Chip
+1	Mammoth
+1	Moa
+1	Mosasaurus
+1	Pachycephalosaurus
+1	Pteranodon
+1	Replica Block
+1	Salmon Tempura
+1	Smilodon
+1	Spinosaurus
+1	Stegosaurus
+1	Therizinosaurus
+1	Triceratops
+1	Tyrannosaurus
+1	Velociraptor
+1	Reality
+1	Rebar
+1	Redirector
+1	RedRouter
+1	Redstone Spectre
+1	Redwire Post
+1	Redwire Post Relay
+1	Reinforced Large
+1	Reinforced
+1	Resonant
+1	Resonating Redstone
+1	Restonia
+1	Restonia Crystal
+1	Rift Containment
+1	Rose Plating
+1	Ruby Crystal
+1	Rusty
+1	Salt
+1	Samarium
+1	Sapphire Crystal
+1	Saw
+1	Scanner Module:
+1	Scarab
+1	Semi-Unstable
+1	Shape Retaining Camo
+1	Shiny Aurey
+1	Sigillaria Pressure
+1	Skull
+1	Skull Lantern
+1	Slate Plating
+1	Small Aluminum
+1	Small Antimony
+1	Small Bauxite
+1	Small Brass
+1	Small Bronze
+1	Small Charcoal
+1	Small Chromium
+1	Small Constantan
+1	Small Electrum
+1	Small Fluorite
+1	Small Graphite
+1	Small Invar
+1	Small Iridium
+1	Small Lead
+1	Small Lumium
+1	Small Monazite
+1	Small Netherite
+1	Small Obsidian
+1	Small Osmium
+1	Small Quartz
+1	Small Redstone
+1	Small Refined Glowstone
+1	Small Silicon
+1	Small Silver
+1	Small Stainless Steel
+1	Small Steel
+1	Small Tin
+1	Small Titanium
+1	Small Tungsten
+1	Small Zinc
+1	Sodium Fluoride
+1	Source
+1	String
+1	Stripped Candy Cane
+1	Sun
+1	Super Alloy
+1	Supercold Ice
+1	Support
+1	Sync Test
+1	Tan Plating
+1	Target
+1	Tbp
+1	Teal Plating
+1	Template
+1	Terbium
+1	Test
+1	Thallium
+1	Tiny Aluminum
+1	Tiny Antimony
+1	Tiny Bauxite
+1	Tiny Brass
+1	Tiny Bronze
+1	Tiny Charcoal
+1	Tiny Chromium
+1	Tiny Constantan
+1	Tiny Copper
+1	Tiny Diamond
+1	Tiny Electrum
+1	Tiny Emerald
+1	Tiny Fluorite
+1	Tiny Gold
+1	Tiny Graphite
+1	Tiny Invar
+1	Tiny Iridium
+1	Tiny Iron
+1	Tiny Lapis Lazuli
+1	Tiny Lead
+1	Tiny Lumium
+1	Tiny Monazite
+1	Tiny Netherite
+1	Tiny Nickel
+1	Tiny Obsidian
+1	Tiny Osmium
+1	Tiny Platinum
+1	Tiny Plutonium
+1	Tiny Quartz
+1	Tiny Redstone
+1	Tiny Refined Glowstone
+1	Tiny Ruby
+1	Tiny Salt
+1	Tiny Sapphire
+1	Tiny Silicon
+1	Tiny Silver
+1	Tiny Stainless Steel
+1	Tiny Steel
+1	Tiny Tin
+1	Tiny Titanium
+1	Tiny Tungsten
+1	Tiny Uranium
+1	Tiny Zinc
+1	Tumbling
+1	Tungsten Carbide
+1	Turbine Aluminum
+1	Turbine Beryllium
+1	Turbine Copper
+1	Turbine Gold
+1	Turbine Magnesium
+1	Turbine Silver
+1	Unfinished Electromagnetic
+1	Unprocessed Heavy
+1	Unstable
+1	Unstable Ingot
+1	Uranium238
+1	Verdant Plating
+1	Virtual Machine
+1	Void Containment
+1	Void Crystal
+1	Wafer Cookie
+1	Weighted Pressure
+1	Wire Chamber
+1	Wood
+1	Wulfentite Crystal
+1	Yellowcake
+1	Ytterbium
+1	Yttrium
+1	1st
+1	2nd
+1	3rd
+1	4th
+1	5th
+1	6th
+1	Add
+1	Advanced Demagnetization
+1	Affected entities take extra damage from electric or 'flux' damage, such as Redstone Arsenal weapons or electrified Razor
+1	Aluminum Ore
+1	Any
+1	Auto-eject
+1	Block
+1	BuildCraft Energy
+1	Charge %1$s⚡ with Tesla
+1	Chemical To
+1	Clean Aluminum
+1	Clean Copper
+1	Clean Gold
+1	Clean Iron
+1	Clean Lead
+1	Clean Osmium
+1	Clean
+1	Clean Tin
+1	Clean Uranium
+1	Click
+1	Cow in a Jar
+1	Iron Man
+1	Copper Ore
+1	Create
+1	Cultivated Prismarine
+1	Demagnetization
+1	Link
+1	Node
+1	Nodes: %s
+1	Dirty Aluminum
+1	Dirty Copper
+1	Dirty Gold
+1	Dirty Iron
+1	Dirty Lead
+1	Dirty Osmium
+1	Dirty
+1	Dirty Tin
+1	Dirty Uranium
+1	Drone Condition:
+1	Dump NBT for Selected
+1	Enable Pick
+1	Entangled
+1	Export
+1	FE Power
+1	Filter
+1	Fluorite
+1	Gas To
+1	Brine
+1	Gold Ore
+1	Hook something with the Prismatic Fishing
+1	air: %s
+1	Blast
+1	Coolant Ports take hot coolant in, return it cooled, and dump the heat into the buffer. Run a matched pair.
+1	Cycle: %s ops/t
+1	molten salt output rate (buckets/tick). Pumped out each tick — the reactor's only cooling. Run it too low and the core overheats.
+1	Spring
+1	Hydraulicraft Power
+1	IC2 Power
+1	IE Lightning
+1	If a Redstone Torch should be simulated instead of regular Redstone
+1	Import
+1	Ingredients With
+1	Invalid
+1	Iron Ore
+1	Is
+1	Blaze Burner Info:
+1	Chlorine Buckets
+1	Dye
+1	Ethene Buckets
+1	experience: %s mB
+1	glass
+1	Hydrofluoric Acid Buckets
+1	Hydrogen Buckets
+1	Hydrogen Chloride Buckets
+1	Lithium Buckets
+1	Oxygen Buckets
+1	Sodium Buckets
+1	Starlight Interaction
+1	Steam Buckets
+1	Sulfur Dioxide Buckets
+1	Sulfur Trioxide Buckets
+1	Sulfuric Acid Buckets
+1	Superheated Sodium Buckets
+1	Transfer Speed:\n§0%s mB/s
+1	Transfer Speed:\n§0%s mB/tick
+1	Uranium Hexafluoride Buckets
+1	Uranium Oxide Buckets
+1	Load Working
+1	Make a Resonant
+1	Match
+1	Match by
+1	Rock
+1	salt input rate (buckets/tick). Cold FLiBe drawn into the reactor each tick.
+1	Salt Reactor
+1	Salt Reactor humming along
+1	Multiblock Invalid
+1	Multiblock Valid
+1	Nether
+1	Network Count Of
+1	No Base
+1	One
+1	Particle: End
+1	Pick Up Item
+1	Place
+1	Place Item
+1	Placeable
+1	Imagination
+1	Aluminum Storage Block
+1	Ankylosaurus Results
+1	Aspect Equals
+1	Brachiosaurus Results
+1	Carnotaurus Results
+1	Compsognathus Results
+1	Cryolophosaurus Results
+1	Dimetrodon Results
+1	Dodo Results
+1	fluid equals
+1	Futabasaurus Results
+1	Gallimimus Results
+1	item equals
+1	item equals no NBT
+1	Mammoth Results
+1	Moa Results
+1	Mosasaurus Results
+1	Osmium Block
+1	Pachycephalosaurus Results
+1	Pteranodon Results
+1	Rabbit Results
+1	Smilodon Results
+1	Spinosaurus Results
+1	Stegosaurus Results
+1	Therizinosaurus Results
+1	Triceratops Results
+1	Tyrannosaurus Results
+1	Velociraptor Results
+1	Select
+1	Select Next
+1	Select Previous
+1	Smart Pressure
+1	Smelt a Steel
+1	Strength vs
+1	Super Heated Ore
+1	Tank
+1	Tank MultiBlock Invalid
+1	Tank MultiBlock Valid
+1	Tier 1
+1	Tier 10
+1	Tier 2
+1	Tier 3
+1	Tier 4
+1	Tier 5
+1	Tier 6
+1	Tier 7
+1	Tier 8
+1	Tier 9
+1	Tiered
+1	Tiny Battle in a
+1	Use Item on
+1	Void Excess
+1	Void
+1	Warp
+1	When 2 Large Coils are placed next to each other and right-clicked with a Laminated Magnetic Alloy
+1	White
+1	▶ Match by
+1	Block Mover Vaporizes
+1	Chemical Capacity Per
+1	Cow in a Jar Milk Multiplier
+1	Cooled Capacity Per
+1	Deepslate
+1	Ender Quarry Replacement
+1	Energy Per
+1	Fluid Capacity Per
+1	Heat Capacity Per
+1	Heated Coolant Capacity Per
+1	Input Tank Capacity Per
+1	Hopper can dispense fluids?
+1	Log Dirt
+1	salt volume (mB) per fuel cell block.
+1	Per
+1	Steam Capacity Per
+1	Throughput Per
+1	Veins Per
+1	Wasteland Extra Veins Per
+1	Water Capacity Per
+1	Ancient Diamond
+1	Ancient Emerald
+1	Ancient Gold
+1	Ancient Iron
+1	Ancient Stone -
+1	Ancient Waxed Copper
+1	Angry Amethyst
+1	Angry Coal
+1	Angry Dripstone
+1	Angry Lapis
+1	Angry Magma
+1	Angry Purpur
+1	Angry Quartz
+1	Angry Raw Copper
+1	Angry Raw Gold
+1	Angry Raw Iron
+1	Angry Redstone
+1	Angry Snow
+1	Antique Hay
+1	Arcane Stone -
+1	Bamboo Dried Kelp
+1	Barbed Iron
+1	Blobby Moss
+1	Blue Dried Kelp
+1	Bolted Iron
+1	Bordered Amethyst
+1	Bordered Coal
+1	Bordered Dripstone
+1	Bordered Lapis
+1	Bordered Magma
+1	Bordered Purpur
+1	Bordered Quartz
+1	Bordered Raw Copper
+1	Bordered Raw Gold
+1	Bordered Raw Iron
+1	Bordered Redstone
+1	Bordered Snow
+1	Brick Bordered Amethyst
+1	Brick Bordered Coal
+1	Brick Bordered Dripstone
+1	Brick Bordered Lapis
+1	Brick Bordered Magma
+1	Brick Bordered Purpur
+1	Brick Bordered Quartz
+1	Brick Bordered Raw Copper
+1	Brick Bordered Raw Gold
+1	Brick Bordered Raw Iron
+1	Brick Bordered Redstone
+1	Brick Bordered Snow
+1	Brown Dried Kelp
+1	Brown Mushroom
+1	Brownstone Block -
+1	Bubbling Nether Wart
+1	Bubbling Warped Wart
+1	Bundled Hay
+1	Carved Amethyst
+1	Carved Coal
+1	Carved Dripstone
+1	Carved Lapis
+1	Carved Magma
+1	Carved Purpur
+1	Carved Raw Copper
+1	Carved Raw Gold
+1	Carved Raw Iron
+1	Carved Redstone
+1	Carved Snow
+1	Certus Quartz Block -
+1	Chained Iron
+1	Charcoal Block -
+1	Chipped Diamond
+1	Chipped Emerald
+1	Chipped Gold
+1	Chipped Iron
+1	Chipped Netherite
+1	Chipped Waxed Copper
+1	Coal Block -
+1	Coal Coke Block -
+1	Cobbled Amethyst
+1	Cobbled Coal
+1	Cobbled Dripstone
+1	Cobbled Lapis
+1	Cobbled Magma
+1	Cobbled Purpur
+1	Cobbled Quartz
+1	Cobbled Raw Copper
+1	Cobbled Raw Gold
+1	Cobbled Raw Iron
+1	Cobbled Redstone
+1	Cobbled Snow
+1	Compact Dried Kelp
+1	Cracked Bone
+1	Crimson Dried Kelp
+1	Crimson Fungus
+1	Crossbolted Iron
+1	Crossed Iron
+1	Crumbled Nether Wart
+1	Crumbled Warped Wart
+1	Crunched Bone
+1	Crunchy Moss
+1	Crying Amethyst
+1	Crying Coal
+1	Crying Dripstone
+1	Crying Lapis
+1	Crying Magma
+1	Crying Purpur
+1	Crying Quartz
+1	Crying Raw Copper
+1	Crying Raw Gold
+1	Crying Raw Iron
+1	Crying Redstone
+1	Crying Snow
+1	Cut Blank Amethyst
+1	Cut Blank Coal
+1	Cut Blank Dripstone
+1	Cut Blank Lapis
+1	Cut Blank Magma
+1	Cut Blank Purpur
+1	Cut Blank Quartz
+1	Cut Blank Raw Copper
+1	Cut Blank Raw Gold
+1	Cut Blank Raw Iron
+1	Cut Blank Redstone
+1	Cut Blank Snow
+1	Dark Bone
+1	Dark Dotted Red Mushroom
+1	Dark Dusted Brown Mushroom
+1	Dark Dusted Red Mushroom
+1	Dark Freckled Brown Mushroom
+1	Dark Freckled Red Mushroom
+1	Dark Scaled Brown Mushroom
+1	Dark Smooth Brown Mushroom
+1	Dark Smooth Red Mushroom
+1	Dark Spotted Brown Mushroom
+1	Dark Spotted Red Mushroom
+1	Dark Sprinkled Brown Mushroom
+1	Cobweb
+1	Detailed Hay
+1	Diabase Block -
+1	Diamond Block -
+1	Dirt Block -
+1	Dotted Red Mushroom
+1	Double Roped Bone
+1	Dried Nether Wart
+1	Dried Warped Wart
+1	Dripstone
+1	Duh Amethyst
+1	Duh Coal
+1	Duh Dripstone
+1	Duh Lapis
+1	Duh Magma
+1	Duh Purpur
+1	Duh Quartz
+1	Duh Raw Copper
+1	Duh Raw Gold
+1	Duh Raw Iron
+1	Duh Redstone
+1	Duh Snow
+1	Dusted Brown Mushroom
+1	Dusted Red Mushroom
+1	Embossed Diamond
+1	Embossed Emerald
+1	Embossed Gold
+1	Embossed Netherite
+1	Embossed Waxed Copper
+1	Emerald Block -
+1	Energised Voidstone -
+1	Engraved Amethyst
+1	Engraved Coal
+1	Engraved Diamond
+1	Engraved Dripstone
+1	Engraved Emerald
+1	Engraved Gold
+1	Engraved Iron
+1	Engraved Lapis
+1	Engraved Magma
+1	Engraved Netherite
+1	Engraved Purpur
+1	Engraved Quartz
+1	Engraved Raw Copper
+1	Engraved Raw Gold
+1	Engraved Raw Iron
+1	Engraved Redstone
+1	Engraved Snow
+1	Engraved Waxed Copper
+1	Eroded Amethyst
+1	Eroded Coal
+1	Eroded Dripstone
+1	Eroded Lapis
+1	Eroded Magma
+1	Eroded Purpur
+1	Eroded Quartz
+1	Eroded Raw Copper
+1	Eroded Raw Gold
+1	Eroded Raw Iron
+1	Eroded Redstone
+1	Eroded Snow
+1	Erratic Nether Wart
+1	Erratic Warped Wart
+1	Exposed Copper
+1	Exposed Lightning
+1	Eyed Nether Wart
+1	Eyed Warped Wart
+1	Factory Block - Dotted Rusty
+1	Factory Block - Rusty
+1	Factory Block - Slightly Rusty
+1	Fantasy Block - Decor
+1	Fantasy Block 2 - Decor
+1	Fertile Hay
+1	Floral Iron
+1	Fractured Bone
+1	Freckled Brown Mushroom
+1	Freckled Red Mushroom
+1	Full Glow Light
+1	Gilded Basalt Bone
+1	Glad Amethyst
+1	Glad Coal
+1	Glad Dripstone
+1	Glad Lapis
+1	Glad Magma
+1	Glad Purpur
+1	Glad Quartz
+1	Glad Raw Copper
+1	Glad Raw Gold
+1	Glad Raw Iron
+1	Glad Redstone
+1	Glad Snow
+1	Gold Block - Large
+1	Gold Block - Small
+1	Grimstone -
+1	Grimstone - Rough
+1	Hardened Obsidian
+1	Harp Iron
+1	Holystone -
+1	as Lava
+1	Imperialistic Block -
+1	Incomplete Hardened Obsidian
+1	Inlayed Amethyst
+1	Inlayed Coal
+1	Inlayed Dripstone
+1	Inlayed Lapis
+1	Inlayed Magma
+1	Inlayed Purpur
+1	Inlayed Quartz
+1	Inlayed Raw Copper
+1	Inlayed Raw Gold
+1	Inlayed Raw Iron
+1	Inlayed Redstone
+1	Inlayed Snow
+1	Inscribed Amethyst
+1	Inscribed Bone
+1	Inscribed Coal
+1	Inscribed Dripstone
+1	Inscribed Lapis
+1	Inscribed Magma
+1	Inscribed Purpur
+1	Inscribed Quartz
+1	Inscribed Raw Copper
+1	Inscribed Raw Gold
+1	Inscribed Raw Iron
+1	Inscribed Redstone
+1	Inscribed Snow
+1	Iron Bars - Barbed
+1	Iron Block - Large
+1	Iron Block - Small
+1	Jungle Hay
+1	Lapis Block -
+1	Layered Diamond
+1	Layered Emerald
+1	Layered Gold
+1	Layered Iron
+1	Layered Netherite
+1	Layered Waxed Copper
+1	Leafy Dried Kelp
+1	Light Dotted Red Mushroom
+1	Light Dusted Brown Mushroom
+1	Light Dusted Red Mushroom
+1	Light Freckled Brown Mushroom
+1	Light Freckled Red Mushroom
+1	Light Scaled Brown Mushroom
+1	Light Smooth Brown Mushroom
+1	Light Smooth Red Mushroom
+1	Light Spotted Brown Mushroom
+1	Light Spotted Red Mushroom
+1	Light Sprinkled Brown Mushroom
+1	Limestone Block -
+1	Linked Iron
+1	Loded Amethyst
+1	Loded Coal
+1	Loded Dripstone
+1	Loded Lapis
+1	Loded Magma
+1	Loded Purpur
+1	Loded Quartz
+1	Loded Raw Copper
+1	Loded Raw Gold
+1	Loded Raw Iron
+1	Loded Redstone
+1	Loded Snow
+1	Loose Iron
+1	Magma Block -
+1	Marble Block -
+1	Mechanical Block -
+1	Mossy Dried Kelp
+1	Netherwart Dried Kelp
+1	No Craftable
+1	Old Moss
+1	Oxidized Copper
+1	Oxidized Lightning
+1	Pale Hay
+1	Pale Moss
+1	Pale Oak Pressure
+1	Patched Nether Wart
+1	Patched Warped Wart
+1	Piked Iron
+1	Plated Diamond
+1	Plated Emerald
+1	Plated Gold
+1	Plated Iron
+1	Plated Netherite
+1	Plated Waxed Copper
+1	Polished Amethyst
+1	Polished Coal
+1	Polished Dripstone
+1	Polished Emerald
+1	Polished Iron
+1	Polished Lapis
+1	Polished Magma
+1	Polished Netherite
+1	Polished Purpur
+1	Polished Quartz
+1	Polished Raw Copper
+1	Polished Raw Gold
+1	Polished Raw Iron
+1	Polished Redstone
+1	Polished Snow
+1	Poplar Pressure
+1	Porous Nether Wart
+1	Porous Warped Wart
+1	Prefer Experience
+1	Pressed Diamond
+1	Pressed Gold
+1	Pressed Iron
+1	Pressed Netherite
+1	Pressed Waxed Copper
+1	Spirit
+1	Spirit Drop Chance
+1	Railed Iron
+1	Copper Block Bricks
+1	Copper Block Mini Tiles
+1	Copper Block Pillar
+1	Copper Block Pillar Top
+1	Copper Block Scales
+1	Copper Blocks
+1	Gold Block Bricks
+1	Gold Block Mini Tiles
+1	Gold Block Pillar
+1	Gold Block Pillar Top
+1	Gold Block Scales
+1	Gold Blocks
+1	Iron Block Bricks
+1	Iron Block Mini Tiles
+1	Iron Block Pillar
+1	Iron Block Pillar Top
+1	Iron Block Scales
+1	Iron Blocks
+1	Rebellious Block -
+1	Red Mushroom
+1	Reinforced Bone
+1	Reinforced Diamond
+1	Reinforced Emerald
+1	Reinforced Gold
+1	Reinforced Iron
+1	Reinforced Netherite
+1	Reinforced Waxed Copper
+1	Resin
+1	Rich Hay
+1	Roped Bone
+1	Rough Amethyst
+1	Rough Coal
+1	Rough Crimson Dried Kelp
+1	Rough Dripstone
+1	Rough Lapis
+1	Rough Magma
+1	Rough Nether Wart
+1	Rough Purpur
+1	Rough Quartz
+1	Rough Raw Copper
+1	Rough Raw Gold
+1	Rough Raw Iron
+1	Rough Redstone
+1	Rough Snow
+1	Rough Warped Wart
+1	Runic Carved Amethyst
+1	Runic Carved Coal
+1	Runic Carved Dripstone
+1	Runic Carved Lapis
+1	Runic Carved Magma
+1	Runic Carved Purpur
+1	Runic Carved Quartz
+1	Runic Carved Raw Copper
+1	Runic Carved Raw Gold
+1	Runic Carved Raw Iron
+1	Runic Carved Redstone
+1	Runic Carved Snow
+1	Sad Amethyst
+1	Sad Coal
+1	Sad Dripstone
+1	Sad Lapis
+1	Sad Magma
+1	Sad Purpur
+1	Sad Quartz
+1	Sad Raw Copper
+1	Sad Raw Gold
+1	Sad Raw Iron
+1	Sad Redstone
+1	Sad Snow
+1	Sanded Amethyst
+1	Sanded Coal
+1	Sanded Dripstone
+1	Sanded Lapis
+1	Sanded Magma
+1	Sanded Purpur
+1	Sanded Quartz
+1	Sanded Raw Copper
+1	Sanded Raw Gold
+1	Sanded Raw Iron
+1	Sanded Redstone
+1	Sanded Snow
+1	Scabbed Nether Wart
+1	Scabbed Warped Wart
+1	Scaled Brown Mushroom
+1	Scaled Nether Wart
+1	Scaled Warped Wart
+1	Seared Nether Wart
+1	Seared Warped Wart
+1	Semi Spongy Nether Wart
+1	Semi Spongy Warped Wart
+1	Sheet Diamond
+1	Sheet Emerald
+1	Sheet Gold
+1	Sheet Iron
+1	Sheet Netherite
+1	Sheet Waxed Copper
+1	Shroomy Dried Kelp
+1	Shuttered Diamond
+1	Shuttered Emerald
+1	Shuttered Gold
+1	Shuttered Iron
+1	Shuttered Netherite
+1	Shuttered Waxed Copper
+1	Sighthole Iron
+1	Smooth Brown Mushroom
+1	Smooth Inlayed Amethyst
+1	Smooth Inlayed Coal
+1	Smooth Inlayed Dripstone
+1	Smooth Inlayed Lapis
+1	Smooth Inlayed Magma
+1	Smooth Inlayed Purpur
+1	Smooth Inlayed Quartz
+1	Smooth Inlayed Raw Copper
+1	Smooth Inlayed Raw Gold
+1	Smooth Inlayed Raw Iron
+1	Smooth Inlayed Redstone
+1	Smooth Inlayed Snow
+1	Smooth Moss
+1	Smooth Red Mushroom
+1	Smooth Ringed Amethyst
+1	Smooth Ringed Coal
+1	Smooth Ringed Dripstone
+1	Smooth Ringed Lapis
+1	Smooth Ringed Magma
+1	Smooth Ringed Purpur
+1	Smooth Ringed Quartz
+1	Smooth Ringed Raw Copper
+1	Smooth Ringed Raw Gold
+1	Smooth Ringed Raw Iron
+1	Smooth Ringed Redstone
+1	Smooth Ringed Snow
+1	Smoothed Double Inlayed Amethyst
+1	Smoothed Double Inlayed Coal
+1	Smoothed Double Inlayed Dripstone
+1	Smoothed Double Inlayed Lapis
+1	Smoothed Double Inlayed Magma
+1	Smoothed Double Inlayed Purpur
+1	Smoothed Double Inlayed Quartz
+1	Smoothed Double Inlayed Raw Copper
+1	Smoothed Double Inlayed Raw Gold
+1	Smoothed Double Inlayed Raw Iron
+1	Smoothed Double Inlayed Redstone
+1	Smoothed Double Inlayed Snow
+1	Speckled Nether Wart
+1	Speckled Warped Wart
+1	Spiraled Amethyst
+1	Spiraled Coal
+1	Spiraled Dripstone
+1	Spiraled Lapis
+1	Spiraled Magma
+1	Spiraled Purpur
+1	Spiraled Raw Copper
+1	Spiraled Raw Gold
+1	Spiraled Raw Iron
+1	Spiraled Redstone
+1	Spiraled Snow
+1	Spongy Moss
+1	Spongy Nether Wart
+1	Spongy Warped Wart
+1	Spotted Brown Mushroom
+1	Spotted Red Mushroom
+1	Sprinkled Brown Mushroom
+1	Sprinkled Moss
+1	Stacked Diamond
+1	Stacked Emerald
+1	Stacked Gold
+1	Stacked Iron
+1	Stacked Netherite
+1	Stacked Waxed Copper
+1	Stepped Iron
+1	Sturdy Iron
+1	Sugarcane Dried Kelp
+1	Supported Iron
+1	Swampy Hay
+1	Temple Block - Cracked
+1	Temple Block -
+1	Temple Mossy - Cracked
+1	Temple Mossy -
+1	Thick Inlayed Amethyst
+1	Thick Inlayed Coal
+1	Thick Inlayed Dripstone
+1	Thick Inlayed Lapis
+1	Thick Inlayed Magma
+1	Thick Inlayed Purpur
+1	Thick Inlayed Quartz
+1	Thick Inlayed Raw Copper
+1	Thick Inlayed Raw Gold
+1	Thick Inlayed Raw Iron
+1	Thick Inlayed Redstone
+1	Thick Inlayed Snow
+1	Thorned Iron
+1	Tiled Amethyst
+1	Tiled Bone
+1	Tiled Bordered Amethyst
+1	Tiled Bordered Coal
+1	Tiled Bordered Dripstone
+1	Tiled Bordered Lapis
+1	Tiled Bordered Magma
+1	Tiled Bordered Purpur
+1	Tiled Bordered Quartz
+1	Tiled Bordered Raw Copper
+1	Tiled Bordered Raw Gold
+1	Tiled Bordered Raw Iron
+1	Tiled Bordered Redstone
+1	Tiled Bordered Snow
+1	Tiled Coal
+1	Tiled Dripstone
+1	Tiled Lapis
+1	Tiled Magma
+1	Tiled Purpur
+1	Tiled Quartz
+1	Tiled Raw Copper
+1	Tiled Raw Gold
+1	Tiled Raw Iron
+1	Tiled Redstone
+1	Tiled Snow
+1	Tiny Brick Bordered Amethyst
+1	Tiny Brick Bordered Coal
+1	Tiny Brick Bordered Dripstone
+1	Tiny Brick Bordered Lapis
+1	Tiny Brick Bordered Magma
+1	Tiny Brick Bordered Purpur
+1	Tiny Brick Bordered Quartz
+1	Tiny Brick Bordered Raw Copper
+1	Tiny Brick Bordered Raw Gold
+1	Tiny Brick Bordered Raw Iron
+1	Tiny Brick Bordered Redstone
+1	Tiny Brick Bordered Snow
+1	Trodden Amethyst
+1	Trodden Coal
+1	Trodden Dripstone
+1	Trodden Lapis
+1	Trodden Magma
+1	Trodden Purpur
+1	Trodden Quartz
+1	Trodden Raw Copper
+1	Trodden Raw Gold
+1	Trodden Raw Iron
+1	Trodden Redstone
+1	Trodden Snow
+1	Tyrian Block - Shiny
+1	Unamused Amethyst
+1	Unamused Coal
+1	Unamused Dripstone
+1	Unamused Lapis
+1	Unamused Magma
+1	Unamused Purpur
+1	Unamused Quartz
+1	Unamused Raw Copper
+1	Unamused Raw Gold
+1	Unamused Raw Iron
+1	Unamused Redstone
+1	Unamused Snow
+1	Variant Shuffler
+1	Vertical Cut Amethyst
+1	Vertical Cut Coal
+1	Vertical Cut Dripstone
+1	Vertical Cut Lapis
+1	Vertical Cut Magma
+1	Vertical Cut Purpur
+1	Vertical Cut Quartz
+1	Vertical Cut Raw Copper
+1	Vertical Cut Raw Gold
+1	Vertical Cut Raw Iron
+1	Vertical Cut Redstone
+1	Vertical Cut Snow
+1	Vined Iron
+1	Voidstone Block -
+1	Warped Fungus
+1	Wart Dried Kelp
+1	Waxed Exposed Lightning
+1	Waxed Lightning
+1	Waxed Oxidized Copper
+1	Waxed Oxidized Lightning
+1	Waxed Weathered Copper
+1	Waxed Weathered Lightning
+1	Weathered Amethyst
+1	Weathered Coal
+1	Weathered Copper
+1	Weathered Dripstone
+1	Weathered Lapis
+1	Weathered Lightning
+1	Weathered Magma
+1	Weathered Purpur
+1	Weathered Quartz
+1	Weathered Raw Copper
+1	Weathered Raw Gold
+1	Weathered Raw Iron
+1	Weathered Redstone
+1	Weathered Snow
+1	Weaved Bone
+1	White Dusted Brown Mushroom
+1	White Freckled Brown Mushroom
+1	White Spotted Brown Mushroom
+1	White Sprinkled Brown Mushroom
+1	Woven Iron
+1	Zippered Iron

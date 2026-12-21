@@ -5,12 +5,16 @@
 Джерело: C:/Users/dimak/Continuum2/client — файли, завантажені за маніфестом API FTB
 (ftbdl.py <manifest> <тека> client), NeoForge-клієнт у C:/Users/dimak/Continuum2/nf.
 options.txt не кладемо: збірка сама ставить свої налаштування з configureddefaults при першому запуску.
+Український ресурспак Continuum_UA (tools/ua_pack/c2_build.py) береться з профілю CurseForge і вмикається
+в configureddefaults/options.txt.
 Запуск: python tools/make_continuum_pack.py"""
 import json, os, struct, zipfile
 
 ROOT = r"C:/Users/dimak/Continuum2"
 SRC = ROOT + "/client"
 NF = ROOT + "/nf"
+UA = r"C:/Users/dimak/curseforge/minecraft/Instances/Continuum 2/resourcepacks/Continuum_UA"
+OPTS = 'configureddefaults/options.txt'
 OUT = r"C:/Users/dimak/Downloads/Continuum2-pack"
 SERVER_IP = "87.76.218.216"
 MC, NEOFORGE, VERSION, NAME = "1.21.1", "21.1.268", "1.2.0", "FTB Continuum 2"
@@ -35,10 +39,23 @@ def files():
         for n in names:
             full = os.path.join(root, n)
             rel = os.path.relpath(full, SRC).replace('\\', '/')
-            if rel == 'default-server.properties':
+            if rel in ('default-server.properties', OPTS):
                 continue
             out.append((rel, full))
+    for root, _, names in os.walk(UA):
+        for n in names:
+            full = os.path.join(root, n)
+            out.append(('resourcepacks/Continuum_UA/' + os.path.relpath(full, UA).replace('\\', '/'), full))
     return sorted(out)
+
+
+def options():
+    """configureddefaults/options.txt з увімкненим Continuum_UA (останнім — найвищий пріоритет)."""
+    lines = open(os.path.join(SRC, OPTS), encoding='utf-8').read().splitlines()
+    for i, l in enumerate(lines):
+        if l.startswith('resourcePacks:') and 'Continuum_UA' not in l:
+            lines[i] = l[:-1] + ',"file/Continuum_UA"]'
+    return '\n'.join(lines) + '\n'
 
 
 def write_zip(path, prefix, extra, more=()):
@@ -52,7 +69,7 @@ def write_zip(path, prefix, extra, more=()):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    common = {'servers.dat': servers_dat()}
+    common = {'servers.dat': servers_dat(), OPTS: options()}
     mmc = {'formatVersion': 1, 'components': [
         {'uid': 'net.minecraft', 'version': MC, 'important': True},
         {'uid': 'net.neoforged', 'version': NEOFORGE}]}

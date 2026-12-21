@@ -5,3 +5,6 @@ work/books_todo.json
 work/batch_*.txt
 work/book_*.txt
 guides/*/src/
+c2work/todo.json
+c2work/reuse.json
+c2work/b_*.txt

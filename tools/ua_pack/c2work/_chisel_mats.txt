@@ -1,0 +1,97 @@
+35	Cobblestone Block
+35	Mossy Cobblestone Block
+35	Stone Bricks Block
+35	Red Sandstone Block
+35	Sandstone Block
+33	Arcane Stone
+33	Glowstone Block
+33	Limestone Block
+33	Coal Coke Block
+33	Diabase Block
+33	Charcoal Block
+33	Marble Block
+33	Certus Quartz Block
+33	Ancient Stone
+33	Coal Block
+33	Magma Block
+32	Purpur Block
+32	Terracotta Block
+32	Prismarine Block
+32	Basalt Block
+32	Quartz Block
+32	Bricks Block
+32	End Stone Block
+32	Andesite Block
+32	Granite Block
+32	Ice Block
+32	Diorite Block
+31	Lavastone Block
+31	Waterstone Block
+29	Technical Block
+28	Redstone Block
+22	Gold Block
+21	Iron Block
+20	Factory Block
+17	Glass Block
+16	Fantasy Block 2
+16	Fantasy Block
+16	Netherbrick Block
+16	Jack o'Lantern
+16	Marble Pillar
+16	Red Sandstone Scribbles
+16	Temple Mossy
+16	Birdstone
+16	Temple Block
+16	Sandstone Scribbles
+16	Pumpkin
+16	Tyrian Block
+16	Dirt Block
+15	Cubits Block
+15	Grimstone
+15	Warning Sign
+15	Obsidian Block
+14	Emerald Block
+14	Laboratory Block
+14	Holystone
+14	Netherrack Block
+13	Iron Bars
+13	Arcane Stone Block
+12	Diamond Block
+10	Valentines Block
+10	Brownstone Block
+9	Lapis Block
+9	Thaumium Block
+9	Paper Block
+8	Voidstone Block
+8	Energised Voidstone
+8	Futura Block
+7	Icepillar Block
+7	Steel Block
+7	Nickel Block
+7	Electrum Block
+7	Uranium Block
+7	Bronze Block
+7	Blood Rune
+7	Tin Block
+7	Aluminum Block
+7	Silver Block
+7	Copper Block
+7	Leaves
+7	Lead Block
+7	Invar Block
+7	Cobalt Block
+7	Platinum Block
+6	Shingles
+5	Rebellious Block
+5	Imperialistic Block
+5	Custom Brick
+5	Cloud Block
+4	Road Line
+4	Mechanical Block
+3	Tallow
+3	Technical Block (Transparent)
+1	Voidstone Pillar
+1	Fuzzy mode enabled
+1	Fuzzy mode disabled
+1	Energised Voidstone Pillar
+1	Amber
