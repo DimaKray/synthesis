@@ -14,6 +14,7 @@ NF = ROOT + "/nf"
 PACK = ROOT + "/dl/Craftoria-1.37.0.zip"
 OUT = r"C:/Users/dimak/Downloads/Craftoria-pack"
 SERVER_IP = "87.76.218.216"
+CF_NEOFORGE = "21.1.268"  # для CurseForge-архіву (у його каталозі немає 21.1.249)
 UA = None  # тека ресурспаку з перекладом, коли буде (resourcepacks/<назва>)
 
 
@@ -78,7 +79,12 @@ def main():
     ov = man.get('overrides', 'overrides') + '/'
     with zipfile.ZipFile(PACK) as src, zipfile.ZipFile(p2, 'w', zipfile.ZIP_DEFLATED) as z:
         for it in src.infolist():
-            if it.filename != ov + 'servers.dat':
+            if it.filename == 'manifest.json':
+                # CurseForge не має інсталятора neoforge-21.1.249 («No download URL found») — беремо новіший
+                m = json.loads(src.read(it.filename))
+                m['minecraft']['modLoaders'] = [{'id': f'neoforge-{CF_NEOFORGE}', 'primary': True}]
+                z.writestr(it, json.dumps(m, indent=2))
+            elif it.filename != ov + 'servers.dat':
                 z.writestr(it, src.read(it.filename))
         z.writestr(ov + 'servers.dat', servers_dat())
 
