@@ -1,0 +1,98 @@
+"""Збирає клієнтську Craftoria для друзів (лише для своїх, публічно не викладати):
+  Craftoria-Prism.zip       — Prism Launcher (Add Instance → Import), усі моди всередині
+  Craftoria-CurseForge.zip  — CurseForge (Create Custom Profile → Import): оригінальний маніфест,
+                              CurseForge сам докачає моди; + servers.dat з нашим сервером
+  Craftoria-AllInOne.zip    — TLauncher та інші: розпакувати в .minecraft (з NeoForge)
+Джерело: C:/Users/dimak/Craftoria/client — `cfdl.py dl/Craftoria-<версія>.zip client` (усі моди, і клієнтські),
+NeoForge-клієнт у C:/Users/dimak/Craftoria/nf (`java -jar neoforge-<v>-installer.jar --install-client nf`).
+Запуск: python tools/make_craftoria_pack.py"""
+import json, os, struct, zipfile
+
+ROOT = r"C:/Users/dimak/Craftoria"
+SRC = ROOT + "/client"
+NF = ROOT + "/nf"
+PACK = ROOT + "/dl/Craftoria-1.37.0.zip"
+OUT = r"C:/Users/dimak/Downloads/Craftoria-pack"
+SERVER_IP = "87.76.218.216"
+UA = None  # тека ресурспаку з перекладом, коли буде (resourcepacks/<назва>)
+
+
+def nbt_string(s):
+    b = s.encode('utf-8')
+    return struct.pack('>H', len(b)) + b
+
+
+def servers_dat():
+    srv = (b'\x08' + nbt_string('name') + nbt_string('Craftoria (наш сервер)')
+           + b'\x08' + nbt_string('ip') + nbt_string(SERVER_IP)
+           + b'\x01' + nbt_string('acceptTextures') + b'\x01' + b'\x00')
+    lst = b'\x09' + nbt_string('servers') + b'\x0a' + struct.pack('>i', 1) + srv
+    return b'\x0a' + nbt_string('') + lst + b'\x00'
+
+
+def files():
+    out = []
+    for root, _, names in os.walk(SRC):
+        for n in names:
+            full = os.path.join(root, n)
+            rel = os.path.relpath(full, SRC).replace('\\', '/')
+            if rel in ('manifest.json', 'servers.dat'):
+                continue
+            out.append((rel, full))
+    if UA:
+        for root, _, names in os.walk(UA):
+            for n in names:
+                full = os.path.join(root, n)
+                out.append(('resourcepacks/' + os.path.basename(UA) + '/' + os.path.relpath(full, UA).replace('\\', '/'), full))
+    return sorted(out)
+
+
+def write_zip(path, prefix, extra, more=()):
+    with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        for name, data in extra.items():
+            z.writestr(name, data)
+        for rel, full in list(files()) + list(more):
+            ct = zipfile.ZIP_STORED if rel.endswith(('.jar', '.zip')) else zipfile.ZIP_DEFLATED
+            z.write(full, (prefix + rel) if not rel.startswith(('versions/', 'libraries/')) else rel, compress_type=ct)
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    man = json.load(open(os.path.join(SRC, 'manifest.json'), encoding='utf-8'))
+    mc = man['minecraft']['version']
+    nf = man['minecraft']['modLoaders'][0]['id'].split('-', 1)[1]
+    name = f"{man.get('name', 'Craftoria')} {man.get('version', '')}".strip()
+
+    mmc = {'formatVersion': 1, 'components': [
+        {'uid': 'net.minecraft', 'version': mc, 'important': True},
+        {'uid': 'net.neoforged', 'version': nf}]}
+    cfg = (f'InstanceType=OneSix\nname={name}\niconKey=default\n'
+           'OverrideMemory=true\nMinMemAlloc=4096\nMaxMemAlloc=8192\n')
+    prism = {'mmc-pack.json': json.dumps(mmc, indent=2), 'instance.cfg': cfg,
+             '.minecraft/servers.dat': servers_dat()}
+    p1 = os.path.join(OUT, 'Craftoria-Prism.zip')
+    write_zip(p1, '.minecraft/', prism)
+
+    # CurseForge: оригінальний архів збірки + наш servers.dat
+    p2 = os.path.join(OUT, 'Craftoria-CurseForge.zip')
+    ov = man.get('overrides', 'overrides') + '/'
+    with zipfile.ZipFile(PACK) as src, zipfile.ZipFile(p2, 'w', zipfile.ZIP_DEFLATED) as z:
+        for it in src.infolist():
+            if it.filename != ov + 'servers.dat':
+                z.writestr(it, src.read(it.filename))
+        z.writestr(ov + 'servers.dat', servers_dat())
+
+    more = []
+    for top in ('versions', 'libraries'):
+        for root, _, names in os.walk(os.path.join(NF, top)):
+            for n in names:
+                full = os.path.join(root, n)
+                more.append((os.path.relpath(full, NF).replace('\\', '/'), full))
+    p3 = os.path.join(OUT, 'Craftoria-AllInOne.zip')
+    write_zip(p3, '', {'servers.dat': servers_dat()}, more)
+    for p in (p1, p2, p3):
+        print(f'{os.path.basename(p)}: {os.path.getsize(p) / 2**20:.0f} МБ')
+
+
+if __name__ == '__main__':
+    main()

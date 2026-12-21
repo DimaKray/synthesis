@@ -54,7 +54,11 @@ def main():
     def job(f):
         url = f"https://www.curseforge.com/api/v1/mods/{f['projectID']}/files/{f['fileID']}/download"
         name, data = fetch(url, None)
-        sub = "mods" if name.endswith(".jar") else ("resourcepacks" if name.endswith(".zip") else "mods")
+        sub = "mods"
+        if name.endswith(".zip"):
+            import io
+            names = zipfile.ZipFile(io.BytesIO(data)).namelist()
+            sub = "shaderpacks" if any(n.startswith("shaders/") for n in names) else "resourcepacks"
         os.makedirs(os.path.join(out, sub), exist_ok=True)
         with open(os.path.join(out, sub, name), "wb") as fh:
             fh.write(data)
