@@ -15,6 +15,8 @@ PACK = ROOT + "/dl/Craftoria-1.37.0.zip"
 OUT = r"C:/Users/dimak/Downloads/Craftoria-pack"
 SERVER_IP = "87.76.218.216"
 CF_NEOFORGE = "21.1.268"  # для CurseForge-архіву (у його каталозі немає 21.1.249)
+QL = 'config/ftbquests/quests/lang/'  # переклад квестів (tools/ua_pack/craftoria/cq.py build → SRC/QL)
+QUEST_LANGS = ('uk_ua.snbt', 'ru_ru.snbt')
 UA = None  # тека ресурспаку з перекладом, коли буде (resourcepacks/<назва>)
 
 
@@ -87,6 +89,8 @@ def main():
             elif it.filename != ov + 'servers.dat':
                 z.writestr(it, src.read(it.filename))
         z.writestr(ov + 'servers.dat', servers_dat())
+        for n in QUEST_LANGS:
+            z.write(os.path.join(SRC, QL + n), ov + QL + n)
 
     more = []
     for top in ('versions', 'libraries'):

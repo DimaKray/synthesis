@@ -8,3 +8,6 @@ guides/*/src/
 c2work/todo.json
 c2work/reuse.json
 c2work/b_*.txt
+craftoria/work/todo.json
+craftoria/work/b_*.txt
+craftoria/out/
