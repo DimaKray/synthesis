@@ -1,0 +1,1454 @@
+{
+  "movement_speed+3%": {
+    "title": "+3% до швидкости руху",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.movement_speed",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "5nf6n3n7weu4ak6b"
+    }
+  },
+  "stamina+2%": {
+    "title": "+2% до витривалости",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_carrot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.stamina",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "q2bzf8v7puyqm6z1"
+    }
+  },
+  "luck+0.25": {
+    "title": "+0.25 до удачі",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rabbit_foot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "azrg5pu167n8pg9g"
+    }
+  },
+  "jump+2%": {
+    "title": "+2% до сили стрибка",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:slime_ball"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.jump",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "t6hakz9sq5u146t6"
+    }
+  },
+  "anvil_repair_cost-5%": {
+    "title": "-5% до ціни ремонту в ковадлі",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:enchanted_book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.95,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "74xbus7tgd0exdgw"
+    }
+  },
+  "pickaxe_speed+2%": {
+    "title": "+2% до швидкости кирки",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_pickaxe"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "l8xww344j34xmf05"
+    }
+  },
+  "axe_speed+2%": {
+    "title": "+2% до швидкости сокири",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_axe"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "u1pknb06zblbx871"
+    }
+  },
+  "shovel_speed+2%": {
+    "title": "+2% до швидкости лопати",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_shovel"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "gd0eh484i8yvy8d1"
+    }
+  },
+  "fortune+0.1": {
+    "title": "+0.1 до талану",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:emerald"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "n0djd6ypjeylro1p"
+    }
+  },
+  "insightful": {
+    "title": "§9Проникливість",
+    "description": [
+      {
+        "text": "§7-20% до ціни ремонту в ковадлі\n§7+1 до удачі\n§7+10% до магічної шкоди й захисту від неї"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ender_eye"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.8,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "1x4hfpo8235ba1zo"
+    }
+  },
+  "excavator": {
+    "title": "§9Копач",
+    "description": [
+      {
+        "text": "§e§l+6 алмазів і смарагдів\n§7+10% до швидкости кирки, сокири й лопати\n§7+4% до талану\n§7+4% до витривалости"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ancient_debris"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s diamond 6"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s emerald 6"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "lr7yg74yhtch7jhk"
+    }
+  },
+  "fitness": {
+    "title": "§9Добра форма",
+    "description": [
+      {
+        "text": "§e§l+4 золоті моркви\n§7+2 серця\n§7+10% до швидкости руху\n§7+10% до сили стрибка\n§7+5% до лікування\n§7+5% до витривалости"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.jump",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s golden_carrot 4"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "ckkppjkynkxb61gi"
+    }
+  },
+  "melee_damage+3%": {
+    "title": "+3% до шкоди зблизька",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.melee_damage",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "1scvvy1cco0bvk4o"
+    }
+  },
+  "armor_shred+5%": {
+    "title": "+5% до пробиття броні",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_scrap"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "ycl9ydn7wvvlt87x"
+    }
+  },
+  "attack_speed+5%": {
+    "title": "+5% до швидкости атаки",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:clock"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.attack_speed",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "att5riararp1btvk"
+    }
+  },
+  "ranged_damage+3%": {
+    "title": "+3% до шкоди здалеку",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.ranged_damage",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "uiia47v7vfoazllo"
+    }
+  },
+  "projectile_speed+25%": {
+    "title": "+25% до швидкости снарядів",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spectral_arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:bow_projectile_speed",
+          "value": 0.25,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:crossbow_projectile_speed",
+          "value": 0.25,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "q7q6llrpejyft7ju"
+    }
+  },
+  "magic_damage+3%": {
+    "title": "+3% до магічної шкоди",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "ih9mlxq6db25n08j"
+    }
+  },
+  "hunter": {
+    "title": "§9Мисливство",
+    "description": [
+      {
+        "text": "§e§l+64 стріли\n§7+6% до шкоди здалеку\n§7+0.5 до удачі\n§7+3% до швидкости руху\n§7+4% до сили стрибка\n§7+4% до захисту від снарядів"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.06,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:jump",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_resistance",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s arrow 64"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "hk6xdd2l97lxz34d"
+    }
+  },
+  "martial_prowess": {
+    "title": "§9Бойова майстерність",
+    "description": [
+      {
+        "text": "§e§l+2 зілля сили\n§7+6% до шкоди зблизька\n§7+5% до пробиття броні\n§7+5% до швидкости атаки\n§7+3% до стійкости"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.06,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s potion[potion_contents={potion:strength}] 2"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "7dr8auduiefqu2j5"
+    }
+  },
+  "berserker": {
+    "title": "§9Берсерк",
+    "description": [
+      {
+        "text": "§e§l+1 зачароване золоте яблуко\n§7+3% до шкоди зблизька\n§7+5% до пробиття броні\n§7+10% до швидкости атаки\n§7+1 серце"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crying_obsidian"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s minecraft:enchanted_golden_apple 1"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "7ddd2hwo3yapheso"
+    }
+  },
+  "health+2": {
+    "title": "+1 серце",
+    "size": 1,
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "health_boost"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.max_health",
+          "value": 2,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "lcx9mehm663aehtm"
+    }
+  },
+  "healing+3%": {
+    "title": "+3% до лікування",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ghast_tear"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.healing",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "y942k6xrxjqac44r"
+    }
+  },
+  "armor+1": {
+    "title": "+1 до броні",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "z4wcecyiuukzxmq5"
+    }
+  },
+  "resistance+1%": {
+    "title": "+1% до стійкости",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.resistance",
+          "value": 0.01,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "9ip9d9p0zh2r9x5g"
+    }
+  },
+  "ranged_resistance+2%": {
+    "title": "+2% до захисту від снарядів",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:target"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_resistance",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "e2zxcc34b8ad2wtw"
+    }
+  },
+  "magic_resistance+2%": {
+    "title": "+2% до захисту від магії",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:amethyst_shard"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "x2lvx91559f4jaaj"
+    }
+  },
+  "bulwark": {
+    "title": "§9Твердиня",
+    "description": [
+      {
+        "text": "§e§l+2 вибухові зілля слабкости\n§7+4 до броні\n§7+5% до стійкости"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s splash_potion[potion_contents={potion:weakness}] 2"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "fvac43mdjyvv4m9e"
+    }
+  },
+  "colossus": {
+    "title": "§9Колос",
+    "description": [
+      {
+        "text": "§e§l+2 зілля відновлення\n§7+4 серця\n§7+6% до лікування"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:totem_of_undying"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.06,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s potion[potion_contents={potion:regeneration}] 2"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "et0b4cr7aqyqgh2l"
+    }
+  },
+  "endurance": {
+    "title": "§9Витривалість",
+    "description": [
+      {
+        "text": "§e§l+2 зілля майстра-черепахи\n§7+10% до стійкости"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:turtle_helmet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s potion[potion_contents={potion:long_turtle_master}] 2"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "gbzir4lnhubq8yd9"
+    }
+  },
+  "root_utilities": {
+    "title": "§9Корисне",
+    "description": [
+      {
+        "text": "Допомагає в мандрах, видобутку ресурсів і щоденних справах"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crafting_table"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [],
+    "metadata": {
+      "icon": "jldjyprgfmozucd9"
+    }
+  },
+  "root_offensive": {
+    "title": "§9Напад",
+    "description": [
+      {
+        "text": "Нищівні атаки й найбільша шкода"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [],
+    "metadata": {
+      "icon": "0m07x45mw1x46b1m"
+    }
+  },
+  "root_defensive": {
+    "title": "§9Захист",
+    "description": [
+      {
+        "text": "Міцніший захист, більша стійкість і витримка в найважчих боях"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [],
+    "metadata": {
+      "icon": "0umqhdtoiyre8p64"
+    }
+  },
+  "root_versatile": {
+    "title": "§9Універсальність",
+    "description": [
+      {
+        "text": "Поєднує навички з різних напрямів, щоб упоратися будь-де"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:suspicious_stew"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [],
+    "metadata": {
+      "icon": "acqqffi8t5ourq48"
+    }
+  },
+  "tamed_damage+1": {
+    "title": "+1 до шкоди улюбленців",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bone"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_damage",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "pc4ome2dnkn3i4mu"
+    }
+  },
+  "tamed_resistance+1": {
+    "title": "+1 до стійкости улюбленців",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_horse_armor"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_resistance",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "kfjs9t41bzraisiv"
+    }
+  },
+  "orbs_experience+25%": {
+    "title": "+25% до досвіду зі сфер",
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:experience_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.25,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "s2ry6wxtvmm7r3f4"
+    }
+  },
+  "pack_leader": {
+    "title": "§9Ватажок зграї",
+    "description": [
+      {
+        "text": "§e§l+16 кісток\n§7\n§7+50% до стійкости улюбленців\n+50% до шкоди улюбленців"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:name_tag"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_damage",
+          "value": 0.5,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_resistance",
+          "value": 0.5,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s bone 16"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "3t4tdx5fn67l6wfl"
+    }
+  },
+  "enlightenment": {
+    "title": "§9Просвітлення",
+    "description": [
+      {
+        "text": "§e§l+5 пляшечок досвіду\n§7+75% до досвіду зі сфер\n§7-10% до ціни ремонту в ковадлі\n§7+4% до захисту від магії"
+      }
+    ],
+    "size": 1,
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:experience_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.75,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.9,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s experience_bottle 5"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "9vpsy3i9sylku4o5"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "category": "rituals",
+  "condition": {
+    "type": "modonomicon:entry_read",
+    "entry_id": "rituals/activation_crystals"
+  },
+  "description": "book.neovitae.guide.rituals.ritual_phantom_bridge.description",
+  "hide_while_locked": false,
+  "icon": {
+    "item": "minecraft:glass"
+  },
+  "name": "book.neovitae.guide.rituals.ritual_phantom_bridge.name",
+  "pages": [
+    {
+      "type": "modonomicon:multiblock",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "multiblock_id": "ritual/phantom_bridge",
+      "multiblock_name": "Ritual of the Phantom Bridge",
+      "show_visualize_button": true,
+      "text": "book.neovitae.guide.rituals.ritual_phantom_bridge.multiblock.text"
+    },
+    {
+      "type": "neovitae:ritual_info",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "text": "[#](8B0000)Ціна активації:[#]() 2,000 EV\\\n[#](8B0000)Кристал:[#]() слабкий кристал активації\\\n[#](8B0000)Утримання:[#]() 1 EV/тік\\\n\\\n[#](8B0000)Потрібні руни:[#]()\\\n  8x Ритуальний камінь повітря\\\n  4x Ритуальний камінь вогню\\\n  [#](8B0000)Разом:[#]() 12 рун",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_phantom_bridge.info.text",
+      "title": "book.neovitae.guide.rituals.ritual_phantom_bridge.info.title",
+      "use_markdown_in_title": false
+    }
+  ],
+  "parents": [
+    {
+      "draw_arrow": true,
+      "entry": "rituals/activation_crystals",
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "show_when_any_parent_unlocked": false,
+  "sort_number": 19,
+  "x": 5,
+  "y": -1
+}

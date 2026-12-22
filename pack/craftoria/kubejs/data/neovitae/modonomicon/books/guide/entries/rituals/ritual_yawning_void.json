@@ -1,0 +1,71 @@
+{
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "category": "rituals",
+  "condition": {
+    "type": "modonomicon:entry_read",
+    "entry_id": "rituals/ritual_stones"
+  },
+  "description": "book.neovitae.guide.rituals.ritual_yawning_void.description",
+  "hide_while_locked": false,
+  "icon": {
+    "item": "minecraft:black_stained_glass"
+  },
+  "name": "book.neovitae.guide.rituals.ritual_yawning_void.name",
+  "pages": [
+    {
+      "type": "modonomicon:multiblock",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "multiblock_id": "ritual/yawning_void",
+      "multiblock_name": "All Consuming Void",
+      "show_visualize_button": true,
+      "text": "book.neovitae.guide.rituals.ritual_yawning_void.multiblock.text"
+    },
+    {
+      "type": "neovitae:ritual_info",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "text": "[#](8B0000)Ціна активації:[#]() 5,000 EV\\\n[#](8B0000)Кристал:[#]() слабкий кристал активації\\\n[#](8B0000)Утримання:[#]() 10 EV кожні 10 тіків\\\n\\\n[#](8B0000)Потрібні руни:[#]()\\\n  4x Порожній ритуальний камінь\\\n  12x Ритуальний камінь землі\\\n  16x Ритуальний камінь води\\\n  4x Ритуальний камінь тенебре\\\n  8x Ритуальний камінь повітря\\\n  20x Ритуальний камінь вогню\\\n  [#](8B0000)Разом:[#]() 64 руни",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_yawning_void.info.text",
+      "title": "book.neovitae.guide.rituals.ritual_yawning_void.info.title",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_yawning_void.spiritus_effects.text",
+      "title": "book.neovitae.guide.rituals.ritual_yawning_void.spiritus_effects.title",
+      "use_markdown_in_title": false
+    }
+  ],
+  "parents": [
+    {
+      "draw_arrow": true,
+      "entry": "rituals/ritual_stones",
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "show_when_any_parent_unlocked": false,
+  "sort_number": 27,
+  "x": -3,
+  "y": 2
+}

@@ -1,0 +1,60 @@
+{
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "category": "rituals",
+  "condition": {
+    "type": "modonomicon:entry_read",
+    "entry_id": "rituals/activation_crystals"
+  },
+  "description": "book.neovitae.guide.rituals.ritual_zephyr.description",
+  "hide_while_locked": false,
+  "icon": {
+    "item": "minecraft:hopper"
+  },
+  "name": "book.neovitae.guide.rituals.ritual_zephyr.name",
+  "pages": [
+    {
+      "type": "modonomicon:multiblock",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "multiblock_id": "ritual/zephyr",
+      "multiblock_name": "The Gathering",
+      "show_visualize_button": true,
+      "text": "book.neovitae.guide.rituals.ritual_zephyr.multiblock.text"
+    },
+    {
+      "type": "neovitae:ritual_info",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "text": "[#](8B0000)Ціна активації:[#]() 1,000 EV\\\n[#](8B0000)Кристал:[#]() слабкий кристал активації\\\n[#](8B0000)Утримання:[#]() 2 EV кожні 5 тіків\\\n\\\n[#](8B0000)Потрібні руни:[#]()\\\n  12x Ритуальний камінь повітря\\\n  4x Ритуальний камінь води\\\n  [#](8B0000)Разом:[#]() 16 рун",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_zephyr.info.text",
+      "title": "book.neovitae.guide.rituals.ritual_zephyr.info.title",
+      "use_markdown_in_title": false
+    }
+  ],
+  "parents": [
+    {
+      "draw_arrow": true,
+      "entry": "rituals/activation_crystals",
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "show_when_any_parent_unlocked": false,
+  "sort_number": 21,
+  "x": -5,
+  "y": 0
+}

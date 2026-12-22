@@ -1,0 +1,60 @@
+{
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "category": "rituals",
+  "condition": {
+    "type": "modonomicon:entry_read",
+    "entry_id": "rituals/activation_crystals"
+  },
+  "description": "book.neovitae.guide.rituals.ritual_crystal_catalyst.description",
+  "hide_while_locked": false,
+  "icon": {
+    "item": "neovitae:raw_spiritus"
+  },
+  "name": "book.neovitae.guide.rituals.ritual_crystal_catalyst.name",
+  "pages": [
+    {
+      "type": "modonomicon:multiblock",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "multiblock_id": "ritual/forsaken_soul",
+      "multiblock_name": "The Ritual of Lost Souls",
+      "show_visualize_button": true,
+      "text": "book.neovitae.guide.rituals.ritual_crystal_catalyst.multiblock.text"
+    },
+    {
+      "type": "neovitae:ritual_info",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "text": "[#](8B0000)Ціна активації:[#]() 40,000 EV\\\n[#](8B0000)Кристал:[#]() пробуджений кристал активації\\\n[#](8B0000)Утримання:[#]() 100 EV/с\\\n\\\n[#](8B0000)Потрібні руни:[#]()\\\n  8x Ритуальний камінь землі\\\n  12x Ритуальний камінь тенебре\\\n  4x Ритуальний камінь вогню\\\n  [#](8B0000)Разом:[#]() 24 руни",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_crystal_catalyst.info.text",
+      "title": "book.neovitae.guide.rituals.ritual_crystal_catalyst.info.title",
+      "use_markdown_in_title": false
+    }
+  ],
+  "parents": [
+    {
+      "draw_arrow": true,
+      "entry": "rituals/activation_crystals",
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "show_when_any_parent_unlocked": false,
+  "sort_number": 39,
+  "x": -1,
+  "y": 5
+}

@@ -1,0 +1,82 @@
+{
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "category": "rituals",
+  "condition": {
+    "type": "modonomicon:entry_read",
+    "entry_id": "rituals/activation_crystals"
+  },
+  "description": "book.neovitae.guide.rituals.ritual_crystallum_fractura.description",
+  "hide_while_locked": false,
+  "icon": {
+    "item": "neovitae:raw_crystal_shard"
+  },
+  "name": "book.neovitae.guide.rituals.ritual_crystallum_fractura.name",
+  "pages": [
+    {
+      "type": "modonomicon:multiblock",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "multiblock_id": "ritual/crystallum_fractura",
+      "multiblock_name": "Ritual of Crystallum Fractura",
+      "show_visualize_button": true,
+      "text": "book.neovitae.guide.rituals.ritual_crystallum_fractura.multiblock.text"
+    },
+    {
+      "type": "neovitae:ritual_info",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "text": "[#](8B0000)Ціна активації:[#]() 100,000 EV\\\n[#](8B0000)Кристал:[#]() пробуджений кристал активації\\\n[#](8B0000)Утримання:[#]() 160 EV кожні 100 тіків\\\n\\\n[#](8B0000)Потрібні руни:[#]()\\\n  8x Ритуальний камінь землі\\\n  4x Ритуальний камінь повітря\\\n  8x Ритуальний камінь тенебре\\\n  4x Ритуальний камінь вогню\\\n  [#](8B0000)Разом:[#]() 24 руни",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_crystallum_fractura.info.text",
+      "title": "book.neovitae.guide.rituals.ritual_crystallum_fractura.info.title",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_crystallum_fractura.fortune.text",
+      "title": "book.neovitae.guide.rituals.ritual_crystallum_fractura.fortune.title",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_crystallum_fractura.aspect_bias.text",
+      "title": "book.neovitae.guide.rituals.ritual_crystallum_fractura.aspect_bias.title",
+      "use_markdown_in_title": false
+    }
+  ],
+  "parents": [
+    {
+      "draw_arrow": true,
+      "entry": "rituals/activation_crystals",
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "show_when_any_parent_unlocked": false,
+  "sort_number": 32,
+  "x": -3,
+  "y": 4
+}

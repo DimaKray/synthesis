@@ -1,0 +1,60 @@
+{
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "category": "rituals",
+  "condition": {
+    "type": "modonomicon:entry_read",
+    "entry_id": "rituals/ritual_stones"
+  },
+  "description": "book.neovitae.guide.rituals.ritual_standard_dungeon.description",
+  "hide_while_locked": false,
+  "icon": {
+    "item": "neovitae:ingot_hellforged"
+  },
+  "name": "book.neovitae.guide.rituals.ritual_standard_dungeon.name",
+  "pages": [
+    {
+      "type": "modonomicon:multiblock",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "multiblock_id": "ritual/standard_dungeon",
+      "multiblock_name": "Highway to Hell",
+      "show_visualize_button": true,
+      "text": "book.neovitae.guide.rituals.ritual_standard_dungeon.multiblock.text"
+    },
+    {
+      "type": "neovitae:ritual_info",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "text": "[#](8B0000)Ціна активації:[#]() 150,000 EV\\\n[#](8B0000)Кристал:[#]() слабкий кристал активації\\\n\\\n[#](8B0000)Потрібні руни:[#]()\\\n  5x Ритуальний камінь вогню\\\n  5x Ритуальний камінь води\\\n  31x Ритуальний камінь тенебре\\\n  18x Ритуальний камінь повітря\\\n  10x Ритуальний камінь землі\\\n  [#](8B0000)Разом:[#]() 69 рун",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_standard_dungeon.info.text",
+      "title": "book.neovitae.guide.rituals.ritual_standard_dungeon.info.title",
+      "use_markdown_in_title": false
+    }
+  ],
+  "parents": [
+    {
+      "draw_arrow": true,
+      "entry": "rituals/ritual_stones",
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "show_when_any_parent_unlocked": false,
+  "sort_number": 29,
+  "x": 1,
+  "y": 2
+}

@@ -1,0 +1,104 @@
+{
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "category": "rituals",
+  "condition": {
+    "type": "modonomicon:entry_read",
+    "entry_id": "rituals/activation_crystals"
+  },
+  "description": "book.neovitae.guide.rituals.ritual_torment_nexus.description",
+  "hide_while_locked": false,
+  "icon": {
+    "item": "minecraft:spawner"
+  },
+  "name": "book.neovitae.guide.rituals.ritual_torment_nexus.name",
+  "pages": [
+    {
+      "type": "modonomicon:multiblock",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "multiblock_id": "ritual/torment_nexus",
+      "multiblock_name": "The Torment Nexus",
+      "show_visualize_button": true,
+      "text": "book.neovitae.guide.rituals.ritual_torment_nexus.multiblock.text"
+    },
+    {
+      "type": "neovitae:ritual_info",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "text": "[#](8B0000)Ціна активації:[#]() 25,000 EV\\\n[#](8B0000)Кристал:[#]() пробуджений кристал активації\\\n\\\n[#](8B0000)Потрібні руни:[#]()\\\n  24x Ритуальний камінь тенебре\\\n  4x Ритуальний камінь землі\\\n  4x Ритуальний камінь води\\\n  4x Ритуальний камінь вогню\\\n  4x Ритуальний камінь повітря\\\n  [#](8B0000)Разом:[#]() 40 рун",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_torment_nexus.purpose.text",
+      "title": "book.neovitae.guide.rituals.ritual_torment_nexus.purpose.title",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_torment_nexus.operation.text",
+      "title": "book.neovitae.guide.rituals.ritual_torment_nexus.operation.title",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_torment_nexus.roster.text",
+      "title": "book.neovitae.guide.rituals.ritual_torment_nexus.roster.title",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_torment_nexus.ethics.text",
+      "title": "book.neovitae.guide.rituals.ritual_torment_nexus.ethics.title",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "book.neovitae.guide.rituals.ritual_torment_nexus.tuning.text",
+      "title": "book.neovitae.guide.rituals.ritual_torment_nexus.tuning.title",
+      "use_markdown_in_title": false
+    }
+  ],
+  "parents": [
+    {
+      "draw_arrow": true,
+      "entry": "rituals/activation_crystals",
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "show_when_any_parent_unlocked": false,
+  "sort_number": 38,
+  "x": -3,
+  "y": 5
+}
