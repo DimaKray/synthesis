@@ -17,7 +17,9 @@ SERVER_IP = "87.76.218.216"
 CF_NEOFORGE = "21.1.268"  # для CurseForge-архіву (у його каталозі немає 21.1.249)
 QL = 'config/ftbquests/quests/lang/'  # переклад квестів (tools/ua_pack/craftoria/cq.py build → SRC/QL)
 QUEST_LANGS = ('uk_ua.snbt', 'ru_ru.snbt')
-UA = None  # тека ресурспаку з перекладом, коли буде (resourcepacks/<назва>)
+# ресурспак з перекладом модів (tools/ua_pack/cr_build.py); у всіх архівах увімкнений через options.txt
+UA = r"C:/Users/dimak/curseforge/minecraft/Instances/Craftoria/resourcepacks/Craftoria_UA"
+DEFAULTS = SRC + '/kubejs/config/defaultoptions.txt'  # типові налаштування самої збірки
 
 
 def nbt_string(s):
@@ -42,12 +44,21 @@ def files():
             if rel in ('manifest.json', 'servers.dat'):
                 continue
             out.append((rel, full))
-    if UA:
-        for root, _, names in os.walk(UA):
-            for n in names:
-                full = os.path.join(root, n)
-                out.append(('resourcepacks/' + os.path.basename(UA) + '/' + os.path.relpath(full, UA).replace('\\', '/'), full))
-    return sorted(out)
+    return sorted(out + ua_files())
+
+
+def options():
+    """Типові налаштування збірки + українська мова (пак має лише uk_ua) + увімкнений Craftoria_UA."""
+    skip = ('version:', 'lang:', 'resourcePacks:', 'incompatibleResourcePacks:')
+    keep = [l for l in open(DEFAULTS, encoding='utf-8').read().splitlines() if l and not l.startswith(skip)]
+    return '\n'.join(['version:3955', 'lang:uk_ua', *keep,
+                      'resourcePacks:["vanilla","mod_resources","file/Craftoria_UA"]',
+                      'incompatibleResourcePacks:[]']) + '\n'
+
+
+def ua_files(prefix='resourcepacks/Craftoria_UA/'):
+    return [(prefix + os.path.relpath(os.path.join(root, n), UA).replace('\\', '/'), os.path.join(root, n))
+            for root, _, names in os.walk(UA) for n in names]
 
 
 def write_zip(path, prefix, extra, more=()):
@@ -72,7 +83,7 @@ def main():
     cfg = (f'InstanceType=OneSix\nname={name}\niconKey=default\n'
            'OverrideMemory=true\nMinMemAlloc=4096\nMaxMemAlloc=8192\n')
     prism = {'mmc-pack.json': json.dumps(mmc, indent=2), 'instance.cfg': cfg,
-             '.minecraft/servers.dat': servers_dat()}
+             '.minecraft/servers.dat': servers_dat(), '.minecraft/options.txt': options()}
     p1 = os.path.join(OUT, 'Craftoria-Prism.zip')
     write_zip(p1, '.minecraft/', prism)
 
@@ -89,6 +100,9 @@ def main():
             elif it.filename != ov + 'servers.dat':
                 z.writestr(it, src.read(it.filename))
         z.writestr(ov + 'servers.dat', servers_dat())
+        z.writestr(ov + 'options.txt', options())
+        for rel, full in ua_files(ov + 'resourcepacks/Craftoria_UA/'):
+            z.write(full, rel)
         for n in QUEST_LANGS:
             z.write(os.path.join(SRC, QL + n), ov + QL + n)
 
@@ -99,8 +113,13 @@ def main():
                 full = os.path.join(root, n)
                 more.append((os.path.relpath(full, NF).replace('\\', '/'), full))
     p3 = os.path.join(OUT, 'Craftoria-AllInOne.zip')
-    write_zip(p3, '', {'servers.dat': servers_dat()}, more)
-    for p in (p1, p2, p3):
+    write_zip(p3, '', {'servers.dat': servers_dat(), 'options.txt': options()}, more)
+    # окремо сам переклад — для тих, хто збірку вже поставив (покласти в resourcepacks)
+    p4 = os.path.join(OUT, 'Craftoria_UA.zip')
+    with zipfile.ZipFile(p4, 'w', zipfile.ZIP_DEFLATED) as z:
+        for rel, full in ua_files(''):
+            z.write(full, rel)
+    for p in (p1, p2, p3, p4):
         print(f'{os.path.basename(p)}: {os.path.getsize(p) / 2**20:.0f} МБ')
 
 

@@ -1,0 +1,163 @@
+27047	Лаймова крейда приваблює духів, могутніших за Фоліотів.\nВона потрібна кожному, хто хоче піднести свої ритуали на вищий рівень.\n
+18705	Набуття досвіду
+27031	Крейда знань
+21099	З цінних самоцвітів, наповнених досвідом, лаймові гліфи виходять\nособливо показовими: видно, що ви переросли основи.\n
+13597	Уся сила дракона в одній крейді — ось диво фіолетової крейди.\nЯк пов'язані духи й дракони, невідомо, але зв'язок, певно, є.\n
+17510	Енергія Енду
+26875	Драконяча крейда
+13470	Ах, енергія кінця. Але якого кінця? Чи існує кінець насправді?\nЩо закінчується наприкінці? Чи настане колись кінець кінцю?\n
+23009	Пентаклі
+27873	Щоб отримати [](item://occultism:cursed_honey) для [](item://occultism:chalk_orange),\n[прикличте й убийте Одержиму бджолу](entry://possession_rituals/possess_bee)\n
+27119	Помаранчева крейда — ідеальна приманка для Афритів: лаймова їх\nхоч і вражає, та опиратися її поклику вони можуть.\n
+13430	Приваба для Африта
+27307	Терпка крейда
+30929	Крейда солодка й тепла, але влади над прикликаним Афритом не гарантує.\nЩоб керувати Афритом, потрібна сила, пов'язана з його видом духів, і\nнадзвичайна стабільність пентакля.\n
+15183	Свічки роблять пентакль стабільнішим: сутність прикликаного духа розпадається повільніше,\nтож дух, одержимий предмет чи істота живе довше.\n
+16419	Кристали роблять пентакль стабільнішим настільки, наскільки свічки не здатні, тож можна виконувати менш стійкі ритуали.\\\n\\\nРецепти — на наступній сторінці.\n
+25760	Стабільність і сила
+19635	Крім рун, дію пентакля поліпшує різне окультне приладдя.\n
+22909	Приладдя
+22366	Окультне приладдя
+25266	Черепи посилюють поклик пентакля й дають прикликати небезпечніших духів.\\\n\\\nЇх легко здобути простими ритуалами одержимості.\n
+35485	Черепи скелетів-візерів сильніші за звичайні: вони значно посилюють поклик пентакля\nй дають прикликати духів могутніших видів.\\\n\\\nЇх легко здобути дикими ритуалами.\n
+20817	Креслимо
+34705	Слово [#](AA00AA)пентакль[#]() тут означає ритуальний рисунок будь-якої форми, а не лише п'ятикутну зірку.\\\n\\\nПентаклями прикликають і зв'язують духів з [#](AA00AA)Іншого Місця[#]().\n
+31580	Пентакль складається із золотої ритуальної чаші в центрі, різнобарвних рун довкола\nй окультного приладдя, що по-різному поліпшує його дію.\\\n\\\nВін і кличе істоту, і підсилює владу заклинача,\nі захищає його колом від нападу зсередини.\n
+26816	Від вибраних рун, приладдя та їхнього точного розташування\nзалежить призначення й дієвість пентакля.\n
+32618	Інгредієнти кладуть у [жертовні чаші](item://occultism:sacrificial_bowl)\nбіля пентакля. Чаші мають стояти **будь-де** в межах\n8 блоків по горизонталі від центрального [](item://occultism:golden_sacrificial_bowl).\nТочне місце не важливе.\n
+22575	Про пентаклі
+21097	Ця крейда — з плоті свині, одержимої Афритом, тож має\nі тваринні властивості, і частку сили Африта.\n
+20423	Воно живе
+27874	Щоб отримати [](item://occultism:demonic_meat) для [](item://occultism:chalk_pink),\n[прикличте й убийте Одержимого зомбіфікованого пігліна](entry://possession_rituals/possess_zombie_piglin)\n
+27068	М'ясна крейда
+34170	Деякі окультисти розповідали, що демонічна плоть лишає крейду живою\nй вона дивно ворушиться. Проте офіційно цього ніхто\nне довів, тож це лише чутки, може правдиві, а може, й ні.\n
+13435	Одержимість Афритом
+29978	**Призначення:** одержимість [#](AA00AA)Афритом[#]()\\\n\\\n**Скликання Посука** — видозміна [#](FF55FF)Заклинання Абраса[#]() з геометрією одержимості,\nщо дає вселяти духів в істот, а отже й прикликати фамільярів.\n
+23333	Скликання Посука
+30026	- [Фамільяр-страж](entry://familiar_rituals/familiar_guardian)\n- [Одержимий шалкер](entry://possession_rituals/possess_shulker)\n- [Одержимий древній вартовий](entry://possession_rituals/possess_elder_guardian)\n- [Одержимий хоглін](entry://possession_rituals/possess_hoglin)\n- [Одержимий боронитель](entry://possession_rituals/possess_warden)\n
+16991	Одержимість Джином
+29979	**Призначення:** одержимість [#](AA00AA)Джином[#]()\\\n\\\n**Чари Ігагана** змушують [#](AA00AA)Джина[#]() вселитися в істоту поруч. Цей пентакль дуже гнучкий\nі дає прикликати могутніших духів та істот.\n
+19566	Чари Ігагана
+19565	Чари Ігагана
+30028	- [Одержимий ендермен](entry://possession_rituals/possess_enderman)\n- [Одержимий гаст](entry://possession_rituals/possess_ghast)\n- [Одержимий слабкий шалкер](entry://possession_rituals/possess_weak_shulker)\n- [Одержима бджола](entry://possession_rituals/possess_bee)\n- [Одержимий іфрит](entry://possession_rituals/possess_blaze)\n- [Випадкова тварина (верхова, особлива, житель)](entry://possession_rituals/possess_random_animal)\n- [Незв'язаний дриквінг](entry://possession_rituals/possess_unbound_otherworld_bird)\n- [Фамільяр-дриквінг](entry://familiar_rituals/familiar_otherworld_bird)\n
+30019	- [Фамільяр-кажан](entry://familiar_rituals/familiar_bat)\n- [Фамільяр-Ктулху](entry://familiar_rituals/familiar_cthulhu)\n- [Фамільяр-диявол](entry://familiar_rituals/familiar_devil)\n- [Фамільяр-дракон](entry://familiar_rituals/familiar_dragon)\n- [Безголовий фамільяр-щуролюд](entry://familiar_rituals/familiar_headless)\n- [Фамільяр-споглядач](entry://familiar_rituals/familiar_beholder)\n- [Фамільяр-фея](entry://familiar_rituals/familiar_fairy)\n- [Фамільяр-химера](entry://familiar_rituals/familiar_chimera)\n- [Фамільяр-мумія](entry://familiar_rituals/familiar_mummy)\n
+18365	Одержимість Фоліотом
+29980	**Призначення:** одержимість [#](AA00AA)Фоліотом[#]()\\\n\\\n**Принада Гедирина** вабить [#](AA00AA)Фоліотів[#]() і змушує вселитися в істоту поруч. Пентакль годиться\nдля простих одержимостей: дає лише слабких духів та істот.\n
+19151	Принада Гедирина
+19150	Принада Гедирина
+30029	- [Одержимий ендерміт](entry://possession_rituals/possess_endermite)\n- [Одержимий скелет](entry://possession_rituals/possess_skeleton)\n- [Одержима відьма](entry://possession_rituals/possess_witch)\n- [Одержимий фантом](entry://possession_rituals/possess_phantom)\n- [Незв'язаний папуга](entry://possession_rituals/possess_unbound_parrot)\n- [Випадкова тварина (звичайна, водяна, мала)](entry://possession_rituals/possess_random_animal)\n- [Фамільяр-папуга](entry://familiar_rituals/familiar_parrot)\n- [Жадібний фамільяр](entry://familiar_rituals/familiar_greedy)\n- [Фамільяр-олень](entry://familiar_rituals/familiar_deer)\n- [Фамільяр-коваль](entry://familiar_rituals/familiar_blacksmith)\n- [Фамільяр-бобер](entry://familiar_rituals/familiar_beaver)\n
+21255	Одержимість Маридом
+11857	**Призначення:** одержимість [#](AA00AA)Маридом[#]()\\\n\\\n**Заклик Ксеовренга** — могутній пентакль для одержимості [#](AA00AA)Маридом[#]() у надзвичайно небезпечних ритуалах.\n
+29331	Заклик Ксеовренга
+12262	- [Ієснієвий ґолем](entry://familiar_rituals/iesnium_golem)\n- [Есенція жорстокості](entry://possession_rituals/possess_goat)\n
+28246	Одержимість Незв'язаним Афритом
+29981	**Призначення:** одержимість [#](AA00AA)Незв'язаним Афритом[#]()\\\n\\\n**Відкрите скликання Одуса** — спрощене [#](AA00AA)Скликання Посука[#](), що змушує [#](AA00AA)Африта[#]() вселитися в істоту поруч без червоної крейди.\nСили пентакля дуже мало, тож і застосувань небагато.\n
+22378	Відкрите скликання Одуса
+12265	- [Одержимий зомбіфікований піглін](entry://possession_rituals/possess_zombie_piglin)\n- [Одержимий вартовий](entry://possession_rituals/possess_guardian)\n
+27170	Пурпурова крейда вкрай важлива для наповнення предметів:\nїї гліф у таких ритуалах головний.\n
+26799	Крейда наповнення
+29411	По камінь Енду не обов'язково йти в [#](FF55FF)Енд[#](). Прикличте\n[Одержимого ендерміта](entry://possession_rituals/possess_endermite): з нього цей камінь падає з великою ймовірністю.\n
+19921	Наповнення — зовсім інший вид ритуалів: прикликання й одержимість\nдають світові живих істот, а наповнення створює предмети, зв'язані з духами.\n
+27876	Щоб отримати есенцію [#](AA00AA)Африта[#]() для [](item://occultism:chalk_red),\n[прикличте й убийте Незв'язаного Африта](entry://summoning_rituals/afrit_essence).\n
+27176	Червону крейду роблять із самої есенції Африта, тож її гліфи напряму\nпов'язані з цими духами. Ба більше, вона підносить пентаклі\nдо найдемонічніших рівнів.\n
+28270	Під контролем
+26704	Крейда влади над Афритом
+27439	Ці властивості роблять можливим те, до чого йшли\nвіками: прикликати Африта, зв'язаного з окультистом.\n
+25700	Воскресіння духів
+11858	**Призначення:** воскресити [#](AA00AA)фамільяра[#]()\\\n\\\n**Просте коло Сусьє** — нескладний пентакль, що повертає тіло\nвбитому духові й майже нічого не потребує.\n
+26377	Просте коло Сусьє
+26376	Просте коло Сусьє
+12266	- [Воскресіння фамільяра](entry://familiar_rituals/resurrection)\n- [Очищення Набриди до Помагая](entry://familiar_rituals/resurrect_allay)\n- [Воскресіння мобів](entry://familiar_rituals/great_resurrection)\n
+13437	Прикликання Африта
+29988	**Призначення:** прикликати [#](AA00AA)Африта[#]()\\\n\\\n**Заклинання Абраса** — один із небагатьох пентаклів, що (майже) безпечно кличуть [#](AA00AA)Африта[#]().\nКілька [#](FF55FF)Самоцвітів, налаштованих на духів[#](), роблять його доволі дорогим,\nале без цієї додаткової сили до таких могутніх духів не докликатися.\n
+13127	Заклинання Абраса
+13128	Заклинання Абраса
+30018	- [Африт-дробильник](entry://summoning_rituals/summon_crusher_t3)\n- [Африт-плавильник](entry://summoning_rituals/summon_smelter_t3)\n- [Африт-кристалізатор](entry://summoning_rituals/summon_crystallizer_t3)\n- [Гроза](entry://summoning_rituals/weather_magic@thunder)\n- [Дощ](entry://summoning_rituals/weather_magic@rain)\n
+16993	Прикликання Джина
+29989	**Призначення:** прикликати [#](AA00AA)Джина[#]()\\\n\\\nСтворений [#](FF55FF)Офіксом[#]() у Третю епоху, [#](FF55FF)Поклик[#]() відтоді лишається головним пентаклем для прикликання [#](AA00AA)Джинів[#]().\nЧерепи скелетів ([де взяти](entry://possession_rituals/possess_skeleton))\nй [#](AA00AA)лаймова крейда[#]() дають силу поклику, що змушує Джина з'явитися, а свічки стабілізують ритуал.\n\n
+22718	Поклик Офікса
+22719	Поклик Офікса
+30021	- [Джин-дробильник](entry://summoning_rituals/summon_crusher_t2)\n- [Джин-плавильник](entry://summoning_rituals/summon_smelter_t2)\n- [Джин-кристалізатор](entry://summoning_rituals/summon_crystallizer_t2)\n- [Джин-оператор машин](entry://summoning_rituals/summon_manage_machine)\n- [Картяр самоцвітів](entry://summoning_rituals/summon_gambler)\n- [Мандрівний дивак-торговець](entry://summoning_rituals/summon_wondering)\n- [Ясна погода](entry://summoning_rituals/weather_magic@clear)\n- [Магія часу](entry://summoning_rituals/time_magic)\n- [Демонічний партнер](entry://familiar_rituals/demonic_partner)\n
+18367	Прикликання Фоліота
+29990	**Призначення:** прикликати [#](AA00AA)Фоліота[#]()\\\n\\\nБільшість вважає [#](FF55FF)Коло Авіара[#]() найпростішим пентаклем: накреслити його легко,\nале й сили зв'язування та захисту заклинача він дає щонайменше.\\\n\\\nНим можна прикликати лише найслабших [#](AA00AA)Фоліотів[#]().\n
+14315	Коло Авіара
+14314	Коло Авіара
+30024	- [Фоліот-дробильник](entry://summoning_rituals/summon_crusher_t1)\n- [Фоліот-плавильник](entry://summoning_rituals/summon_smelter_t1)\n- [Фоліот-кристалізатор](entry://summoning_rituals/summon_crystallizer_t1)\n- [Фоліот-лісоруб](entry://summoning_rituals/summon_lumberjack)\n- [Фоліот-фермер](entry://summoning_rituals/summon_farmer)\n- [Фоліот-носій](entry://summoning_rituals/summon_transport_items)\n- [Фоліот-прибиральник](entry://summoning_rituals/summon_cleaner)\n- [Торговець іншокаменем](entry://summoning_rituals/summon_otherstone_trader)\n- [Торговець іншопородою](entry://summoning_rituals/summon_otherrock_trader)\n- [Торговець саджанцями Іншосвіту](entry://summoning_rituals/summon_otherworld_sapling_trader)\n
+21257	Прикликання Марида
+11859	**Призначення:** прикликати [#](AA00AA)Марида[#]()\\\n\\\n**Знадливий поклик Фатми** — могутній пентакль, що кличе [#](AA00AA)Маридів[#]()\nі підкоряє їх вашій волі.\n
+17950	Знадливий поклик Фатми
+17949	Знадливий поклик Фатми
+12263	- [Марид-дробильник](entry://summoning_rituals/summon_crusher_t4)\n- [Марид-плавильник](entry://summoning_rituals/summon_smelter_t4)\n- [Марид-кристалізатор](entry://summoning_rituals/summon_crystallizer_t4)\n
+28247	Прикликання Незв'язаного Африта
+29991	**Призначення:** прикликати [#](AA00AA)Незв'язаного Африта[#]()\\\n\\\n**Відкрите заклинання Кандара** — спрощене [#](FF55FF)Заклинання Абраса[#](), що кличе [#](AA00AA)Африта[#]() без червоної крейди.\nСили пентакля замало, щоб керувати [#](AA00AA)Афритом[#](),\nтож він годиться лише для того, щоб битися з [#](AA00AA)Афритом[#]() і вбити його.\n
+20594	Відкрите заклинання Кандара
+12261	- [Есенція Африта](entry://summoning_rituals/afrit_essence)\n
+28249	Прикликання Незв'язаного Марида
+29992	**Призначення:** прикликати [#](AA00AA)Незв'язаного Марида[#]()\\\n\\\n**Приваба Тибіри** — поліпшене [#](FF55FF)Заклинання Абраса[#](), що кличе [#](AA00AA)Марида[#](),\nале без жодної влади над ним. Через нестабільність ритуалу такий [#](AA00AA)Марид[#]()\nбуде ворожим\n
+27735	Приваба Тибіри
+12264	- [Есенція Марида](entry://summoning_rituals/marid_essence)\n
+34946	Це перша крейда на шляху кожного окультиста. Вона проста й дає\nслабку основу. Пентаклі, накреслені лише нею, ваблять тільки найслабших духів —\nФоліотів.\n
+27089	Найпростіша крейда
+19640	Майже в кожному пентаклі білий гліф можна замінити іншою\n«безбарвною» крейдою (світло-сірою, сірою чи чорною).\n
+27374	Від жовтої крейди, відомої також як золота, спалахують очі в тих,\nхто береться за одержимість: її гліф у таких ритуалах головний.\n
+23329	Одержимість
+26800	Крейда одержимості
+33505	Одержимість — різновид прикликання: змінена геометрія й\nжовті гліфи дають духам утілюватися в тілах (матеріальних в'язницях),\nвідмінних від звичних.\n
+31346	Крипери з цього ритуалу ЗАРЯДЖЕНІ й лишають 1–3 з цих платівок: [](item://minecraft:music_disc_13), [](item://minecraft:music_disc_cat), [](item://minecraft:music_disc_blocks), [](item://minecraft:music_disc_chirp), [](item://minecraft:music_disc_far), [](item://minecraft:music_disc_mall), [](item://minecraft:music_disc_mellohi), [](item://minecraft:music_disc_stal), [](item://minecraft:music_disc_strad), [](item://minecraft:music_disc_ward), [](item://minecraft:music_disc_11), [](item://minecraft:music_disc_wait).\n
+11829	**Здобич**: платівки, що випадають зі звичайного крипера, якого вбив скелет (див. наступну сторінку);\n
+31536	Потопельники з цього ритуалу можуть лишити: [](item://minecraft:sniffer_egg), [](item://minecraft:turtle_egg), [](item://minecraft:trident), [](item://minecraft:angler_pottery_sherd), [](item://minecraft:shelter_pottery_sherd), [](item://minecraft:snort_pottery_sherd), [](item://minecraft:blade_pottery_sherd), [](item://minecraft:explorer_pottery_sherd), [](item://minecraft:mourner_pottery_sherd), [](item://minecraft:plenty_pottery_sherd).\n
+11831	**Здобич**: предмети океанських руїн (див. наступну сторінку);\n
+32365	Пустельники з цього ритуалу можуть лишити: [](item://minecraft:dune_armor_trim_smithing_template), [](item://minecraft:archer_pottery_sherd), [](item://minecraft:miner_pottery_sherd), [](item://minecraft:prize_pottery_sherd), [](item://minecraft:skull_pottery_sherd), [](item://minecraft:arms_up_pottery_sherd), [](item://minecraft:brewer_pottery_sherd).\n
+11830	**Здобич**: предмети пустельних руїн (див. наступну сторінку);\n
+26234	Прикличте Дикого заклинача з посіпаками, щоб отримати [](item://minecraft:totem_of_undying), [](item://minecraft:vex_armor_trim_smithing_template), [](item://minecraft:sentry_armor_trim_smithing_template).\n
+10921	**Здобич**: [](item://minecraft:totem_of_undying)\n
+29123	Навала диких розбійників
+34094	Лусківниці з цього ритуалу можуть лишити: [](item://minecraft:music_disc_relic), [](item://minecraft:host_armor_trim_smithing_template), [](item://minecraft:raiser_armor_trim_smithing_template), [](item://minecraft:shaper_armor_trim_smithing_template), [](item://minecraft:wayfinder_armor_trim_smithing_template), [](item://minecraft:burn_pottery_sherd), [](item://minecraft:danger_pottery_sherd), [](item://minecraft:friend_pottery_sherd), [](item://minecraft:heart_pottery_sherd), [](item://minecraft:heartbreak_pottery_sherd), [](item://minecraft:howl_pottery_sherd), [](item://minecraft:sheaf_pottery_sherd).\n
+11832	**Здобич**: предмети давніх руїн (див. наступну сторінку);\n
+33504	Ритуали одержимості зв'язують духів у живих істотах і дають заклиначеві певну владу над ними.\n\\\n\\\nТак здобувають рідкісні предмети, не ходячи в небезпечні місця.\n\\\n\\\nДля жертвопринесень одержимі моби рівноцінні звичайним.\n
+32565	У цьому ритуалі [#](ad03fc)джин[#]() вселяється в [#](ad03fc)бджолу[#](). Обережно:\nтака бджола не втрачає жала, завжди отруює ціль,\nатакує швидше й може кликати інших бджіл, коли її ранять.\nЛише так можна отримати [](item://occultism:cursed_honey); якщо його з'їсти,\nненадовго матимете Регенерацію.\\\n\\\nЯкщо бджола залетить у вулик, джин повернеться до [#](ad03fc)Іншого Місця[#]().\n
+10923	**Здобич**: [](item://occultism:cursed_honey);\n
+32552	У цьому ритуалі з енергії [#](ad03fc)Незеру[#]() народжується [#](ad03fc)іфрит[#](), у якого одразу\nвселяється прикликаний [#](ad03fc)Джин[#](). [#](ad03fc)Одержимий іфрит[#]() не боїться води й сніжок!\n\\\nДодаткова здобич:\n\\\nзавжди щось одне: [](item://minecraft:nether_wart), [](item://minecraft:crimson_fungus), [](item://minecraft:warped_fungus),\n[](item://minecraft:red_mushroom), [](item://minecraft:brown_mushroom), [](item://minecraft:crimson_roots),\n[](item://minecraft:warped_roots), [](item://minecraft:weeping_vines), [](item://minecraft:twisting_vines);\n
+35196	Майже завжди щось одне: [](item://minecraft:netherrack), [](item://minecraft:nether_quartz_ore), [](item://minecraft:crimson_nylium),\n[](item://minecraft:warped_nylium), [](item://minecraft:nether_wart_block), [](item://minecraft:warped_wart_block);\n\\\nЧасто щось одне: [](item://minecraft:soul_sand), [](item://minecraft:soul_soil), [](item://minecraft:basalt),\n[](item://minecraft:blackstone), [](item://minecraft:gravel), [](item://minecraft:bone_block), [](item://minecraft:gilded_blackstone);\nІнколи щось одне: [](item://minecraft:glowstone_dust), [](item://minecraft:magma_block), [](item://minecraft:glowstone), [](item://minecraft:shroomlight);\n\\\nЗрідка щось одне: [](item://minecraft:obsidian), [](item://minecraft:crying_obsidian), [](item://minecraft:ancient_debris);\n
+11827	**Здобич**: 2-6x [](item://minecraft:blaze_rod), 0-13x [](item://minecraft:blaze_powder)\nі предмети Незеру (див. наступну сторінку);\n
+34860	Дикий вітрень має власну зловісну сутність, тому лишає [](item://minecraft:ominous_trial_key). [](item://minecraft:breeze_rod) цього ворога може вціліти після бою, а додаткова здобич така: [](item://minecraft:bolt_armor_trim_smithing_template), [](item://minecraft:guster_banner_pattern), [](item://minecraft:music_disc_precipice).\n
+10919	**Здобич**: 1x [](item://minecraft:ominous_trial_key) і, можливо, щось іще (див. наступну сторінку);\n
+19678	У залі
+32553	У цьому ритуалі з життєвої енергії [#](ad03fc)риби[#]() народжується [#](ad03fc)древній вартовий[#](), у якого одразу вселяється прикликаний [#](ad03fc)Африт[#](). [#](ad03fc)Одержимий древній вартовий[#]() завжди лишає хоча б один [](item://minecraft:nautilus_shell), інколи [](item://minecraft:heart_of_the_sea) і багато чого зі звичайної здобичі древнього вартового.\n
+11826	**Здобич**: 2-4x [](item://minecraft:nautilus_shell)\nі з шансом 40%% [](item://minecraft:heart_of_the_sea)\nа також звичайна здобич древнього вартового;\n
+32566	У цьому ритуалі з життєвої енергії [#](ad03fc)свині[#]() народжується [#](ad03fc)ендермен[#](), у якого одразу вселяється прикликаний [#](ad03fc)Джин[#](). [#](ad03fc)Одержимий ендермен[#]() завжди лишає хоча б одну [](item://minecraft:ender_pearl).\n
+11822	**Здобич**: 1-3x [](item://minecraft:ender_pearl)\nі з шансом 10%% [](item://minecraft:eye_armor_trim_smithing_template)\n
+32567	Цей ритуал хитрощами змушує [#](ad03fc)ендерміта[#]() з'явитися. Камінь і земля зображують місцевість, а кинуте яйце — перлину Енду. Щойно ендерміт з'являється, прикликаний [#](ad03fc)Фоліот[#]() вселяється в нього, навідується в [#](ad03fc)Енд[#]() і повертається. [#](ad03fc)Одержимий ендерміт[#]() завжди лишає хоча б один [](item://minecraft:end_stone).\n
+11819	**Здобич**: 1-2x [](item://minecraft:end_stone)\nі з шансом 25%% око\n
+32556	У цьому ритуалі з життєвої енергії [#](ad03fc)корови[#]() народжується [#](ad03fc)гаст[#](), у якого одразу вселяється прикликаний [#](ad03fc)Джин[#](). [#](ad03fc)Одержимий гаст[#]() завжди лишає хоча б одну [](item://minecraft:ghast_tear).\n
+11823	**Здобич**: 1-3x [](item://minecraft:ghast_tear) і\n1-4x [](item://minecraft:gunpowder)\n
+32569	Цей ритуал кличе [#](ad03fc)Козла милосердя[#](), щоб принести його в жертву. Лише так можна отримати [](item://occultism:cruelty_essence).\nДобре подумайте: цей вчинок назавжди лишиться у вашій історії.\n
+10922	**Здобич**: [](item://occultism:cruelty_essence);\n
+32563	У цьому ритуалі [#](ad03fc)африт[#]() вселяється у [#](ad03fc)вартового[#]():\nенергія теплих морів наповнює його тіло коралами.\\\n\\\nЗдобич:\n+ [](item://minecraft:sea_pickle) або [](item://minecraft:kelp);\n+ [](item://minecraft:tube_coral), [](item://minecraft:brain_coral), [](item://minecraft:bubble_coral),\n[](item://minecraft:fire_coral), [](item://minecraft:horn_coral) (усі також блоками й віялами)\n+ [](item://minecraft:prismarine_shard), [](item://minecraft:prismarine_crystals);\n
+10926	**Здобич**: усі корали, призмарин і деякі морські рослини;\n
+32557	У цьому ритуалі з життєвої енергії [#](ad03fc)свині[#]() народжується [#](ad03fc)хоглін[#](), у якого одразу вселяється прикликаний [#](ad03fc)Африт[#](). [#](ad03fc)Одержимий хоглін[#]() може лишити [](item://minecraft:netherite_upgrade_smithing_template), [](item://minecraft:snout_armor_trim_smithing_template), [](item://minecraft:music_disc_pigstep), [](item://minecraft:piglin_banner_pattern), [](item://minecraft:nether_brick) або повернути [](item://minecraft:netherite_scrap). Якщо виконуєте ритуал не в Незері, убийте його, перш ніж він стане зогліном.\n
+10925	**Здобич**: може лишити [](item://minecraft:netherite_upgrade_smithing_template),\nповернути [](item://minecraft:netherite_scrap) або щось інше (див. наступну сторінку);\n
+32558	У цьому ритуалі з життєвої енергії [#](ad03fc)мирного літаючого моба[#]() народжується [#](ad03fc)фантом[#](), у якого одразу вселяється прикликаний [#](ad03fc)Фоліот[#](). [#](ad03fc)Одержимий фантом[#]() завжди лишає хоча б одну [](item://minecraft:phantom_membrane). Так фантома легко впіймати й спати спокійно.\n
+11824	**Здобич**: 1-4x [](item://minecraft:phantom_membrane)\nі з шансом 5%% [](item://minecraft:wind_charge)\n
+32571	У таких ритуалах прикликають [#](ad03fc)духа[#]() **як неприручену істоту**, що набуває вигляду випадкової тварини.\nЄ різні ритуали, кожен зі своїми тваринами: перелік дивіться на предметі ритуалу або в результаті рецепта.\n\\\nЗ твариною можна робити все, що й зі звичайною: приручати, розводити, отримувати здобич.\n
+26269	Прикликання випадкової тварини
+23328	Одержима випадкова тварина
+32559	У цьому ритуалі з життєвої енергії [#](ad03fc)кубічного моба[#]() народжується [#](ad03fc)шалкер[#](), у якого одразу вселяється прикликаний [#](ad03fc)Африт[#](). [#](ad03fc)Одержимий шалкер[#]() завжди лишає хоча б один [](item://minecraft:shulker_shell). Звичайних шалкерів можна отримати звичним розмноженням, але панцир із них падає рідше.\n
+11820	**Здобич**: 1-2x [](item://minecraft:shulker_shell) і\nз шансом 10%% [](item://minecraft:chorus_flower)\nабо [](item://minecraft:spire_armor_trim_smithing_template);\n
+32568	У цьому ритуалі з життєвої енергії [#](ad03fc)курки[#]() народжується [#](ad03fc)скелет[#](), у якого вселяється [#](ad03fc)Фоліот[#](). [#](ad03fc)Одержимий скелет[#]() не боїться денного світла й завжди лишає хоча б один [](item://minecraft:skeleton_skull).\n
+11825	**Здобич**: 1x [](item://minecraft:skeleton_skull)\n
+34861	Дикий сильний вітрень «викуваний потоком» і могутніший за звичайного. Саме з нього дістають [](item://minecraft:heavy_core), а на додачу можна отримати: [](item://minecraft:flow_armor_trim_smithing_template), [](item://minecraft:flow_banner_pattern), [](item://minecraft:flow_pottery_sherd), [](item://minecraft:music_disc_creator).\n
+10918	**Здобич**: 1x [](item://minecraft:heavy_core) і, можливо, щось іще (див. наступну сторінку);\n
+18789	Славетне сховище
+24890	Докладніше — в записі [Фамільяр-дриквінг](entry://familiar_rituals/familiar_otherworld_bird).\n
+11853	**Дає**: дриквінга, якого можна приручити\n
+28248	Незв'язаний дриквінг
+32555	Цей ритуал прикликає [#](ad03fc)Фоліота[#]() **як неприрученого духа**.\n\\\n\\\nЗабита [#](ad03fc)курка[#]() й пожертва барвників мають спокусити Фоліота стати папугою. Але [#](ad03fc)Фоліоти[#]() не найкмітливіші духи й інколи хибно розуміють вказівки...\n
+11971	*Тобто, якщо з'явилася [#](ad03fc)курка[#](), це не помилка, а просто невезіння!*\n
+11854	**Дає**: папугу, якого можна приручити\n
+28250	Незв'язаний папуга
+32561	У цьому ритуалі з життєвої енергії [#](ad03fc)аксолотля[#]() народжується [#](ad03fc)боронитель[#](), у якого одразу вселяється прикликаний [#](ad03fc)Африт[#](). [#](ad03fc)Одержимий боронитель[#]() завжди лишає щонайменше шість [](item://minecraft:echo_shard) і з певним шансом [](item://minecraft:disc_fragment_5), [](item://minecraft:music_disc_otherside), [](item://minecraft:silence_armor_trim_smithing_template), [](item://minecraft:ward_armor_trim_smithing_template). Якщо спробуєте втекти, він пірне в землю, як звичайний боронитель.\n
+11828	**Здобич**: 6-9x [](item://minecraft:echo_shard)\nі предмети давнього міста;\n
+30113	[](item://minecraft:breeze_rod) з Дикого слабкого вітреня не отримати: надто він крихкий. Зате цей вітрень ховає дещо цінне й може лишити: [](item://minecraft:guster_pottery_sherd), [](item://minecraft:scrape_pottery_sherd), [](item://minecraft:music_disc_creator_music_box), [](item://minecraft:ominous_bottle).\n
+10920	**Здобич**: 1x [](item://minecraft:trial_key) і, можливо, щось іще (див. наступну сторінку);\n
+26928	Перший ключ

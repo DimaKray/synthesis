@@ -11,3 +11,12 @@ c2work/b_*.txt
 craftoria/work/todo.json
 craftoria/work/b_*.txt
 craftoria/out/
+crwork/todo.json
+crwork/reuse.json
+crwork/exact.json
+crwork/b_*.txt
+
+crwork/find.json
+crwork/van.json
+crwork/*.tmp
+crwork/tpl_todo.txt
