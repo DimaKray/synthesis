@@ -8,6 +8,7 @@
 Запуск: python tools/ua_pack/cr_extract.py"""
 import collections
 import glob
+import io
 import json
 import os
 import re
@@ -24,6 +25,56 @@ NAME = re.compile(r'^(item|block|entity|fluid|fluid_type|effect|enchantment|biom
 BATCH_CHARS = 9000
 
 
+def load(raw):
+    """JSON із поблажками: BOM, переноси в рядках, зайві коми, коментарі."""
+    t = raw.decode('utf-8-sig')
+    try:
+        return json.loads(t, strict=False)
+    except ValueError:
+        t = re.sub(r'^\s*//.*$', '', t, flags=re.M)
+        return json.loads(re.sub(r',(\s*[}\]])', r'\1', t), strict=False)
+
+
+def scan_jar(z, out, depth=0):
+    """Мовні файли jar-а разом із вкладеними бібліотеками (META-INF/jarjar)."""
+    for n in z.namelist():
+        if depth < 3 and n.startswith('META-INF/jarjar/') and n.endswith('.jar'):
+            scan_jar(zipfile.ZipFile(io.BytesIO(z.read(n))), out, depth + 1)
+            continue
+        m = re.match(r'assets/([^/]+)/lang/(en_us|uk_ua)\.json$', n)
+        if m:
+            try:
+                d = load(z.read(n))
+            except Exception as e:
+                print('не читається', z.filename, n, e)
+                continue
+            if isinstance(d, dict):
+                out.setdefault(m.group(1), {}).setdefault(m.group(2), {}).update(d)
+
+
+def scan_fallback(z, out):
+    """Тексти з даних мода {"translate": ключ, "fallback": англ}, яких немає в en_us."""
+    def walk(o):
+        if isinstance(o, dict):
+            if isinstance(o.get('translate'), str) and isinstance(o.get('fallback'), str):
+                yield o['translate'], o['fallback']
+            for v in o.values():
+                yield from walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                yield from walk(v)
+    for n in z.namelist():
+        if n.startswith('data/') and n.endswith('.json') and '/advancement' in n:
+            raw = z.read(n)
+            if b'"fallback"' in raw:
+                try:
+                    pairs = list(walk(load(raw)))
+                except ValueError:
+                    continue
+                for k, v in pairs:
+                    out.setdefault(n.split('/')[1], {}).setdefault('en_us', {}).setdefault(k, v)
+
+
 def scan(root):
     out = {}
     for j in glob.glob(root + '/mods/*.jar'):
@@ -31,21 +82,29 @@ def scan(root):
             z = zipfile.ZipFile(j)
         except Exception:
             continue
-        for n in z.namelist():
-            m = re.match(r'assets/([^/]+)/lang/(en_us|uk_ua)\.json$', n)
-            if m:
-                try:
-                    d = json.loads(z.read(n).decode('utf-8-sig'))
-                except Exception:
-                    continue
-                if isinstance(d, dict):
-                    out.setdefault(m.group(1), {}).setdefault(m.group(2), {}).update(d)
+        scan_jar(z, out)
+        scan_fallback(z, out)
     for f in glob.glob(root + '/kubejs/assets/*/lang/*.json'):
         p = f.replace('\\', '/').split('/')
         if p[-1] in ('en_us.json', 'uk_ua.json'):
             d = json.loads(open(f, encoding='utf-8-sig').read())
             out.setdefault(p[-3], {}).setdefault(p[-1][:-5], {}).update(d)
+    # назви, які збірка задає скриптом KubeJS (ClientEvents.lang('en_us', ...)): перекриваємо в тому ж моді
+    js = root + '/kubejs/client_scripts/Lang/en_us.js'
+    if os.path.exists(js):
+        t = re.sub(r'^\s*//.*$', '', open(js, encoding='utf-8').read(), flags=re.M)
+        for m in re.finditer(r"""(['"])([\w./:-]+)\1\s*:\s*(['"`])((?:\\.|(?!\3).)*)\3""", t):
+            k, v = m.group(2), re.sub(r'\\(.)', lambda x: {'n': '\n'}.get(x[1], x[1]), m.group(4))
+            ns = next((n for n, L in out.items() if k in L.get('en_us', {})), 'craftoria')
+            L = out.setdefault(ns, {})
+            L.setdefault('en_us', {})[k] = v
+            L.get('uk_ua', {}).pop(k, None)
     return out
+
+
+def fake_uk(en, uk):
+    """«Український» рядок мода, що насправді лишився англійським."""
+    return re.search('[A-Za-z]{3}', re.sub(r'%\S+|[§&].|\$\([^)]*\)', '', uk)) and not re.search('[а-яіїєґ]', uk, re.I)
 
 
 def esc(s):
@@ -64,7 +123,7 @@ for w, src in ((3, cr), (2, cont), (1, cap)):
     for ns, L in src.items():
         en, uk = L.get('en_us', {}), L.get('uk_ua', {})
         for k, v in uk.items():
-            if isinstance(v, str) and v.strip() and isinstance(en.get(k), str) and en[k] != v:
+            if isinstance(v, str) and v.strip() and isinstance(en.get(k), str) and en[k] != v and not fake_uk(en[k], v):
                 votes[en[k]][v] += w
                 same.setdefault((ns, k, en[k]), v)
 reuse = {e: c.most_common(1)[0][0] for e, c in votes.items()}
@@ -75,7 +134,7 @@ for ns, L in cr.items():
     for k, v in en.items():
         if not isinstance(v, str) or not re.search('[A-Za-z]', v) or re.fullmatch(r'[IVXLCDM]+', v.strip()):
             continue
-        if isinstance(uk.get(k), str) and uk[k].strip():
+        if isinstance(uk.get(k), str) and uk[k].strip() and not fake_uk(v, uk[k]):
             continue
         todo.setdefault(ns, {})[k] = v
         if ns in DECOR:
