@@ -48,6 +48,7 @@ CI: `.github/workflows/build.yml` — кожен пуш у `main` збирає j
 - Таумкрафт (неофіційний порт `tc4modern`) — API невідомий, лише його предмети як інгредієнти
 
 ## Збірка Capitalism (середовище тестування)
+- ⚠ **23.12.2026 з ПК видалено** (прохання Дмитра) профілі CurseForge «Capitalism» і «Continuum 2» та теку `C:/Users/dimak/Continuum2`, разом з одиночними світами. Скрипти, що читають ці шляхи (`make_client_pack.py`, `make_continuum_pack.py`, `quests/*`, `ua_pack/extract*.py`, `build.py`, `c2_*`, `fix_lang.py`; `cr_extract.py` — частково), без них не працюють. Копії збірок лишились на сервері: `/opt/minecraft/capitalism-server`, `/opt/minecraft/continuum-server` і `backups/*-final-2026-12-21.tgz` (без суто клієнтських модів)
 - Профіль CurseForge: `C:\Users\dimak\curseforge\minecraft\Instances\Capitalism` (mods, logs, crash-reports, kubejs, config)
 - ~70 модів: Create, Mekanism, AE2, IndustrialCraft 2 (IC2R), Draconic Evolution + Retro Draconic, Botania Revived, Thaumcraft 4 port (`tc4modern`) + Thaumic Tinkerer port (`ttinkerer`), Just Another Witchery Remake, Ars Nouveau, Iron's Spells, Re:Avaritia, Twilight Forest, L_Ender's Cataclysm, Apotheosis, FTB Quests/Teams/Chunks, KubeJS
 - ⚠ **Curios закріплено на 9.5.1** — 9.6.0 ламає Witchery. Не оновлювати.
